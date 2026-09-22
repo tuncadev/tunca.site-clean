@@ -5,15 +5,15 @@ export type AppPathname = keyof typeof routing.pathnames;
 
 export function getLocalizedAlternates(pathname: AppPathname, locale: AppLocale) {
   return {
-    canonical: getPathname({ locale, href: pathname }),
+    canonical: "https://www.tunca.site/pardus" + getPathname({ locale, href: pathname }).replace(/\/$/, "") + "/",
     languages: {
       ...Object.fromEntries(
         routing.locales.map((language) => [
           localeLanguageTags[language],
-          getPathname({ locale: language, href: pathname }),
+          "https://www.tunca.site/pardus" + getPathname({ locale: language, href: pathname }).replace(/\/$/, "") + "/",
         ]),
       ),
-      "x-default": pathname,
+      "x-default": "https://www.tunca.site/pardus/en" + (pathname === "/" ? "/" : pathname + "/"),
     },
   };
 }

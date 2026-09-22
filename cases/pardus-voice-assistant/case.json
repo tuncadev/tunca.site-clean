@@ -21,50 +21,50 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Desktop AI",
+      "tag": "Voice assistant",
       "title": "Pardus Voice Assistant",
       "summary": "A personal voice assistant for dictation and everyday computer tasks.",
       "imageAlt": "Placeholder image for Pardus Voice Assistant",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "Desktop AI",
+      "tag": "Голосовий асистент",
       "title": "Pardus Voice Assistant",
       "summary": "Особистий голосовий асистент для диктування та повсякденних завдань на комп’ютері.",
       "imageAlt": "Зображення-заповнювач для Pardus Voice Assistant",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "Masaüstü AI",
+      "tag": "Sesli asistan",
       "title": "Pardus Voice Assistant",
       "summary": "Dikte ve günlük bilgisayar görevleri için kişisel bir sesli asistan.",
       "imageAlt": "Yer tutucu görsel: Pardus Voice Assistant",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "Desktop AI",
+      "tag": "Голосовой ассистент",
       "title": "Pardus Voice Assistant",
       "summary": "Личный голосовой ассистент для диктовки и повседневных задач на компьютере.",
       "imageAlt": "Изображение-заполнитель для Pardus Voice Assistant",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

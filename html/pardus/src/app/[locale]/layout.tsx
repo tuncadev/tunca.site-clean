@@ -37,12 +37,15 @@ export async function generateMetadata({ params }: LocaleLayoutProps): Promise<M
   const metadata = getPageLocaleContent("home", locale).metadata;
 
   return {
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
+    metadataBase: new URL("https://www.tunca.site"),
     title: {
       default: metadata.title,
       template: `%s · ${siteConfig.brandName}`,
     },
     description: metadata.description,
+    robots: { index: true, follow: true },
+    openGraph: { title: metadata.title, description: metadata.description, url: getLocalizedAlternates("/", locale).canonical, type: "website", siteName: siteConfig.brandName, locale: localeLanguageTags[locale] },
+    twitter: { card: "summary", title: metadata.title, description: metadata.description },
     alternates: getLocalizedAlternates("/", locale),
   };
 }

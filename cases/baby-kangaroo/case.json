@@ -23,7 +23,7 @@
       "tag": "Online shopping",
       "title": "Baby Kangaroo Ecommerce",
       "summary": "An online shopping project with product discovery, customer accounts, and saved favorites.",
-      "imageAlt": "Placeholder image for Baby Kangaroo Ecommerce",
+      "imageAlt": "Baby Kangaroo Ecommerce — project preview",
       "facts": {
         "primary": {
           "label": "Role",
@@ -35,11 +35,11 @@
       "tag": "Онлайн-магазин",
       "title": "Baby Kangaroo Ecommerce",
       "summary": "Проєкт онлайн-магазину з пошуком товарів, кабінетами покупців і списками обраного.",
-      "imageAlt": "Зображення-заповнювач для Baby Kangaroo Ecommerce",
+      "imageAlt": "Baby Kangaroo Ecommerce — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack розробник"
         }
       }
     },
@@ -47,11 +47,11 @@
       "tag": "Çevrimiçi alışveriş",
       "title": "Baby Kangaroo Ecommerce",
       "summary": "Ürün keşfi, müşteri hesapları ve favoriler sunan bir çevrimiçi alışveriş projesi.",
-      "imageAlt": "Baby Kangaroo Ecommerce için yer tutucu görsel",
+      "imageAlt": "Baby Kangaroo Ecommerce — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Full-stack Developer"
+          "value": "Full-stack Geliştirici"
         }
       }
     },
@@ -59,11 +59,11 @@
       "tag": "Онлайн-магазин",
       "title": "Baby Kangaroo Ecommerce",
       "summary": "Проект интернет-магазина с поиском товаров, кабинетами покупателей и списками избранного.",
-      "imageAlt": "Изображение-заполнитель для Baby Kangaroo Ecommerce",
+      "imageAlt": "Baby Kangaroo Ecommerce — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack разработчик"
         }
       }
     }

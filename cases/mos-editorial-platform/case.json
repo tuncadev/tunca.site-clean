@@ -19,9 +19,9 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Editorial platform",
-      "title": "MOS Editorial Platform",
-      "summary": "A digital publishing platform for discovering and reading articles and watching video content.",
+      "tag": "Professional training",
+      "title": "Caesarstone — Master of Stone",
+      "summary": "Caesarstone’s resource for stone fabricators, with professional guidance, training, and health and safety information.",
       "imageAlt": "Caesarstone Master of Stone platform homepage",
       "facts": {
         "primary": {
@@ -31,38 +31,38 @@
       }
     },
     "uk": {
-      "tag": "Редакційна платформа",
-      "title": "MOS Editorial Platform",
-      "summary": "Цифрова видавнича платформа для пошуку й читання статей та перегляду відео.",
+      "tag": "Професійне навчання",
+      "title": "Caesarstone — Master of Stone",
+      "summary": "Ресурс Caesarstone для фахівців з обробки каменю: професійні рекомендації, навчання та інформація з охорони праці.",
       "imageAlt": "Головна сторінка платформи Caesarstone Master of Stone",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack розробник"
         }
       }
     },
     "tr": {
-      "tag": "Editoryal platform",
-      "title": "MOS Editorial Platform",
-      "summary": "Yazıları keşfetmek, okumak ve video içerikleri izlemek için bir dijital yayın platformu.",
+      "tag": "Mesleki eğitim",
+      "title": "Caesarstone — Master of Stone",
+      "summary": "Caesarstone’un taş işleme uzmanları için mesleki rehberlik, eğitim ve iş sağlığı ve güvenliği bilgileri sunan kaynağı.",
       "imageAlt": "Caesarstone Master of Stone platformunun ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Full-stack Developer"
+          "value": "Full-stack Geliştirici"
         }
       }
     },
     "uk-ru": {
-      "tag": "Редакционная платформа",
-      "title": "MOS Editorial Platform",
-      "summary": "Цифровая издательская платформа для поиска и чтения статей и просмотра видео.",
+      "tag": "Профессиональное обучение",
+      "title": "Caesarstone — Master of Stone",
+      "summary": "Ресурс Caesarstone для специалистов по обработке камня: профессиональные рекомендации, обучение и информация по охране труда.",
       "imageAlt": "Главная страница платформы Caesarstone Master of Stone",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack разработчик"
         }
       }
     }

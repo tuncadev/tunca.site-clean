@@ -1,5 +1,4 @@
 import type { ReactNode } from "react";
-import { WorkspaceBlogRail } from "@/components/layout/workspace-blog-rail";
 import { WorkspaceSidebar } from "@/components/layout/workspace-sidebar";
 import { WorkspaceToolbar } from "@/components/layout/workspace-toolbar";
 import { AppleDesktop } from "@/components/ui/apple-desktop";
@@ -155,7 +154,6 @@ export function SiteShell({ activeTab, locale: currentLocale, children }: SiteSh
                       label={shellContent.pageMenu}
                     />
                   }
-                  inspector={<WorkspaceBlogRail locale={currentLocale} />}
                   footer={
                     <>
                       <span>{pageContent.kicker}</span>

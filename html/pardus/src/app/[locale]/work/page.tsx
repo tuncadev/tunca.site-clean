@@ -24,7 +24,9 @@ export async function generateMetadata({ params }: WorkPageProps): Promise<Metad
   return {
     title: metadata.title,
     description: metadata.description,
-    robots: { index: false, follow: true },
+    openGraph: { title: metadata.title, description: metadata.description, url: getLocalizedAlternates(page.route, locale).canonical, type: "website" as const },
+    twitter: { card: "summary" as const, title: metadata.title, description: metadata.description },
+    robots: { index: true, follow: true },
     alternates: getLocalizedAlternates(page.route, locale),
   };
 }

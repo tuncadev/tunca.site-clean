@@ -20,50 +20,50 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Ecommerce platform",
+      "tag": "Skincare",
       "title": "Maruderm",
       "summary": "A skincare brand offering products for daily care and a range of skin concerns.",
-      "imageAlt": "Placeholder image for Maruderm",
+      "imageAlt": "Maruderm — project preview",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "Ecommerce-платформа",
+      "tag": "Догляд за шкірою",
       "title": "Maruderm",
       "summary": "Бренд косметики з продуктами для щоденного догляду та різних потреб шкіри.",
-      "imageAlt": "Зображення-заповнювач для Maruderm",
+      "imageAlt": "Maruderm — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "E-ticaret platformu",
+      "tag": "Cilt bakımı",
       "title": "Maruderm",
       "summary": "Günlük bakım ve farklı cilt ihtiyaçları için ürünler sunan bir cilt bakım markası.",
-      "imageAlt": "Yer tutucu görsel: Maruderm",
+      "imageAlt": "Maruderm — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "Ecommerce-платформа",
+      "tag": "Уход за кожей",
       "title": "Maruderm",
       "summary": "Бренд косметики с продуктами для ежедневного ухода и различных потребностей кожи.",
-      "imageAlt": "Изображение-заполнитель для Maruderm",
+      "imageAlt": "Maruderm — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

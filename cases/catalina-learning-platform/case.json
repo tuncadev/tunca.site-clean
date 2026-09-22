@@ -20,50 +20,50 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "AI education platform",
+      "tag": "Language learning",
       "title": "Catalina Learning Platform",
       "summary": "A language-learning platform supporting students, tutors, courses, and lesson scheduling.",
       "imageAlt": "Placeholder image for Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "AI-освітня платформа",
+      "tag": "Вивчення мов",
       "title": "Catalina Learning Platform",
       "summary": "Платформа вивчення мов для студентів і викладачів із курсами та розкладом занять.",
       "imageAlt": "Зображення-заповнювач для Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "AI eğitim platformu",
+      "tag": "Dil öğrenimi",
       "title": "Catalina Learning Platform",
       "summary": "Öğrencileri, eğitmenleri, kursları ve ders planlamasını bir araya getiren bir dil öğrenme platformu.",
       "imageAlt": "Yer tutucu görsel: Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "AI-образовательная платформа",
+      "tag": "Изучение языков",
       "title": "Catalina Learning Platform",
       "summary": "Платформа изучения языков для студентов и преподавателей с курсами и расписанием занятий.",
       "imageAlt": "Изображение-заполнитель для Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

@@ -38,7 +38,7 @@
       "slideStatus": "Case {current} / {total}",
       "slideLabel": "Case study {current} of {total}",
       "emptyTitle": "No case studies yet",
-      "emptyDescription": "Add a case folder with case.json and a screenshot to publish the first entry.",
+      "emptyDescription": "No projects are available in this view yet.",
       "categories": {
         "all": "All selected",
         "web": "Web platforms",
@@ -61,7 +61,7 @@
       "slideStatus": "Кейс {current} / {total}",
       "slideLabel": "Кейс {current} із {total}",
       "emptyTitle": "Кейсів поки немає",
-      "emptyDescription": "Додайте папку кейсу з case.json і знімком екрана, щоб опублікувати перший запис.",
+      "emptyDescription": "У цьому розділі поки немає проєктів.",
       "categories": {
         "all": "Усі вибрані",
         "web": "Вебплатформи",
@@ -84,7 +84,7 @@
       "slideStatus": "Vaka {current} / {total}",
       "slideLabel": "{total} vaka çalışmasından {current}.",
       "emptyTitle": "Henüz vaka çalışması yok",
-      "emptyDescription": "İlk kaydı yayımlamak için case.json ve ekran görüntüsü içeren bir vaka klasörü ekleyin.",
+      "emptyDescription": "Bu görünümde henüz proje bulunmuyor.",
       "categories": {
         "all": "Tüm seçilenler",
         "web": "Web platformları",
@@ -107,7 +107,7 @@
       "slideStatus": "Кейс {current} / {total}",
       "slideLabel": "Кейс {current} из {total}",
       "emptyTitle": "Кейсов пока нет",
-      "emptyDescription": "Добавьте папку кейса с case.json и снимком экрана, чтобы опубликовать первую запись.",
+      "emptyDescription": "В этом разделе пока нет проектов.",
       "categories": {
         "all": "Все выбранные",
         "web": "Веб-платформы",

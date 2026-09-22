@@ -19,7 +19,7 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Enterprise platform",
+      "tag": "Customer experience",
       "title": "NiCE",
       "summary": "Provides customer-experience solutions that help organizations manage customer interactions and contact-center operations.",
       "imageAlt": "NiCE customer experience AI platform homepage",
@@ -31,38 +31,38 @@
       }
     },
     "uk": {
-      "tag": "Enterprise-платформа",
+      "tag": "Взаємодія з клієнтами",
       "title": "NiCE",
       "summary": "Пропонує рішення для клієнтського досвіду, взаємодії з клієнтами та роботи контакт-центрів.",
       "imageAlt": "Головна сторінка платформи ШІ для клієнтського досвіду NiCE",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack розробник"
         }
       }
     },
     "tr": {
-      "tag": "Kurumsal platform",
+      "tag": "Müşteri deneyimi",
       "title": "NiCE",
       "summary": "Kuruluşların müşteri etkileşimlerini ve iletişim merkezi operasyonlarını yönetmesine yardımcı olan müşteri deneyimi çözümleri sunar.",
       "imageAlt": "NiCE müşteri deneyimi yapay zekâ platformunun ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Full-stack Developer"
+          "value": "Full-stack Geliştirici"
         }
       }
     },
     "uk-ru": {
-      "tag": "Enterprise-платформа",
+      "tag": "Взаимодействие с клиентами",
       "title": "NiCE",
       "summary": "Предлагает решения для клиентского опыта, взаимодействия с клиентами и работы контакт-центров.",
       "imageAlt": "Главная страница платформы ИИ для клиентского опыта NiCE",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack разработчик"
         }
       }
     }

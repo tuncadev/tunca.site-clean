@@ -42,7 +42,7 @@ export function ProjectFilters({ query, options, active }: { query: ProjectQuery
         <div className="additional-filters">
           <SelectFilter name="capability" label="Work types" value={query.capability} options={options.capabilities} />
           <SelectFilter name="context" label="Contexts" value={query.context} options={[...options.contexts, { value: "unspecified", label: "Not yet specified" }]} />
-          <SelectFilter name="lang" label="Content language" value={query.lang} options={[{ value: "en", label: "English" }, { value: "uk", label: "Українська" }, { value: "tr", label: "Türkçe" }, { value: "uk-ru", label: "Русский" }]} />
+          <SelectFilter name="lang" label="Project language" value={query.lang} options={[{ value: "en", label: "English" }, { value: "uk", label: "Українська" }, { value: "tr", label: "Türkçe" }, { value: "uk-ru", label: "Русский" }]} />
         </div>
       </details>
     </form>

@@ -1,10 +1,11 @@
+import { publicMetadata } from "../../../../shared/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AboutIntroduction, AboutStory } from "@/components/about/about-story";
 import { AboutDetails } from "@/components/about/about-details";
 import "@/styles/about.css";
 
-export const metadata: Metadata = { title: "About Ozgur Murat Tunca", description: "Senior full-stack developer and technical lead with 20+ years of experience. Based in Odesa, building web platforms, AI integrations and automation." };
+export const metadata: Metadata = { title: "About Ozgur Murat Tunca", ...publicMetadata("About Ozgur Murat Tunca", "Senior full-stack developer and technical lead with 20+ years of experience. Based in Odesa, building web platforms, AI integrations and automation.", "/simple/about/") };
 export default function AboutPage() {
   return <div className="about-page"><AboutIntroduction /><AboutStory /><AboutDetails />
     <section className="about-contact container" aria-labelledby="about-contact-title">

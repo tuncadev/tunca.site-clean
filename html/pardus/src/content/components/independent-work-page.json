@@ -34,8 +34,8 @@
       "windowTitle": "Independent Work",
       "eyebrow": "Personal tools · Local builds",
       "title": "Independent Work",
-      "description": "Local tools and personal builds made to support my own workflows, sailing interests, and experiments with AI-assisted development.",
-      "note": "These are personal or local builds. Availability varies; this page does not imply an open-source or public release.",
+      "description": "Personal applications for desktop assistance and everyday tasks.",
+      "note": "These are personal projects; a public download is not available for every tool.",
       "groups": {
         "ai-automation": {
           "label": "AI & automation tools"
@@ -52,8 +52,8 @@
       "windowTitle": "Незалежні проєкти",
       "eyebrow": "Особисті інструменти · Локальні розробки",
       "title": "Незалежні проєкти",
-      "description": "Локальні інструменти та особисті розробки, створені для власних робочих процесів, захоплення вітрильним спортом і експериментів зі ШІ-розробкою.",
-      "note": "Це особисті або локальні проєкти. Їх доступність різниться; ця сторінка не означає, що вони мають відкритий код або публічний реліз.",
+      "description": "Особисті застосунки для роботи на комп’ютері та повсякденних завдань.",
+      "note": "Це особисті проєкти; не всі інструменти доступні для публічного завантаження.",
       "groups": {
         "ai-automation": {
           "label": "ШІ та автоматизація"
@@ -70,8 +70,8 @@
       "windowTitle": "Bağımsız Çalışmalar",
       "eyebrow": "Kişisel araçlar · Yerel yapımlar",
       "title": "Bağımsız Çalışmalar",
-      "description": "Kendi iş akışlarımı, yelken ilgimi ve yapay zekâ destekli geliştirme denemelerimi desteklemek için oluşturduğum yerel araçlar ve kişisel yapımlar.",
-      "note": "Bunlar kişisel veya yerel projelerdir. Erişilebilirlikleri değişir; bu sayfa açık kaynak ya da herkese açık bir sürüm olduğunu ima etmez.",
+      "description": "Masaüstü kullanımı ve günlük işler için kişisel uygulamalar.",
+      "note": "Bunlar kişisel projelerdir; her araç herkese açık olarak indirilemeyebilir.",
       "groups": {
         "ai-automation": {
           "label": "Yapay zekâ ve otomasyon araçları"
@@ -88,8 +88,8 @@
       "windowTitle": "Независимые проекты",
       "eyebrow": "Личные инструменты · Локальные разработки",
       "title": "Независимые проекты",
-      "description": "Локальные инструменты и личные разработки, созданные для собственных рабочих процессов, увлечения парусным спортом и экспериментов с ИИ-разработкой.",
-      "note": "Это личные или локальные проекты. Их доступность различается; эта страница не подразумевает открытый исходный код или публичный релиз.",
+      "description": "Личные приложения для работы на компьютере и повседневных задач.",
+      "note": "Это личные проекты; не все инструменты доступны для публичного скачивания.",
       "groups": {
         "ai-automation": {
           "label": "ИИ и автоматизация"

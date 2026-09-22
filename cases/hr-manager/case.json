@@ -26,43 +26,43 @@
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "AI-рекрутинг",
+      "tag": "ШІ-рекрутинг",
       "title": "HR Manager",
       "summary": "Допомагає рекрутерам порівнювати резюме кандидатів із вимогами вакансій та оцінювати відповідність.",
       "imageAlt": "Зображення-заповнювач для HR Manager",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "AI işe alım",
+      "tag": "Yapay zekâ işe alım",
       "title": "HR Manager",
       "summary": "İşe alım ekiplerinin aday özgeçmişlerini iş gereksinimleriyle karşılaştırmasına ve uygunluğu değerlendirmesine yardımcı olur.",
       "imageAlt": "Yer tutucu görsel: HR Manager",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "AI-рекрутинг",
+      "tag": "ИИ-рекрутинг",
       "title": "HR Manager",
       "summary": "Помогает рекрутерам сравнивать резюме кандидатов с требованиями вакансий и оценивать соответствие.",
       "imageAlt": "Изображение-заполнитель для HR Manager",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

@@ -22,11 +22,11 @@
       "tag": "Spend management",
       "title": "PayEm",
       "summary": "Helps finance teams manage company spending, purchasing, approvals, and supplier payments.",
-      "imageAlt": "Placeholder image for PayEm",
+      "imageAlt": "PayEm — project preview",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
@@ -34,11 +34,11 @@
       "tag": "Управління витратами",
       "title": "PayEm",
       "summary": "Допомагає фінансовим командам керувати витратами компанії, закупівлями, погодженнями та оплатою постачальникам.",
-      "imageAlt": "Зображення-заповнювач для PayEm",
+      "imageAlt": "PayEm — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
@@ -46,11 +46,11 @@
       "tag": "Harcama yönetimi",
       "title": "PayEm",
       "summary": "Finans ekiplerinin şirket harcamalarını, satın almayı, onayları ve tedarikçi ödemelerini yönetmesine yardımcı olur.",
-      "imageAlt": "Yer tutucu görsel: PayEm",
+      "imageAlt": "PayEm — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
@@ -58,11 +58,11 @@
       "tag": "Управление расходами",
       "title": "PayEm",
       "summary": "Помогает финансовым командам управлять расходами компании, закупками, согласованиями и оплатой поставщикам.",
-      "imageAlt": "Изображение-заполнитель для PayEm",
+      "imageAlt": "PayEm — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

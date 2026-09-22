@@ -38,9 +38,9 @@
         "position": "Part {current} / {total}",
         "slideLabel": "Story part {current} of {total}",
         "slides": [
-          "My journey with computers started pretty early with Amstrad machines back in my preschool years. Since then, programming has somehow always been part of my life, whether professionally, through personal projects, or simply because I enjoy figuring out how things work and making them work better.\n\nI wouldn't describe myself as the kind of programmer who keeps thousands of lines of syntax memorized and can reproduce an entire framework from memory. I could probably train my brain to do that, but I'd rather keep some of that storage space for my family, sailing, traveling, and the other things I enjoy in life.\n\nWhat I am very good at is understanding systems, logic, patterns, and learning fast.",
-          "Give me a programming language or framework I've never worked with before, and I can usually become productive with it surprisingly quickly. Once you understand how programming works, a new language is mostly a different way of expressing the same ideas.\n\nMaybe being good with human languages helps too. Turkish is my native language, I speak English and Russian comfortably enough to live and work in them, and my Ukrainian has reached the slightly ridiculous level where I can deal with my own accounting, contracts, government services, and legislation without running away screaming.\n\nI approach programming in a similar way.",
-          "I don't particularly care about being \"a PHP developer\", \"a Python developer\", or \"a JavaScript developer\". Those are tools. What interests me is the problem: understanding it properly, choosing the right tools, designing a sensible structure, and building something that actually works.\n\nOver the years I've worked with web applications, WordPress, APIs, databases, automation, Python applications, AI integrations, e-commerce systems, and plenty of strange problems that didn't fit neatly into any particular category.\n\nAnd that's probably the part of development I enjoy most."
+          "My interest in computers began with Amstrad machines in my preschool years. Programming has remained part of my life through professional work and personal projects. I enjoy understanding how things work and finding ways to improve them.\n\nOutside work, I spend time with my family, sail, travel, and play guitar.",
+          "Learning is a regular part of my work. My understanding of systems, logic, and patterns helps me work with unfamiliar programming languages and frameworks.\n\nTurkish is my native language. I use English and Russian for work, and Ukrainian in daily life and administrative matters.",
+          "I work with web applications, WordPress, APIs, databases, automation, ecommerce, and AI integrations. The problem and the people who will use the result guide my choice of tools.\n\nI particularly enjoy work that requires me to connect different systems or learn something new."
         ]
       },
       "primaryAction": "Browse the projects",
@@ -84,8 +84,8 @@
     "uk": {
       "windowTitle": "Про мене",
       "eyebrow": "Старший full-stack розробник / Технічний лід",
-      "titleLead": "Розробник і",
-      "titleAccent": "системний мислитель.",
+      "titleLead": "Дайте мені завдання, ",
+      "titleAccent": "якого я ще не робив!",
       "story": {
         "carouselLabel": "Моя історія в програмуванні",
         "continueReading": "Читати далі",
@@ -94,9 +94,9 @@
         "position": "Частина {current} / {total}",
         "slideLabel": "Частина історії {current} із {total}",
         "slides": [
-          "Моя подорож у світ комп’ютерів почалася досить рано — з машин Amstrad ще в дошкільні роки. Відтоді програмування так чи інакше завжди було частиною мого життя: у професійній роботі, особистих проєктах або просто тому, що мені подобається з’ясовувати, як усе влаштовано, і робити так, щоб воно працювало краще.\n\nЯ б не назвав себе програмістом, який тримає в пам’яті тисячі рядків синтаксису й може відтворити цілий фреймворк напам’ять. Напевно, я міг би натренувати мозок і для цього, але волію залишити трохи місця для сім’ї, вітрильного спорту, подорожей та інших речей, які люблю.\n\nНатомість я дуже добре розумію системи, логіку й закономірності та швидко навчаюся.",
-          "Дайте мені мову програмування або фреймворк, з якими я раніше не працював, — і зазвичай я напрочуд швидко починаю працювати продуктивно. Коли розумієш, як працює програмування, нова мова — це здебільшого просто інший спосіб висловити ті самі ідеї.\n\nМожливо, допомагає й те, що мені легко даються людські мови. Турецька — моя рідна; англійською та російською я володію достатньо вільно, щоб жити й працювати, а українська вже дійшла до трохи абсурдного рівня: я сам розбираюся з бухгалтерією, договорами, державними послугами й законодавством, не тікаючи з криками.\n\nДо програмування я ставлюся так само.",
-          "Мені не надто важливо називатися «PHP-розробником», «Python-розробником» чи «JavaScript-розробником». Це лише інструменти. Мене цікавить сама задача: правильно її зрозуміти, обрати доречні інструменти, спроєктувати розумну структуру й створити те, що справді працює.\n\nЗа ці роки я працював із вебзастосунками, WordPress, API, базами даних, автоматизацією, Python-застосунками, інтеграціями ШІ, e-commerce системами та безліччю дивних задач, які не вкладалися в жодну чітку категорію.\n\nІ, мабуть, саме ця частина розробки подобається мені найбільше."
+          "Мій інтерес до комп’ютерів почався з Amstrad ще в дошкільні роки. Відтоді програмування залишається частиною мого життя — у професійній роботі й особистих проєктах. Мені подобається розбиратися, як усе працює, і знаходити способи це покращити.\n\nПоза роботою я проводжу час із сім’єю, ходжу під вітрилами, подорожую та граю на гітарі.",
+          "Навчання — звична частина моєї роботи. Розуміння систем, логіки й закономірностей допомагає мені працювати з новими мовами програмування та фреймворками.\n\nТурецька — моя рідна мова. Англійську та російську використовую в роботі, а українську — у повсякденному житті й адміністративних справах.",
+          "Я працюю з вебзастосунками, WordPress, API, базами даних, автоматизацією, електронною комерцією та інтеграціями ШІ. Обираючи інструменти, враховую задачу й потреби людей, які користуватимуться результатом.\n\nОсобливо люблю роботу, у якій потрібно поєднати різні системи або навчитися чогось нового."
         ]
       },
       "primaryAction": "Переглянути проєкти",
@@ -140,8 +140,8 @@
     "tr": {
       "windowTitle": "Ben Kimim?",
       "eyebrow": "Kıdemli Full-stack Geliştirici / Teknik Lider",
-      "titleLead": "Geliştirici ve",
-      "titleAccent": "sistem düşünürü.",
+      "titleLead": "Bana daha önce ",
+      "titleAccent": "yapmadığım bir iş verin!",
       "story": {
         "carouselLabel": "Programlama hikâyem",
         "continueReading": "Okumaya devam et",
@@ -150,9 +150,9 @@
         "position": "Bölüm {current} / {total}",
         "slideLabel": "{total} hikâye bölümünden {current}.",
         "slides": [
-          "Bilgisayarlarla yolculuğum oldukça erken, daha okul öncesi yıllarımda Amstrad makineleriyle başladı. O zamandan beri programlama; profesyonel olarak, kişisel projeler aracılığıyla ya da yalnızca bir şeylerin nasıl çalıştığını anlayıp onları daha iyi hâle getirmekten keyif aldığım için, bir şekilde hep hayatımın parçası oldu.\n\nKendimi binlerce satır sözdizimini ezberinde tutan ve bütün bir framework'ü hafızadan yeniden yazabilen türden bir programcı olarak tanımlamam. Muhtemelen beynimi buna da alıştırabilirdim; ama o alanın bir kısmını ailem, yelken, seyahat ve hayattan keyif aldığım diğer şeyler için ayırmayı tercih ederim.\n\nGerçekten iyi olduğum şey; sistemleri, mantığı ve örüntüleri anlamak ve hızlı öğrenmektir.",
-          "Bana daha önce hiç çalışmadığım bir programlama dili ya da framework verin; genellikle şaşırtıcı derecede kısa sürede üretken hâle gelebilirim. Programlamanın nasıl çalıştığını kavradığınızda, yeni bir dil çoğunlukla aynı fikirleri ifade etmenin farklı bir yoludur.\n\nİnsan dillerine yatkın olmam da yardımcı oluyor olabilir. Türkçe ana dilim; İngilizce ve Rusçayı bu dillerde yaşayıp çalışabilecek kadar rahat konuşuyorum. Ukraynacam ise kendi muhasebemi, sözleşmelerimi, devlet hizmetlerini ve mevzuatı çığlık atarak kaçmadan halledebileceğim kadar hafifçe absürt bir seviyeye ulaştı.\n\nProgramlamaya da benzer şekilde yaklaşıyorum.",
-          "Kendimi “PHP geliştiricisi”, “Python geliştiricisi” ya da “JavaScript geliştiricisi” olarak tanımlamak pek umurumda değil. Bunlar araçtır. Beni ilgilendiren problemdir: onu doğru anlamak, doğru araçları seçmek, mantıklı bir yapı tasarlamak ve gerçekten çalışan bir şey ortaya çıkarmak.\n\nYıllar içinde web uygulamaları, WordPress, API'ler, veritabanları, otomasyon, Python uygulamaları, yapay zekâ entegrasyonları, e-ticaret sistemleri ve hiçbir kategoriye tam olarak sığmayan pek çok tuhaf problem üzerinde çalıştım.\n\nMuhtemelen geliştirme sürecinde en çok keyif aldığım kısım da bu."
+          "Bilgisayarlara ilgim okul öncesi yıllarımda Amstrad ile başladı. O zamandan beri programlama, hem mesleki çalışmalarımda hem de kişisel projelerimde hayatımın bir parçası. Bir şeyin nasıl çalıştığını anlamaktan ve onu geliştirecek yollar bulmaktan keyif alıyorum.\n\nİş dışında ailemle vakit geçiriyor, yelken yapıyor, seyahat ediyor ve gitar çalıyorum.",
+          "Öğrenmek işimin doğal bir parçası. Sistemleri, mantığı ve örüntüleri anlamak, yeni programlama dilleri ve framework’lerle çalışmama yardımcı oluyor.\n\nTürkçe ana dilim. İş hayatında İngilizce ve Rusça, günlük yaşamda ve idari işlerde ise Ukraynaca kullanıyorum.",
+          "Web uygulamaları, WordPress, API’ler, veritabanları, otomasyon, e-ticaret ve yapay zekâ entegrasyonları üzerinde çalışıyorum. Araç seçimimi, çözülmesi gereken sorun ve sonucu kullanacak insanların ihtiyaçları belirliyor.\n\nÖzellikle farklı sistemleri bir araya getirmeyi veya yeni bir şey öğrenmeyi gerektiren işleri seviyorum."
         ]
       },
       "primaryAction": "Projeleri incele",
@@ -196,8 +196,8 @@
     "uk-ru": {
       "windowTitle": "Обо мне",
       "eyebrow": "Старший full-stack разработчик / Технический лид",
-      "titleLead": "Разработчик и",
-      "titleAccent": "системный мыслитель.",
+      "titleLead": "Дайте мне задачу, ",
+      "titleAccent": "которой я ещё не занимался!",
       "story": {
         "carouselLabel": "Моя история в программировании",
         "continueReading": "Читать дальше",
@@ -206,9 +206,9 @@
         "position": "Часть {current} / {total}",
         "slideLabel": "Часть истории {current} из {total}",
         "slides": [
-          "Моё знакомство с компьютерами началось довольно рано — с машин Amstrad ещё в дошкольные годы. С тех пор программирование так или иначе всегда было частью моей жизни: в профессиональной работе, личных проектах или просто потому, что мне нравится разбираться, как всё устроено, и заставлять это работать лучше.\n\nЯ бы не назвал себя программистом, который держит в памяти тысячи строк синтаксиса и может по памяти воспроизвести целый фреймворк. Наверное, я мог бы натренировать мозг и для этого, но предпочитаю оставить немного места для семьи, парусного спорта, путешествий и других вещей, которые люблю.\n\nЗато я очень хорошо понимаю системы, логику и закономерности и быстро учусь.",
-          "Дайте мне язык программирования или фреймворк, с которыми я раньше не работал, — и обычно я удивительно быстро начинаю работать продуктивно. Когда понимаешь, как устроено программирование, новый язык — это в основном просто другой способ выразить те же идеи.\n\nВозможно, помогает и склонность к человеческим языкам. Турецкий — мой родной; английским и русским я владею достаточно свободно, чтобы жить и работать, а украинский уже дошёл до слегка абсурдного уровня: я сам разбираюсь с бухгалтерией, договорами, государственными услугами и законодательством, не убегая с криками.\n\nК программированию я подхожу так же.",
-          "Мне не особенно важно называться «PHP-разработчиком», «Python-разработчиком» или «JavaScript-разработчиком». Это инструменты. Меня интересует сама задача: правильно её понять, выбрать подходящие инструменты, спроектировать разумную структуру и создать то, что действительно работает.\n\nЗа эти годы я работал с веб-приложениями, WordPress, API, базами данных, автоматизацией, Python-приложениями, интеграциями ИИ, e-commerce системами и множеством странных задач, которые не вписывались ни в одну чёткую категорию.\n\nИ, пожалуй, именно эта часть разработки нравится мне больше всего."
+          "Мой интерес к компьютерам начался с Amstrad ещё в дошкольные годы. С тех пор программирование остаётся частью моей жизни — в профессиональной работе и личных проектах. Мне нравится разбираться, как всё устроено, и находить способы это улучшить.\n\nВне работы я провожу время с семьёй, хожу под парусом, путешествую и играю на гитаре.",
+          "Обучение — привычная часть моей работы. Понимание систем, логики и закономерностей помогает мне работать с новыми языками программирования и фреймворками.\n\nТурецкий — мой родной язык. Английский и русский использую в работе, а украинский — в повседневной жизни и административных вопросах.",
+          "Я работаю с веб-приложениями, WordPress, API, базами данных, автоматизацией, электронной коммерцией и интеграциями ИИ. При выборе инструментов учитываю задачу и потребности людей, которые будут пользоваться результатом.\n\nОсобенно люблю работу, в которой нужно соединить разные системы или научиться чему-то новому."
         ]
       },
       "primaryAction": "Посмотреть проекты",

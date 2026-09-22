@@ -5,45 +5,45 @@
     "en": {
       "metadata": {
         "title": "Independent Work",
-        "description": "Personal tools, learning systems, desktop integrations, and experiments that can be discussed without exposing client-confidential work."
+        "description": "Personal applications for desktop assistance and everyday tasks."
       },
       "content": {
         "kicker": "Owned experiments and systems",
         "title": "Independent Work",
-        "description": "Projects where the problem, implementation, and learning can be shown more openly."
+        "description": "Personal applications for desktop assistance and everyday tasks."
       }
     },
     "uk": {
       "metadata": {
         "title": "Незалежні проєкти",
-        "description": "Особисті інструменти, навчальні системи, desktop-інтеграції та експерименти, які можна обговорювати без розкриття конфіденційної клієнтської роботи."
+        "description": "Особисті застосунки для роботи на комп’ютері та повсякденних завдань."
       },
       "content": {
         "kicker": "Власні експерименти та системи",
         "title": "Незалежні проєкти",
-        "description": "Проєкти, у яких можна відкритіше показати задачу, реалізацію та отриманий досвід."
+        "description": "Особисті застосунки для роботи на комп’ютері та повсякденних завдань."
       }
     },
     "tr": {
       "metadata": {
         "title": "Bağımsız Çalışmalar",
-        "description": "Müşteriye özel gizli çalışmaları açığa çıkarmadan anlatılabilen kişisel araçlar, öğrenme sistemleri, masaüstü entegrasyonları ve deneyler."
+        "description": "Masaüstü kullanımı ve günlük işler için kişisel uygulamalar."
       },
       "content": {
         "kicker": "Kişisel deneyler ve sistemler",
         "title": "Bağımsız Çalışmalar",
-        "description": "Problemin, uygulamanın ve edinilen deneyimin daha açık biçimde paylaşılabildiği projeler."
+        "description": "Masaüstü kullanımı ve günlük işler için kişisel uygulamalar."
       }
     },
     "uk-ru": {
       "metadata": {
         "title": "Независимые проекты",
-        "description": "Личные инструменты, учебные системы, desktop-интеграции и эксперименты, которые можно обсуждать без раскрытия конфиденциальной клиентской работы."
+        "description": "Личные приложения для работы на компьютере и повседневных задач."
       },
       "content": {
         "kicker": "Собственные эксперименты и системы",
         "title": "Независимые проекты",
-        "description": "Проекты, в которых можно открытее показать задачу, реализацию и полученный опыт."
+        "description": "Личные приложения для работы на компьютере и повседневных задач."
       }
     }
   }

@@ -26,43 +26,43 @@
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "AI-аналіз контенту",
+      "tag": "ШІ-аналіз контенту",
       "title": "Buyer Personas Validator",
       "summary": "Допомагає маркетинговим командам оцінити, чи відповідає контент пріоритетам цільових аудиторій.",
       "imageAlt": "Зображення-заповнювач для Buyer Personas Validator",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "AI içerik analizi",
+      "tag": "Yapay zekâ içerik analizi",
       "title": "Buyer Personas Validator",
       "summary": "Pazarlama ekiplerinin içeriklerinin hedef kitle önceliklerine uygunluğunu değerlendirmesine yardımcı olur.",
       "imageAlt": "Yer tutucu görsel: Buyer Personas Validator",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "AI-анализ контента",
+      "tag": "ИИ-анализ контента",
       "title": "Buyer Personas Validator",
       "summary": "Помогает маркетинговым командам оценить, соответствует ли контент приоритетам целевых аудиторий.",
       "imageAlt": "Изображение-заполнитель для Buyer Personas Validator",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

@@ -19,50 +19,50 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "AI construction",
+      "tag": "Construction technology",
       "title": "Buildots",
       "summary": "Helps construction teams track site progress, identify delays, and plan project delivery.",
-      "imageAlt": "Placeholder image for Buildots",
+      "imageAlt": "Buildots — project preview",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "AI у будівництві",
+      "tag": "Будівельні технології",
       "title": "Buildots",
       "summary": "Допомагає будівельним командам відстежувати хід робіт, виявляти затримки й планувати завершення проєктів.",
-      "imageAlt": "Зображення-заповнювач для Buildots",
+      "imageAlt": "Buildots — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "İnşaat için AI",
+      "tag": "İnşaat teknolojisi",
       "title": "Buildots",
       "summary": "İnşaat ekiplerinin saha ilerlemesini izlemesine, gecikmeleri belirlemesine ve proje teslimini planlamasına yardımcı olur.",
-      "imageAlt": "Yer tutucu görsel: Buildots",
+      "imageAlt": "Buildots — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "AI в строительстве",
+      "tag": "Строительные технологии",
       "title": "Buildots",
       "summary": "Помогает строительным командам отслеживать ход работ, выявлять задержки и планировать завершение проектов.",
-      "imageAlt": "Изображение-заполнитель для Buildots",
+      "imageAlt": "Buildots — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

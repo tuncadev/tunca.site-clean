@@ -4,7 +4,7 @@
   "locales": {
     "en": {
       "metadata": {
-        "title": "Who am I? — PARRDUS-SOLUTIONS",
+        "title": "Who am I?",
         "description": "Meet Ozgur Murat Tunca, a full-stack developer and technical lead building WordPress, Next.js, commerce, automation, and AI systems."
       },
       "content": {
@@ -15,7 +15,7 @@
     },
     "uk": {
       "metadata": {
-        "title": "Про мене — PARRDUS-SOLUTIONS",
+        "title": "Про мене",
         "description": "Познайомтеся з Ozgur Murat Tunca — full-stack розробником і технічним лідом, який створює системи на WordPress і Next.js, e-commerce рішення, автоматизацію та ШІ-інструменти."
       },
       "content": {
@@ -26,7 +26,7 @@
     },
     "tr": {
       "metadata": {
-        "title": "Ben Kimim? — PARRDUS-SOLUTIONS",
+        "title": "Ben Kimim?",
         "description": "WordPress, Next.js, e-ticaret, otomasyon ve yapay zekâ sistemleri geliştiren full-stack geliştirici ve teknik lider Özgür Murat Tunca ile tanışın."
       },
       "content": {
@@ -37,7 +37,7 @@
     },
     "uk-ru": {
       "metadata": {
-        "title": "Обо мне — PARRDUS-SOLUTIONS",
+        "title": "Обо мне",
         "description": "Познакомьтесь с Ozgur Murat Tunca — full-stack разработчиком и техническим лидом, который создаёт системы на WordPress и Next.js, e-commerce решения, автоматизацию и ИИ-инструменты."
       },
       "content": {

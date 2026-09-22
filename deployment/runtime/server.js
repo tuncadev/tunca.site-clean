@@ -18,7 +18,20 @@ const serve = sirv(path.join(__dirname, 'public'), {
   },
 });
 
+const notFoundPages = Object.fromEntries(['en', 'uk', 'tr', 'uk-ru'].map(locale => {
+  const file = path.join(__dirname, 'public/pardus', locale, '404.html');
+  return [locale, fs.existsSync(file) ? fs.readFileSync(file) : Buffer.from('Page not found')];
+}));
+const default404File = path.join(__dirname, 'public/404.html');
+const default404 = fs.existsSync(default404File) ? fs.readFileSync(default404File) : Buffer.from('Page not found');
+const robotsFile = path.join(__dirname, 'public/robots.txt');
+const dashboardSlug = (process.env.DASHBOARD_SLUG || 'dashboard').replace(/^\/+|\/+$/g, '');
+const robots = fs.existsSync(robotsFile) ? fs.readFileSync(robotsFile, 'utf8').replace('Disallow: /dashboard', 'Disallow: /dashboard\nDisallow: /' + dashboardSlug) : '';
 const server = http.createServer(async (req, res) => {
+  if (req.url.split('?')[0] === '/robots.txt' && ['GET', 'HEAD'].includes(req.method) && robots) {
+    res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-cache' });
+    res.end(req.method === 'HEAD' ? undefined : robots); return;
+  }
   try {
     if (await backend(req, res)) return;
   } catch {
@@ -32,8 +45,9 @@ const server = http.createServer(async (req, res) => {
     return;
   }
   serve(req, res, () => {
-    res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
-    res.end(req.method === 'HEAD' ? undefined : 'Not found');
+    const locale = /^\/pardus\/(en|uk|tr|uk-ru)(?:\/|$)/.exec(req.url.split('?')[0])?.[1];
+    res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, follow', 'Cache-Control': 'no-store' });
+    res.end(req.method === 'HEAD' ? undefined : locale ? notFoundPages[locale] : default404);
   });
 });
 

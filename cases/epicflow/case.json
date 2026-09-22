@@ -19,50 +19,50 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Product platform",
+      "tag": "Project management",
       "title": "Epicflow",
       "summary": "Helps organizations coordinate multiple projects, balance team workloads, and plan resources.",
-      "imageAlt": "Placeholder image for Epicflow",
+      "imageAlt": "Epicflow — project preview",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "Продуктова платформа",
+      "tag": "Керування проєктами",
       "title": "Epicflow",
       "summary": "Допомагає організаціям координувати кілька проєктів, збалансовувати навантаження команд і планувати ресурси.",
-      "imageAlt": "Зображення-заповнювач для Epicflow",
+      "imageAlt": "Epicflow — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "Ürün platformu",
+      "tag": "Proje yönetimi",
       "title": "Epicflow",
       "summary": "Kuruluşların birden fazla projeyi koordine etmesine, ekip iş yüklerini dengelemesine ve kaynakları planlamasına yardımcı olur.",
-      "imageAlt": "Yer tutucu görsel: Epicflow",
+      "imageAlt": "Epicflow — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "Продуктовая платформа",
+      "tag": "Управление проектами",
       "title": "Epicflow",
       "summary": "Помогает организациям координировать несколько проектов, балансировать нагрузку команд и планировать ресурсы.",
-      "imageAlt": "Изображение-заполнитель для Epicflow",
+      "imageAlt": "Epicflow — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

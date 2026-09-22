@@ -22,7 +22,7 @@
   <section class="arrival" aria-labelledby="arrival-title" data-arrival hidden>
     <p class="scene-eyebrow">GOOD TO HAVE YOU HERE</p><h1 id="arrival-title" tabindex="-1">Hello. I’m Ozgur Murat Tunca.</h1>
     <p class="arrival-description" data-selection-message></p>
-    <p class="arrival-note">This is the opening-page preview.</p>
+    <p class="arrival-note">Explore my projects, experience, and ways to work together.</p>
     <button data-track="selector.opening-scene.button-1" class="reopen-choice" type="button" data-reopen>Choose your experience <span aria-hidden="true">↗</span></button>
   </section>
   <dialog class="welcome-dialog" aria-labelledby="welcome-title" aria-describedby="welcome-description" data-welcome>
@@ -64,6 +64,6 @@
       <footer class="welcome-footer"><span>Two ways in. Same curious mind.</span><% if (variant !== 'atmosphere') { %><%- include('opening-variants.html', { variant }) %><% } %></footer>
     </div>
   </dialog>
-  <noscript><section class="no-script-message"><h1>Choose your experience</h1><p>Enable JavaScript to try the two opening-page options.</p><% if (variant !== 'atmosphere') { %><%- include('opening-variants.html', { variant }) %><% } %></section></noscript>
+  <noscript><section class="no-script-message"><h1>Choose your experience</h1><p><a href="/simple/">Explore the Simple portfolio</a> or <a href="/pardus/en/">open the desktop-style portfolio</a>.</p><% if (variant !== 'atmosphere') { %><%- include('opening-variants.html', { variant }) %><% } %></section></noscript>
 </main>
 <footer class="opening-footer"><span>INDEPENDENT THINKING. CONNECTED SYSTEMS.</span><span>ODESA, UKRAINE <span class="footer-plus" aria-hidden="true">+</span> WORKING WORLDWIDE</span></footer>

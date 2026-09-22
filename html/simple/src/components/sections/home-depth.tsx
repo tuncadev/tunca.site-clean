@@ -28,7 +28,7 @@ export function HomeDepth({ projects }: { projects: ProjectPreview[] }) {
     setIndex((value) => (value + step + slides.length) % slides.length);
   }
 
-  return <section className="home-depth"><div className="container"><div className="home-section-heading"><p className="technical-label">02 / Engineering depth</p><h2>From interface<br />to implementation.</h2><p>Independent applications and tools for everyday tasks.</p></div>
+  return <section className="home-depth"><div className="container"><div className="home-section-heading"><p className="technical-label">02 / Applications & tools</p><h2>Tools for<br />everyday work.</h2><p>Applications and tools for research, recruitment, and desktop tasks.</p></div>
     <div className="depth-slider">
       <LazyMotion features={domAnimation}>
         <div className="depth-projects">
@@ -36,7 +36,7 @@ export function HomeDepth({ projects }: { projects: ProjectPreview[] }) {
             <m.article key={current.project.id} className={`depth-project depth-project-0 depth-tone-${index % 3}`} custom={direction} variants={slideVariants}
               initial="enter" animate="center" exit="exit" transition={{ duration: reduced ? 0 : .32, ease: [.2, .7, .3, 1] }}>
               <div className="depth-visual">{current.project.cover ? <Image src={current.project.cover.src} alt={current.project.cover.alt} width={current.project.cover.width} height={current.project.cover.height} sizes="(max-width: 700px) 90vw, 40vw" />
-                : <div className="depth-composition"><span className="technical-label">{current.selection.label} / Documented scope</span><ul>{current.selection.markers.map((marker) => <li key={marker}>{marker}</li>)}</ul></div>}</div>
+                : <div className="depth-composition"><span className="technical-label">{current.selection.label} / Features</span><ul>{current.selection.markers.map((marker) => <li key={marker}>{marker}</li>)}</ul></div>}</div>
               <div className="depth-story"><p className="technical-label">{String(index + 1).padStart(2, "0")} / {current.selection.label} / {current.project.role}</p><h3><Link data-track="simple.home-depth.link-1" href={`/work/${current.project.slug}`}>{current.project.title} ↗</Link></h3><p className="depth-problem">{current.project.summary}</p></div>
             </m.article>
           </AnimatePresence>

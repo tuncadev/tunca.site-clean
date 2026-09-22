@@ -39,8 +39,8 @@
       "eyebrow": "Senior Full-stack Developer / Technical Lead",
       "title": "About Ozgur Murat Tunca",
       "intro": [
-        "I’m Ozgur Murat Tunca, a full-stack developer and lead WordPress developer with more than 20 years of hands-on experience building web systems, from WordPress and headless architectures to Next.js and React applications.",
-        "Based in Odesa, Ukraine, I work across APIs, databases, automation, ecommerce, and AI integrations with a systems-first mindset: understand how the pieces fit together before writing the first line of code."
+        "I’m Ozgur Murat Tunca, a senior full-stack developer and technical lead with more than 20 years of development experience. My work includes WordPress, headless websites, and applications built with Next.js and React.",
+        "Based in Odesa, Ukraine, I work with APIs, databases, automation, ecommerce, and AI integrations. I start by understanding the existing system and what people need from it."
       ],
       "facts": {
         "name": {
@@ -72,11 +72,11 @@
         },
         "english": {
           "label": "English",
-          "value": "Comfortable working language"
+          "value": "Working language"
         },
         "russian": {
           "label": "Russian",
-          "value": "Comfortable working language"
+          "value": "Working language"
         },
         "ukrainian": {
           "label": "Ukrainian",
@@ -109,8 +109,8 @@
       "eyebrow": "Старший full-stack розробник / Технічний лід",
       "title": "Про Ozgur Murat Tunca",
       "intro": [
-        "Я Ozgur Murat Tunca, full-stack розробник і провідний WordPress розробник із понад 20-річним практичним досвідом створення вебсистем: від WordPress і headless-архітектур до застосунків на Next.js і React.",
-        "Я працюю в Одесі, Україна, з API, базами даних, автоматизацією, e-commerce та інтеграціями ШІ. Мій підхід системний: спочатку зрозуміти, як поєднуються всі частини, і лише потім писати перший рядок коду."
+        "Я Ozgur Murat Tunca — старший full-stack розробник і технічний лід із понад 20-річним досвідом розробки. Працюю з WordPress, headless-сайтами та застосунками на Next.js і React.",
+        "Живу в Одесі, Україна. Працюю з API, базами даних, автоматизацією, електронною комерцією та інтеграціями ШІ. Починаю з вивчення наявної системи й потреб її користувачів."
       ],
       "facts": {
         "name": {
@@ -142,11 +142,11 @@
         },
         "english": {
           "label": "Англійська",
-          "value": "Вільна робоча мова"
+          "value": "Робоча мова"
         },
         "russian": {
           "label": "Російська",
-          "value": "Вільна робоча мова"
+          "value": "Робоча мова"
         },
         "ukrainian": {
           "label": "Українська",
@@ -179,8 +179,8 @@
       "eyebrow": "Kıdemli Full-stack Geliştirici / Teknik Lider",
       "title": "Özgür Murat Tunca Hakkında",
       "intro": [
-        "Ben Özgür Murat Tunca; WordPress ve headless mimarilerden Next.js ve React uygulamalarına kadar web sistemleri geliştirmede 20 yılı aşkın uygulamalı deneyime sahip bir full-stack geliştirici ve lider WordPress geliştiricisiyim.",
-        "Odesa, Ukrayna’da API’ler, veritabanları, otomasyon, e-ticaret ve yapay zekâ entegrasyonları üzerinde çalışıyorum. Yaklaşımım sistem odaklı: ilk satır kodu yazmadan önce parçaların nasıl bir araya geldiğini anlamak."
+        "Ben Özgür Murat Tunca; 20 yılı aşkın yazılım geliştirme deneyimine sahip kıdemli full-stack geliştirici ve teknik liderim. WordPress, headless web siteleri, Next.js ve React uygulamaları üzerinde çalışıyorum.",
+        "Odesa, Ukrayna’da yaşıyorum. API’ler, veritabanları, otomasyon, e-ticaret ve yapay zekâ entegrasyonlarıyla çalışıyorum. İşe mevcut sistemi ve kullanıcıların ihtiyaçlarını anlayarak başlıyorum."
       ],
       "facts": {
         "name": {
@@ -212,11 +212,11 @@
         },
         "english": {
           "label": "İngilizce",
-          "value": "Rahat çalışma dili"
+          "value": "İş hayatında kullanıyorum"
         },
         "russian": {
           "label": "Rusça",
-          "value": "Rahat çalışma dili"
+          "value": "İş hayatında kullanıyorum"
         },
         "ukrainian": {
           "label": "Ukraynaca",
@@ -249,8 +249,8 @@
       "eyebrow": "Старший full-stack разработчик / Технический лид",
       "title": "Об Ozgur Murat Tunca",
       "intro": [
-        "Я Ozgur Murat Tunca, full-stack разработчик и ведущий WordPress разработчик с более чем 20-летним практическим опытом создания веб-систем: от WordPress и headless-архитектур до приложений на Next.js и React.",
-        "Я работаю в Одессе, Украина, с API, базами данных, автоматизацией, e-commerce и интеграциями ИИ. Мой подход системный: сначала понять, как сочетаются все части, и только потом писать первую строку кода."
+        "Я Ozgur Murat Tunca — старший full-stack разработчик и технический лид с более чем 20-летним опытом разработки. Работаю с WordPress, headless-сайтами и приложениями на Next.js и React.",
+        "Живу в Одессе, Украина. Работаю с API, базами данных, автоматизацией, электронной коммерцией и интеграциями ИИ. Начинаю с изучения существующей системы и потребностей её пользователей."
       ],
       "facts": {
         "name": {
@@ -282,11 +282,11 @@
         },
         "english": {
           "label": "Английский",
-          "value": "Свободный рабочий язык"
+          "value": "Рабочий язык"
         },
         "russian": {
           "label": "Русский",
-          "value": "Свободный рабочий язык"
+          "value": "Рабочий язык"
         },
         "ukrainian": {
           "label": "Украинский",

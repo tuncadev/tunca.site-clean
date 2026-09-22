@@ -19,7 +19,7 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Corporate landing",
+      "tag": "Cosmetics distribution",
       "title": "HZL Global",
       "summary": "A cosmetics distribution business connecting beauty brands with their markets.",
       "imageAlt": "HZL Global cosmetics distribution homepage",
@@ -31,38 +31,38 @@
       }
     },
     "uk": {
-      "tag": "Корпоративний лендінг",
+      "tag": "Дистрибуція косметики",
       "title": "HZL Global",
       "summary": "Компанія з дистрибуції косметики, що поєднує бренди краси з їхніми ринками.",
       "imageAlt": "Головна сторінка дистриб’ютора косметики HZL Global",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack розробник"
         }
       }
     },
     "tr": {
-      "tag": "Kurumsal landing",
+      "tag": "Kozmetik dağıtımı",
       "title": "HZL Global",
       "summary": "Güzellik markalarını pazarlarıyla buluşturan bir kozmetik dağıtım şirketi.",
       "imageAlt": "HZL Global kozmetik distribütörü ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Full-stack Developer"
+          "value": "Full-stack Geliştirici"
         }
       }
     },
     "uk-ru": {
-      "tag": "Корпоративный лендинг",
+      "tag": "Дистрибуция косметики",
       "title": "HZL Global",
       "summary": "Компания по дистрибуции косметики, связывающая бьюти-бренды с их рынками.",
       "imageAlt": "Главная страница дистрибьютора косметики HZL Global",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack разработчик"
         }
       }
     }

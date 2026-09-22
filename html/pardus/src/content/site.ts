@@ -1,3 +1,3 @@
 export const siteConfig = {
-  brandName: "PARRDUS-SOLUTIONS",
+  brandName: "Ozgur Murat Tunca",
 } as const;

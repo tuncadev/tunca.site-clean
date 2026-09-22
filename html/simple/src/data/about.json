@@ -4,8 +4,8 @@
     "eyebrow": "Senior Full-stack Developer / Technical Lead",
     "title": "About Ozgur Murat Tunca",
     "intro": [
-      "I’m Ozgur Murat Tunca, a full-stack developer and lead WordPress developer with more than 20 years of hands-on experience building web systems, from WordPress and headless architectures to Next.js and React applications.",
-      "Based in Odesa, Ukraine, I work across APIs, databases, automation, ecommerce, and AI integrations with a systems-first mindset: understand how the pieces fit together before writing the first line of code."
+      "I’m Ozgur Murat Tunca, a senior full-stack developer and technical lead with more than 20 years of development experience. My work includes WordPress, headless websites, and applications built with Next.js and React.",
+      "Based in Odesa, Ukraine, I work with APIs, databases, automation, ecommerce, and AI integrations. I start by understanding the existing system and what people need from it."
     ],
     "facts": {
       "name": {
@@ -37,11 +37,11 @@
       },
       "english": {
         "label": "English",
-        "value": "Comfortable working language"
+        "value": "Working language"
       },
       "russian": {
         "label": "Russian",
-        "value": "Comfortable working language"
+        "value": "Working language"
       },
       "ukrainian": {
         "label": "Ukrainian",
@@ -70,9 +70,9 @@
     }
   },
   "story": [
-    "My journey with computers started pretty early with Amstrad machines back in my preschool years. Since then, programming has somehow always been part of my life, whether professionally, through personal projects, or simply because I enjoy figuring out how things work and making them work better.\n\nI wouldn't describe myself as the kind of programmer who keeps thousands of lines of syntax memorized and can reproduce an entire framework from memory. I could probably train my brain to do that, but I'd rather keep some of that storage space for my family, sailing, traveling, and the other things I enjoy in life.\n\nWhat I am very good at is understanding systems, logic, patterns, and learning fast.",
-    "Give me a programming language or framework I've never worked with before, and I can usually become productive with it surprisingly quickly. Once you understand how programming works, a new language is mostly a different way of expressing the same ideas.\n\nMaybe being good with human languages helps too. Turkish is my native language, I speak English and Russian comfortably enough to live and work in them, and my Ukrainian has reached the slightly ridiculous level where I can deal with my own accounting, contracts, government services, and legislation without running away screaming.\n\nI approach programming in a similar way.",
-    "I don't particularly care about being \"a PHP developer\", \"a Python developer\", or \"a JavaScript developer\". Those are tools. What interests me is the problem: understanding it properly, choosing the right tools, designing a sensible structure, and building something that actually works.\n\nOver the years I've worked with web applications, WordPress, APIs, databases, automation, Python applications, AI integrations, e-commerce systems, and plenty of strange problems that didn't fit neatly into any particular category.\n\nAnd that's probably the part of development I enjoy most."
+    "My interest in computers began with Amstrad machines in my preschool years. Programming has remained part of my life through professional work and personal projects. I enjoy understanding how things work and finding ways to improve them.\n\nOutside work, I spend time with my family, sail, travel, and play guitar.",
+    "Learning is a regular part of my work. My understanding of systems, logic, and patterns helps me work with unfamiliar programming languages and frameworks.\n\nTurkish is my native language. I use English and Russian for work, and Ukrainian in daily life and administrative matters.",
+    "I work with web applications, WordPress, APIs, databases, automation, ecommerce, and AI integrations. The problem and the people who will use the result guide my choice of tools.\n\nI particularly enjoy work that requires me to connect different systems or learn something new."
   ],
   "motto": "Give me something I haven't done before!",
   "facts": [
@@ -112,11 +112,11 @@
     },
     {
       "label": "English",
-      "value": "Comfortable working language"
+      "value": "Working language"
     },
     {
       "label": "Russian",
-      "value": "Comfortable working language"
+      "value": "Working language"
     },
     {
       "label": "Ukrainian",
@@ -145,67 +145,67 @@
     {
       "id": "technical-leadership",
       "title": "Technical leadership",
-      "description": "Owning architecture decisions and delivery across a project's full lifecycle, from early scoping through production handover, while keeping a small team or a solo build moving without rework.",
+      "description": "I help define project scope, make architecture decisions, and coordinate development through to handover.",
       "highlights": [
-        "Scoping and estimating features before implementation starts",
-        "Setting coding conventions, review standards, and release discipline",
-        "Coordinating design, content, and engineering so shared components stay reused instead of duplicated"
+        "Requirements and effort estimates",
+        "Code reviews and release planning",
+        "Coordination with design and content teams"
       ]
     },
     {
       "id": "wordpress-gutenberg",
       "title": "WordPress & Gutenberg",
-      "description": "Building enterprise marketing sites and editorial platforms on WordPress with custom Gutenberg and ACF blocks that content teams can operate without touching code.",
+      "description": "I build WordPress websites with reusable blocks and editing tools for content teams.",
       "highlights": [
-        "Migrating static reference sections into reusable, editor-managed Gutenberg and ACF blocks",
-        "Modeling ACF field structures that map cleanly to design intent",
-        "Building rich content types such as technical documentation, gated resources, and mathematics or code rendering"
+        "Custom Gutenberg and ACF blocks",
+        "Content structures matched to the design",
+        "Documentation and resource libraries"
       ]
     },
     {
       "id": "nextjs-headless",
       "title": "Next.js & headless architecture",
-      "description": "Connecting Next.js and React frontends to WordPress and other content sources through typed APIs, so editorial teams keep familiar tools while the public site runs on modern rendering.",
+      "description": "I connect Next.js and React interfaces to content systems and APIs.",
       "highlights": [
-        "Joining WordPress editorial backends to Next.js frontends over WPGraphQL",
-        "Server Component-first routing with narrow, deliberate client boundaries",
-        "Structured, localized content models that keep copy out of JSX"
+        "Headless WordPress and WPGraphQL integrations",
+        "Server and browser rendering suited to the project",
+        "Multilingual content management"
       ]
     },
     {
       "id": "commerce-integrations",
       "title": "Commerce & integrations",
-      "description": "Wiring storefronts to real commerce and data backends, including WooCommerce, product catalogs, and relational databases, so checkout, inventory, and content stay in sync.",
+      "description": "I develop storefronts and connect commerce services with product and order data.",
       "highlights": [
-        "Headless WooCommerce storefronts built on Next.js",
-        "Multilingual product catalogs synchronized with backend inventory",
-        "Database-backed product and order data alongside CMS content"
+        "WooCommerce storefronts and integrations",
+        "Multilingual product catalogues",
+        "Product, inventory, and order workflows"
       ]
     },
     {
       "id": "ai-automation",
       "title": "AI & automation",
-      "description": "Building assistants and internal tools that use LLMs for a specific job, such as retrieval, transcription, translation, or workflow automation, rather than a chat window bolted onto a product.",
+      "description": "I build tools for document search, transcription, translation, and repetitive tasks.",
       "highlights": [
-        "Retrieval-ready knowledge preparation for AI-assisted content and analysis workspaces",
-        "A native desktop voice assistant using local speech recognition and intent handling",
-        "A local dashboard for agent activity, project configuration, and LLM CLI settings"
+        "Preparing documents for search and analysis",
+        "Voice assistants for desktop tasks",
+        "Tools to manage development workflows"
       ]
     },
     {
       "id": "audits-modernization",
       "title": "Audits & modernization",
-      "description": "Reviewing an existing site or codebase against its actual constraints and turning static or legacy sections into maintainable, editor-friendly systems.",
+      "description": "I review existing sites and plan improvements around their requirements and maintenance needs.",
       "highlights": [
-        "Auditing theme generations and static references before proposing a migration path",
-        "Replacing one-off markup with reusable, versioned block components",
-        "Prioritizing changes that reduce future maintenance over cosmetic rewrites"
+        "Reviewing themes and content structures",
+        "Replacing repeated code with reusable components",
+        "Planning gradual improvements and migrations"
       ]
     }
   ],
   "principles": [
-    "Prefer the smallest change that solves the actual problem",
-    "Keep content and configuration out of code so non-developers can operate it",
-    "Treat accessibility and reduced motion as requirements, not polish"
+    "Solve the problem with a manageable amount of change",
+    "Make routine content updates accessible to editors",
+    "Include accessibility in project planning"
   ]
 }

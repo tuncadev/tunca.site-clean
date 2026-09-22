@@ -4,12 +4,12 @@
     "en": {
       "windowTitle": "Contact",
       "eyebrow": "Start a conversation",
-      "title": "Start with the system, not the sales pitch.",
-      "description": "The most useful first message explains what exists today, where it is getting in the way, and what a better result should make possible.",
+      "title": "Let’s talk about your project or role.",
+      "description": "Tell me what you need, what already exists, and any important constraints. A short introduction is enough to start.",
       "channelLabel": "Contact & profiles",
       "channelTitle": "Start a conversation",
-      "channelDescription": "Use one of my public profiles below, or continue in our existing email or message thread.",
-      "location": "Based in Odesa, Ukraine · Working across English, Russian, Turkish, and Ukrainian contexts",
+      "channelDescription": "Send a message using the form, or get in touch through one of my profiles below.",
+      "location": "Based in Odesa, Ukraine",
       "fitTitle": "Good reasons to get in touch",
       "engagements": [
         {
@@ -27,6 +27,10 @@
         {
           "title": "Applied AI workflow",
           "description": "A specific research, translation, content, desktop, or automation task that benefits from a focused AI system."
+        },
+        {
+          "title": "Employment opportunities",
+          "description": "A development or technical leadership role. Include the responsibilities, working arrangement, and hiring timeline."
         }
       ],
       "briefTitle": "A useful first brief",
@@ -42,12 +46,12 @@
     "uk": {
       "windowTitle": "Контакти",
       "eyebrow": "Почати розмову",
-      "title": "Почнімо із системи, а не з презентації.",
-      "description": "Найкорисніше перше повідомлення пояснює, що існує зараз, де це заважає роботі та що має стати можливим після покращення.",
+      "title": "Обговорімо ваш проєкт або вакансію.",
+      "description": "Розкажіть, що вам потрібно, що вже є та які обмеження важливо врахувати. Для початку достатньо короткого повідомлення.",
       "channelLabel": "Контакти та профілі",
       "channelTitle": "Розпочнімо розмову",
-      "channelDescription": "Скористайтеся одним із моїх публічних профілів нижче або продовжте нашу наявну розмову електронною поштою чи в повідомленнях.",
-      "location": "Працюю в Одесі, Україна · Робочі контексти англійською, російською, турецькою та українською",
+      "channelDescription": "Надішліть повідомлення через форму або зв’яжіться зі мною через один із профілів нижче.",
+      "location": "Одеса, Україна",
       "fitTitle": "Коли варто звернутися",
       "engagements": [
         {
@@ -65,6 +69,10 @@
         {
           "title": "Прикладний ШІ-процес",
           "description": "Конкретна задача дослідження, перекладу, контенту, desktop-роботи або автоматизації, якій допоможе сфокусована ШІ-система."
+        },
+        {
+          "title": "Пропозиції роботи",
+          "description": "Роль у розробці або технічному керівництві. Вкажіть обов’язки, формат роботи та строки найму."
         }
       ],
       "briefTitle": "Корисний перший бриф",
@@ -80,12 +88,12 @@
     "tr": {
       "windowTitle": "İletişim",
       "eyebrow": "Bir görüşme başlat",
-      "title": "Satış sunumuyla değil, sistemle başlayalım.",
-      "description": "En yararlı ilk mesaj bugün neyin var olduğunu, nerede engel oluşturduğunu ve daha iyi bir sonucun neyi mümkün kılması gerektiğini açıklar.",
+      "title": "Projenizi veya iş teklifinizi konuşalım.",
+      "description": "Neye ihtiyacınız olduğunu, şu anda nelerin mevcut olduğunu ve önemli kısıtları anlatın. Başlamak için kısa bir mesaj yeterli.",
       "channelLabel": "İletişim ve profiller",
       "channelTitle": "Bir sohbet başlatalım",
-      "channelDescription": "Aşağıdaki herkese açık profillerimden birini kullanın veya mevcut e-posta ya da mesaj görüşmemize devam edin.",
-      "location": "Odesa, Ukrayna merkezli · İngilizce, Rusça, Türkçe ve Ukraynaca çalışma bağlamları",
+      "channelDescription": "Formu kullanarak mesaj gönderin veya aşağıdaki profillerimden biri üzerinden iletişime geçin.",
+      "location": "Odesa, Ukrayna",
       "fitTitle": "İletişime geçmek için uygun konular",
       "engagements": [
         {
@@ -103,6 +111,10 @@
         {
           "title": "Uygulamalı yapay zekâ iş akışı",
           "description": "Odaklı bir yapay zekâ sisteminden yararlanabilecek belirli bir araştırma, çeviri, içerik, masaüstü veya otomasyon görevi."
+        },
+        {
+          "title": "İş teklifleri",
+          "description": "Yazılım geliştirme veya teknik liderlik rolü. Sorumlulukları, çalışma düzenini ve işe alım takvimini belirtin."
         }
       ],
       "briefTitle": "Yararlı bir ilk brif",
@@ -118,12 +130,12 @@
     "uk-ru": {
       "windowTitle": "Контакты",
       "eyebrow": "Начать разговор",
-      "title": "Начнём с системы, а не с презентации.",
-      "description": "Самое полезное первое сообщение объясняет, что существует сейчас, где это мешает работе и что должно стать возможным после улучшения.",
+      "title": "Обсудим ваш проект или вакансию.",
+      "description": "Расскажите, что вам нужно, что уже есть и какие ограничения важно учесть. Для начала достаточно короткого сообщения.",
       "channelLabel": "Контакты и профили",
       "channelTitle": "Начнём разговор",
-      "channelDescription": "Воспользуйтесь одним из моих публичных профилей ниже или продолжите нашу текущую беседу по электронной почте либо в сообщениях.",
-      "location": "Работаю в Одессе, Украина · Рабочие контексты на английском, русском, турецком и украинском",
+      "channelDescription": "Отправьте сообщение через форму или свяжитесь со мной через один из профилей ниже.",
+      "location": "Одесса, Украина",
       "fitTitle": "Когда стоит связаться",
       "engagements": [
         {
@@ -141,6 +153,10 @@
         {
           "title": "Прикладной ИИ-процесс",
           "description": "Конкретная задача исследования, перевода, работы с контентом, desktop-средой или автоматизации, которой поможет сфокусированная ИИ-система."
+        },
+        {
+          "title": "Предложения работы",
+          "description": "Роль в разработке или техническом руководстве. Укажите обязанности, формат работы и сроки найма."
         }
       ],
       "briefTitle": "Полезный первый бриф",

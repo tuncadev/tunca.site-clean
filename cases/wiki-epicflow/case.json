@@ -22,11 +22,11 @@
       "tag": "Knowledge platform",
       "title": "Wiki Epicflow",
       "summary": "A product knowledge base helping Epicflow users find guidance, answers, and reference material.",
-      "imageAlt": "Placeholder image for Wiki Epicflow",
+      "imageAlt": "Wiki Epicflow — project preview",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
@@ -34,11 +34,11 @@
       "tag": "База знань",
       "title": "Wiki Epicflow",
       "summary": "База знань продукту, що допомагає користувачам Epicflow знаходити інструкції, відповіді та довідкові матеріали.",
-      "imageAlt": "Зображення-заповнювач для Wiki Epicflow",
+      "imageAlt": "Wiki Epicflow — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
@@ -46,11 +46,11 @@
       "tag": "Bilgi platformu",
       "title": "Wiki Epicflow",
       "summary": "Epicflow kullanıcılarının rehberlere, yanıtlara ve başvuru kaynaklarına ulaşmasına yardımcı olan bir ürün bilgi tabanı.",
-      "imageAlt": "Yer tutucu görsel: Wiki Epicflow",
+      "imageAlt": "Wiki Epicflow — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
@@ -58,11 +58,11 @@
       "tag": "База знаний",
       "title": "Wiki Epicflow",
       "summary": "База знаний продукта, помогающая пользователям Epicflow находить инструкции, ответы и справочные материалы.",
-      "imageAlt": "Изображение-заполнитель для Wiki Epicflow",
+      "imageAlt": "Wiki Epicflow — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

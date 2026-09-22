@@ -58,3 +58,9 @@ main:focus { outline: none; }
 @media(prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 
 @media (max-width: 1000px) { .site-header { flex-wrap: wrap; padding-block: 16px; gap: 12px; } .site-nav { justify-content: flex-start; } }
+
+.not-found-page { min-height: 65vh; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 64px; padding-block: 64px; }
+.not-found-orbit { display: grid; place-items: center; aspect-ratio: 1; border: 1px dashed var(--ink); border-radius: 50%; font: 700 clamp(100px, 16vw, 210px)/1 var(--font-display), sans-serif; letter-spacing: -.08em; }
+.not-found-page h1 { font-size: clamp(36px, 5vw, 64px); line-height: 1.1; margin: 24px 0; }
+.not-found-page nav { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 28px; }
+@media (max-width: 700px) { .not-found-page { grid-template-columns: 1fr; gap: 32px; } .not-found-orbit { width: 200px; justify-self: center; font-size: 90px; } }

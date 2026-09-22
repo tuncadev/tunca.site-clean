@@ -19,7 +19,7 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Cybersecurity web",
+      "tag": "Application security",
       "title": "Checkmarx",
       "summary": "Helps organizations find and manage security risks in their applications throughout software development.",
       "imageAlt": "Checkmarx application security platform homepage",
@@ -31,38 +31,38 @@
       }
     },
     "uk": {
-      "tag": "Cybersecurity web",
+      "tag": "Безпека застосунків",
       "title": "Checkmarx",
       "summary": "Допомагає організаціям виявляти ризики безпеки в застосунках і керувати ними протягом розробки.",
       "imageAlt": "Головна сторінка платформи безпеки застосунків Checkmarx",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack розробник"
         }
       }
     },
     "tr": {
-      "tag": "Siber güvenlik web",
+      "tag": "Uygulama güvenliği",
       "title": "Checkmarx",
       "summary": "Kuruluşların yazılım geliştirme boyunca uygulamalarındaki güvenlik risklerini bulmasına ve yönetmesine yardımcı olur.",
       "imageAlt": "Checkmarx uygulama güvenliği platformunun ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Full-stack Developer"
+          "value": "Full-stack Geliştirici"
         }
       }
     },
     "uk-ru": {
-      "tag": "Cybersecurity web",
+      "tag": "Безопасность приложений",
       "title": "Checkmarx",
       "summary": "Помогает организациям выявлять риски безопасности в приложениях и управлять ими в процессе разработки.",
       "imageAlt": "Главная страница платформы безопасности приложений Checkmarx",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack разработчик"
         }
       }
     }

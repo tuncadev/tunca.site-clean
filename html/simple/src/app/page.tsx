@@ -1,3 +1,4 @@
+import { publicMetadata } from "../../../shared/seo";
 import type { Metadata } from "next";
 import { getProjects } from "@/features/projects/repository";
 import { projectPreview } from "@/features/projects/presentation";
@@ -11,7 +12,7 @@ import "@/styles/home.css";
 // Export case content statically; select featured cases per visit in the browser.
 export const dynamic = "force-static";
 
-export const metadata: Metadata = { title: "Senior Full-stack Developer / Technical Lead", description: "Web platforms, business applications, AI systems and automation. Explore real client work and engineering projects for your next freelance engagement." };
+export const metadata: Metadata = { title: "Senior Full-stack Developer / Technical Lead", ...publicMetadata("Senior Full-stack Developer / Technical Lead", "Web platforms, business applications, AI systems and automation. Explore real client work and engineering projects for your next freelance engagement.", "/simple/") };
 export default async function Home() {
   const projects = await getProjects();
   const previews = projects.map(projectPreview);

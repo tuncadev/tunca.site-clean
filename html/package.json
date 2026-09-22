@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "node scripts/prepare-tracking.mjs && vite",
-    "build": "pnpm pardus:build && pnpm simple:build && node scripts/validate-reference-assets.mjs && node scripts/prepare-tracking.mjs && vite build",
+    "build": "pnpm pardus:build && pnpm simple:build && node scripts/validate-reference-assets.mjs && node scripts/prepare-tracking.mjs && vite build && node scripts/prepare-discovery.mjs",
     "preview": "vite preview",
     "reference:validate": "node scripts/validate-reference-assets.mjs",
     "format": "prettier --write .",

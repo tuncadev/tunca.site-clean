@@ -22,11 +22,11 @@
       "tag": "Media discovery",
       "title": "Cinetech",
       "summary": "A movie and television discovery app for browsing titles, exploring genres, and saving favorites.",
-      "imageAlt": "Placeholder image for Cinetech",
+      "imageAlt": "Cinetech — project preview",
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
@@ -34,11 +34,11 @@
       "tag": "Пошук медіа",
       "title": "Cinetech",
       "summary": "Застосунок для пошуку фільмів і серіалів, перегляду жанрів та збереження обраного.",
-      "imageAlt": "Зображення-заповнювач для Cinetech",
+      "imageAlt": "Cinetech — вигляд проєкту",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
@@ -46,11 +46,11 @@
       "tag": "Medya keşfi",
       "title": "Cinetech",
       "summary": "Film ve dizi keşfetmek, türleri incelemek ve favorileri kaydetmek için bir uygulama.",
-      "imageAlt": "Yer tutucu görsel: Cinetech",
+      "imageAlt": "Cinetech — proje görünümü",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
@@ -58,11 +58,11 @@
       "tag": "Поиск медиа",
       "title": "Cinetech",
       "summary": "Приложение для поиска фильмов и сериалов, просмотра жанров и сохранения избранного.",
-      "imageAlt": "Изображение-заполнитель для Cinetech",
+      "imageAlt": "Cinetech — вид проекта",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

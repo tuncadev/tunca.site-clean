@@ -5,45 +5,45 @@
     "en": {
       "metadata": {
         "title": "Insights",
-        "description": "A static example journal for practical writing about platform architecture, integrations, accessibility, automation, and applied AI."
+        "description": "No articles are published here yet."
       },
       "content": {
         "kicker": "Technical field notes",
         "title": "Insights",
-        "description": "Example article directions grounded in recurring engineering problems rather than client-confidential details."
+        "description": "No articles are published here yet."
       }
     },
     "uk": {
       "metadata": {
         "title": "Матеріали",
-        "description": "Статичний приклад журналу з практичними текстами про архітектуру платформ, інтеграції, доступність, автоматизацію та прикладний ШІ."
+        "description": "Тут поки немає опублікованих статей."
       },
       "content": {
         "kicker": "Технічні польові нотатки",
         "title": "Матеріали",
-        "description": "Приклади напрямів для статей, заснованих на повторюваних інженерних задачах, а не на конфіденційних деталях клієнтів."
+        "description": "Тут поки немає опублікованих статей."
       }
     },
     "tr": {
       "metadata": {
         "title": "İçgörüler",
-        "description": "Platform mimarisi, entegrasyonlar, erişilebilirlik, otomasyon ve uygulamalı yapay zekâ üzerine pratik yazılar için statik örnek günlük."
+        "description": "Burada henüz yayımlanmış bir yazı bulunmuyor."
       },
       "content": {
         "kicker": "Teknik saha notları",
         "title": "İçgörüler",
-        "description": "Müşteriye özel gizli ayrıntılar yerine tekrar eden mühendislik sorunlarına dayanan örnek yazı başlıkları."
+        "description": "Burada henüz yayımlanmış bir yazı bulunmuyor."
       }
     },
     "uk-ru": {
       "metadata": {
         "title": "Материалы",
-        "description": "Статический пример журнала с практическими текстами об архитектуре платформ, интеграциях, доступности, автоматизации и прикладном ИИ."
+        "description": "Здесь пока нет опубликованных статей."
       },
       "content": {
         "kicker": "Технические полевые заметки",
         "title": "Материалы",
-        "description": "Примеры направлений для статей, основанных на повторяющихся инженерных задачах, а не на конфиденциальных деталях клиентов."
+        "description": "Здесь пока нет опубликованных статей."
       }
     }
   }

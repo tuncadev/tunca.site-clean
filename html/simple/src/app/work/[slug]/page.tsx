@@ -1,3 +1,4 @@
+import { publicMetadata } from "../../../../../shared/seo";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
@@ -11,7 +12,7 @@ export async function generateStaticParams() { return (await getProjects()).map(
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const project = (await getProjects()).find((item) => item.slug === slug);
-  return project ? { title: project.title, description: project.summary } : { title: "Project not found" };
+  return project ? { title: project.title, ...publicMetadata(project.title, project.summary, `/simple/work/${project.slug}/`) } : { title: "Project not found", robots: { index: false, follow: true } };
 }
 export default async function ProjectPage({ params }: Props) {
   const { slug } = await params;

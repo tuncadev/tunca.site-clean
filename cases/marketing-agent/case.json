@@ -27,43 +27,43 @@
       "facts": {
         "primary": {
           "label": "Role",
-          "value": "Dev Lead"
+          "value": "Development Lead"
         }
       }
     },
     "uk": {
-      "tag": "AI-маркетинг",
+      "tag": "ШІ-маркетинг",
       "title": "Marketing Agent",
       "summary": "Асистент планування, що допомагає командам готувати контент і рекомендації з продажів для різних аудиторій.",
       "imageAlt": "Зображення-заповнювач для Marketing Agent",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Керівник розробки"
         }
       }
     },
     "tr": {
-      "tag": "AI pazarlama",
+      "tag": "Yapay zekâ pazarlama",
       "title": "Marketing Agent",
       "summary": "Ekiplerin farklı kitleler için içerik ve satış önerileri geliştirmesine yardımcı olan bir planlama asistanı.",
       "imageAlt": "Yer tutucu görsel: Marketing Agent",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Dev Lead"
+          "value": "Geliştirme Lideri"
         }
       }
     },
     "uk-ru": {
-      "tag": "AI-маркетинг",
+      "tag": "ИИ-маркетинг",
       "title": "Marketing Agent",
       "summary": "Ассистент планирования, помогающий командам готовить контент и рекомендации по продажам для разных аудиторий.",
       "imageAlt": "Изображение-заполнитель для Marketing Agent",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Dev Lead"
+          "value": "Руководитель разработки"
         }
       }
     }

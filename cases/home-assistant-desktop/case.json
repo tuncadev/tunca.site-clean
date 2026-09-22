@@ -19,7 +19,7 @@
   "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Desktop integration",
+      "tag": "Smart-home companion",
       "title": "Home Assistant Desktop",
       "summary": "A desktop companion for convenient access to smart-home controls and monitoring.",
       "imageAlt": "Placeholder image for Home Assistant Desktop",
@@ -31,38 +31,38 @@
       }
     },
     "uk": {
-      "tag": "Desktop-інтеграція",
+      "tag": "Керування розумним домом",
       "title": "Home Assistant Desktop",
       "summary": "Настільний застосунок для зручного доступу до керування розумним домом і моніторингу.",
       "imageAlt": "Зображення-заповнювач для Home Assistant Desktop",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack розробник"
         }
       }
     },
     "tr": {
-      "tag": "Masaüstü entegrasyonu",
+      "tag": "Akıllı ev uygulaması",
       "title": "Home Assistant Desktop",
       "summary": "Akıllı ev kontrollerine ve izlemeye kolay erişim sağlayan bir masaüstü uygulaması.",
       "imageAlt": "Yer tutucu görsel: Home Assistant Desktop",
       "facts": {
         "primary": {
           "label": "Rol",
-          "value": "Full-stack Developer"
+          "value": "Full-stack Geliştirici"
         }
       }
     },
     "uk-ru": {
-      "tag": "Desktop-интеграция",
+      "tag": "Управление умным домом",
       "title": "Home Assistant Desktop",
       "summary": "Настольное приложение для удобного доступа к управлению умным домом и мониторингу.",
       "imageAlt": "Изображение-заполнитель для Home Assistant Desktop",
       "facts": {
         "primary": {
           "label": "Роль",
-          "value": "Full-stack Developer"
+          "value": "Full-stack разработчик"
         }
       }
     }
