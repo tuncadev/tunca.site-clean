@@ -8,7 +8,7 @@ export function projectPreview(project: Project): ProjectPreview {
   return { id, slug, title: displayTitle(project), role, summary, focus, cover, locale, context, flagshipOrder, capabilityIds };
 }
 export function displayTitle(project: Pick<Project, "slug" | "title">) {
-  return ({ nice: "NiCE", payem: "PayEm" } as Record<string, string>)[project.slug] ?? project.title;
+  return project.title;
 }
 export const primaryFilters = [
   { value: "", label: "All" }, { value: "web", label: "Web platforms" },

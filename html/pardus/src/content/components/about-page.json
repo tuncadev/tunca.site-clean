@@ -1,8 +1,19 @@
 {
   "id": "about-page",
   "data": {
-    "factOrder": ["name", "location", "experience", "roles", "mindset"],
-    "languageOrder": ["turkish", "english", "russian", "ukrainian"],
+    "factOrder": [
+      "name",
+      "location",
+      "experience",
+      "roles",
+      "mindset"
+    ],
+    "languageOrder": [
+      "turkish",
+      "english",
+      "russian",
+      "ukrainian"
+    ],
     "scopeOrder": [
       "wordpress",
       "nextjs",
@@ -15,33 +26,62 @@
       "ecommerce",
       "ai"
     ],
-    "interestOrder": ["family", "sailing", "travel", "guitar"]
+    "interestOrder": [
+      "family",
+      "sailing",
+      "travel",
+      "guitar"
+    ]
   },
   "locales": {
     "en": {
       "windowTitle": "About",
-      "eyebrow": "Full-stack developer · Lead WordPress developer · Systems-first",
+      "eyebrow": "Senior Full-stack Developer / Technical Lead",
       "title": "About Ozgur Murat Tunca",
       "intro": [
         "I’m Ozgur Murat Tunca, a full-stack developer and lead WordPress developer with more than 20 years of hands-on experience building web systems, from WordPress and headless architectures to Next.js and React applications.",
         "Based in Odesa, Ukraine, I work across APIs, databases, automation, ecommerce, and AI integrations with a systems-first mindset: understand how the pieces fit together before writing the first line of code."
       ],
       "facts": {
-        "name": { "label": "Name", "value": "Ozgur Murat Tunca" },
-        "location": { "label": "Located at", "value": "Odesa, Ukraine" },
-        "experience": { "label": "Experience", "value": "20+ years" },
+        "name": {
+          "label": "Name",
+          "value": "Ozgur Murat Tunca"
+        },
+        "location": {
+          "label": "Located at",
+          "value": "Odesa, Ukraine"
+        },
+        "experience": {
+          "label": "Experience",
+          "value": "20+ years"
+        },
         "roles": {
           "label": "Roles",
-          "value": "Full-stack Developer · Lead WordPress Developer"
+          "value": "Senior Full-stack Developer / Technical Lead"
         },
-        "mindset": { "label": "Approach", "value": "Systems-first mindset" }
+        "mindset": {
+          "label": "Approach",
+          "value": "Systems-first mindset"
+        }
       },
       "languagesTitle": "Languages",
       "languages": {
-        "turkish": { "label": "Turkish", "value": "Native language" },
-        "english": { "label": "English", "value": "Comfortable working language" },
-        "russian": { "label": "Russian", "value": "Comfortable working language" },
-        "ukrainian": { "label": "Ukrainian", "value": "Daily and administrative use" }
+        "turkish": {
+          "label": "Turkish",
+          "value": "Native language"
+        },
+        "english": {
+          "label": "English",
+          "value": "Comfortable working language"
+        },
+        "russian": {
+          "label": "Russian",
+          "value": "Comfortable working language"
+        },
+        "ukrainian": {
+          "label": "Ukrainian",
+          "value": "Daily and administrative use"
+        }
       },
       "scopeTitle": "Technical scope",
       "scope": {
@@ -66,28 +106,52 @@
     },
     "uk": {
       "windowTitle": "Про мене",
-      "eyebrow": "Full-stack розробник · Провідний WordPress розробник · Системний підхід",
+      "eyebrow": "Старший full-stack розробник / Технічний лід",
       "title": "Про Ozgur Murat Tunca",
       "intro": [
         "Я Ozgur Murat Tunca, full-stack розробник і провідний WordPress розробник із понад 20-річним практичним досвідом створення вебсистем: від WordPress і headless-архітектур до застосунків на Next.js і React.",
         "Я працюю в Одесі, Україна, з API, базами даних, автоматизацією, e-commerce та інтеграціями ШІ. Мій підхід системний: спочатку зрозуміти, як поєднуються всі частини, і лише потім писати перший рядок коду."
       ],
       "facts": {
-        "name": { "label": "Ім'я", "value": "Ozgur Murat Tunca" },
-        "location": { "label": "Живу", "value": "Одеса, Україна" },
-        "experience": { "label": "Досвід", "value": "20+ років" },
+        "name": {
+          "label": "Ім'я",
+          "value": "Ozgur Murat Tunca"
+        },
+        "location": {
+          "label": "Живу",
+          "value": "Одеса, Україна"
+        },
+        "experience": {
+          "label": "Досвід",
+          "value": "20+ років"
+        },
         "roles": {
           "label": "Ролі",
-          "value": "Full-stack розробник · Провідний WordPress розробник"
+          "value": "Старший full-stack розробник / Технічний лід"
         },
-        "mindset": { "label": "Підхід", "value": "Системне мислення" }
+        "mindset": {
+          "label": "Підхід",
+          "value": "Системне мислення"
+        }
       },
       "languagesTitle": "Мови",
       "languages": {
-        "turkish": { "label": "Турецька", "value": "Рідна мова" },
-        "english": { "label": "Англійська", "value": "Вільна робоча мова" },
-        "russian": { "label": "Російська", "value": "Вільна робоча мова" },
-        "ukrainian": { "label": "Українська", "value": "Щоденне та адміністративне використання" }
+        "turkish": {
+          "label": "Турецька",
+          "value": "Рідна мова"
+        },
+        "english": {
+          "label": "Англійська",
+          "value": "Вільна робоча мова"
+        },
+        "russian": {
+          "label": "Російська",
+          "value": "Вільна робоча мова"
+        },
+        "ukrainian": {
+          "label": "Українська",
+          "value": "Щоденне та адміністративне використання"
+        }
       },
       "scopeTitle": "Технічний профіль",
       "scope": {
@@ -112,28 +176,52 @@
     },
     "tr": {
       "windowTitle": "Hakkımda",
-      "eyebrow": "Full-stack geliştirici · Lider WordPress geliştirici · Sistem odaklı",
+      "eyebrow": "Kıdemli Full-stack Geliştirici / Teknik Lider",
       "title": "Özgür Murat Tunca Hakkında",
       "intro": [
         "Ben Özgür Murat Tunca; WordPress ve headless mimarilerden Next.js ve React uygulamalarına kadar web sistemleri geliştirmede 20 yılı aşkın uygulamalı deneyime sahip bir full-stack geliştirici ve lider WordPress geliştiricisiyim.",
         "Odesa, Ukrayna’da API’ler, veritabanları, otomasyon, e-ticaret ve yapay zekâ entegrasyonları üzerinde çalışıyorum. Yaklaşımım sistem odaklı: ilk satır kodu yazmadan önce parçaların nasıl bir araya geldiğini anlamak."
       ],
       "facts": {
-        "name": { "label": "İsim", "value": "Özgür Murat Tunca" },
-        "location": { "label": "Konum", "value": "Odesa, Ukrayna" },
-        "experience": { "label": "Deneyim", "value": "20+ yıl" },
+        "name": {
+          "label": "İsim",
+          "value": "Özgür Murat Tunca"
+        },
+        "location": {
+          "label": "Konum",
+          "value": "Odesa, Ukrayna"
+        },
+        "experience": {
+          "label": "Deneyim",
+          "value": "20+ yıl"
+        },
         "roles": {
           "label": "Roller",
-          "value": "Full-stack Geliştirici · Lider WordPress Geliştirici"
+          "value": "Kıdemli Full-stack Geliştirici / Teknik Lider"
         },
-        "mindset": { "label": "Yaklaşım", "value": "Sistem odaklı düşünce" }
+        "mindset": {
+          "label": "Yaklaşım",
+          "value": "Sistem odaklı düşünce"
+        }
       },
       "languagesTitle": "Diller",
       "languages": {
-        "turkish": { "label": "Türkçe", "value": "Ana dil" },
-        "english": { "label": "İngilizce", "value": "Rahat çalışma dili" },
-        "russian": { "label": "Rusça", "value": "Rahat çalışma dili" },
-        "ukrainian": { "label": "Ukraynaca", "value": "Günlük ve idari kullanım" }
+        "turkish": {
+          "label": "Türkçe",
+          "value": "Ana dil"
+        },
+        "english": {
+          "label": "İngilizce",
+          "value": "Rahat çalışma dili"
+        },
+        "russian": {
+          "label": "Rusça",
+          "value": "Rahat çalışma dili"
+        },
+        "ukrainian": {
+          "label": "Ukraynaca",
+          "value": "Günlük ve idari kullanım"
+        }
       },
       "scopeTitle": "Teknik kapsam",
       "scope": {
@@ -158,27 +246,48 @@
     },
     "uk-ru": {
       "windowTitle": "Обо мне",
-      "eyebrow": "Full-stack разработчик · Ведущий WordPress разработчик · Системный подход",
+      "eyebrow": "Старший full-stack разработчик / Технический лид",
       "title": "Об Ozgur Murat Tunca",
       "intro": [
         "Я Ozgur Murat Tunca, full-stack разработчик и ведущий WordPress разработчик с более чем 20-летним практическим опытом создания веб-систем: от WordPress и headless-архитектур до приложений на Next.js и React.",
         "Я работаю в Одессе, Украина, с API, базами данных, автоматизацией, e-commerce и интеграциями ИИ. Мой подход системный: сначала понять, как сочетаются все части, и только потом писать первую строку кода."
       ],
       "facts": {
-        "name": { "label": "Имя", "value": "Ozgur Murat Tunca" },
-        "location": { "label": "Живу", "value": "Одесса, Украина" },
-        "experience": { "label": "Опыт", "value": "20+ лет" },
+        "name": {
+          "label": "Имя",
+          "value": "Ozgur Murat Tunca"
+        },
+        "location": {
+          "label": "Живу",
+          "value": "Одесса, Украина"
+        },
+        "experience": {
+          "label": "Опыт",
+          "value": "20+ лет"
+        },
         "roles": {
           "label": "Роли",
-          "value": "Full-stack разработчик · Ведущий WordPress разработчик"
+          "value": "Старший full-stack разработчик / Технический лид"
         },
-        "mindset": { "label": "Подход", "value": "Системное мышление" }
+        "mindset": {
+          "label": "Подход",
+          "value": "Системное мышление"
+        }
       },
       "languagesTitle": "Языки",
       "languages": {
-        "turkish": { "label": "Турецкий", "value": "Родной язык" },
-        "english": { "label": "Английский", "value": "Свободный рабочий язык" },
-        "russian": { "label": "Русский", "value": "Свободный рабочий язык" },
+        "turkish": {
+          "label": "Турецкий",
+          "value": "Родной язык"
+        },
+        "english": {
+          "label": "Английский",
+          "value": "Свободный рабочий язык"
+        },
+        "russian": {
+          "label": "Русский",
+          "value": "Свободный рабочий язык"
+        },
         "ukrainian": {
           "label": "Украинский",
           "value": "Повседневное и административное использование"

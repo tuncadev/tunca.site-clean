@@ -20,9 +20,9 @@
   "locales": {
     "en": {
       "tag": "Enterprise platform",
-      "title": "NICE",
+      "title": "NiCE",
       "summary": "Provides customer-experience solutions that help organizations manage customer interactions and contact-center operations.",
-      "imageAlt": "NICE customer experience AI platform homepage",
+      "imageAlt": "NiCE customer experience AI platform homepage",
       "facts": {
         "primary": {
           "label": "Role",
@@ -32,9 +32,9 @@
     },
     "uk": {
       "tag": "Enterprise-платформа",
-      "title": "NICE",
+      "title": "NiCE",
       "summary": "Пропонує рішення для клієнтського досвіду, взаємодії з клієнтами та роботи контакт-центрів.",
-      "imageAlt": "Головна сторінка платформи ШІ для клієнтського досвіду NICE",
+      "imageAlt": "Головна сторінка платформи ШІ для клієнтського досвіду NiCE",
       "facts": {
         "primary": {
           "label": "Роль",
@@ -44,9 +44,9 @@
     },
     "tr": {
       "tag": "Kurumsal platform",
-      "title": "NICE",
+      "title": "NiCE",
       "summary": "Kuruluşların müşteri etkileşimlerini ve iletişim merkezi operasyonlarını yönetmesine yardımcı olan müşteri deneyimi çözümleri sunar.",
-      "imageAlt": "NICE müşteri deneyimi yapay zekâ platformunun ana sayfası",
+      "imageAlt": "NiCE müşteri deneyimi yapay zekâ platformunun ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
@@ -56,9 +56,9 @@
     },
     "uk-ru": {
       "tag": "Enterprise-платформа",
-      "title": "NICE",
+      "title": "NiCE",
       "summary": "Предлагает решения для клиентского опыта, взаимодействия с клиентами и работы контакт-центров.",
-      "imageAlt": "Главная страница платформы ИИ для клиентского опыта NICE",
+      "imageAlt": "Главная страница платформы ИИ для клиентского опыта NiCE",
       "facts": {
         "primary": {
           "label": "Роль",

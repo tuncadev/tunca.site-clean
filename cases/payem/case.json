@@ -20,9 +20,9 @@
   "locales": {
     "en": {
       "tag": "Spend management",
-      "title": "Payem",
+      "title": "PayEm",
       "summary": "Helps finance teams manage company spending, purchasing, approvals, and supplier payments.",
-      "imageAlt": "Placeholder image for Payem",
+      "imageAlt": "Placeholder image for PayEm",
       "facts": {
         "primary": {
           "label": "Role",
@@ -32,9 +32,9 @@
     },
     "uk": {
       "tag": "Управління витратами",
-      "title": "Payem",
+      "title": "PayEm",
       "summary": "Допомагає фінансовим командам керувати витратами компанії, закупівлями, погодженнями та оплатою постачальникам.",
-      "imageAlt": "Зображення-заповнювач для Payem",
+      "imageAlt": "Зображення-заповнювач для PayEm",
       "facts": {
         "primary": {
           "label": "Роль",
@@ -44,9 +44,9 @@
     },
     "tr": {
       "tag": "Harcama yönetimi",
-      "title": "Payem",
+      "title": "PayEm",
       "summary": "Finans ekiplerinin şirket harcamalarını, satın almayı, onayları ve tedarikçi ödemelerini yönetmesine yardımcı olur.",
-      "imageAlt": "Yer tutucu görsel: Payem",
+      "imageAlt": "Yer tutucu görsel: PayEm",
       "facts": {
         "primary": {
           "label": "Rol",
@@ -56,9 +56,9 @@
     },
     "uk-ru": {
       "tag": "Управление расходами",
-      "title": "Payem",
+      "title": "PayEm",
       "summary": "Помогает финансовым командам управлять расходами компании, закупками, согласованиями и оплатой поставщикам.",
-      "imageAlt": "Изображение-заполнитель для Payem",
+      "imageAlt": "Изображение-заполнитель для PayEm",
       "facts": {
         "primary": {
           "label": "Роль",

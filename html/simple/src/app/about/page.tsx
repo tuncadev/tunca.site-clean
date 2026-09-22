@@ -4,7 +4,7 @@ import { AboutIntroduction, AboutStory } from "@/components/about/about-story";
 import { AboutDetails } from "@/components/about/about-details";
 import "@/styles/about.css";
 
-export const metadata: Metadata = { title: "About Ozgur Murat Tunca", description: "Full-stack developer and lead WordPress developer with 20+ years of experience. Based in Odesa, building web platforms, AI integrations and automation." };
+export const metadata: Metadata = { title: "About Ozgur Murat Tunca", description: "Senior full-stack developer and technical lead with 20+ years of experience. Based in Odesa, building web platforms, AI integrations and automation." };
 export default function AboutPage() {
   return <div className="about-page"><AboutIntroduction /><AboutStory /><AboutDetails />
     <section className="about-contact container" aria-labelledby="about-contact-title">

@@ -2,8 +2,12 @@
   "id": "homepage-hero",
   "data": {
     "actions": {
-      "primary": { "pageId": "work" },
-      "secondary": { "pageId": "capabilities" }
+      "primary": {
+        "pageId": "work"
+      },
+      "secondary": {
+        "pageId": "capabilities"
+      }
     },
     "factOrder": [
       "locatedAt",
@@ -14,12 +18,16 @@
       "aiOfChoice",
       "passion"
     ],
-    "nonTranslatableFacts": ["favoriteStack", "coreStack", "aiOfChoice"]
+    "nonTranslatableFacts": [
+      "favoriteStack",
+      "coreStack",
+      "aiOfChoice"
+    ]
   },
   "locales": {
     "en": {
       "windowTitle": "Who am I?",
-      "eyebrow": "Full-stack developer · Technical lead · Systems builder",
+      "eyebrow": "Senior Full-stack Developer / Technical Lead",
       "titleLead": "Give me something ",
       "titleAccent": "I haven't done before!",
       "story": {
@@ -37,20 +45,36 @@
       },
       "primaryAction": "Browse the projects",
       "secondaryAction": "Explore the capabilities",
-      "taxonomy": ["WordPress & Next.js", "Commerce systems", "AI & automation"],
+      "taxonomy": [
+        "WordPress & Next.js",
+        "Commerce systems",
+        "AI & automation"
+      ],
       "facts": {
-        "locatedAt": { "label": "Located at", "value": "Odesa, Ukraine" },
+        "locatedAt": {
+          "label": "Located at",
+          "value": "Odesa, Ukraine"
+        },
         "latestPositions": {
           "label": "Latest long-term positions",
           "value": "Full-stack Developer · Lead WordPress Developer"
         },
-        "overallExperience": { "label": "Overall experience", "value": "20+ years" },
-        "favoriteStack": { "label": "Favorite stack", "value": "Next.js · Python" },
+        "overallExperience": {
+          "label": "Overall experience",
+          "value": "20+ years"
+        },
+        "favoriteStack": {
+          "label": "Favorite stack",
+          "value": "Next.js · Python"
+        },
         "coreStack": {
           "label": "Core stack",
           "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
         },
-        "aiOfChoice": { "label": "AI of choice", "value": "Codex · Claude Code" },
+        "aiOfChoice": {
+          "label": "AI of choice",
+          "value": "Codex · Claude Code"
+        },
         "passion": {
           "label": "Passion",
           "value": "Travel by any means · Sailing · Guitar · My family"
@@ -59,7 +83,7 @@
     },
     "uk": {
       "windowTitle": "Про мене",
-      "eyebrow": "Full-stack розробник · Технічний лід · Системний архітектор",
+      "eyebrow": "Старший full-stack розробник / Технічний лід",
       "titleLead": "Розробник і",
       "titleAccent": "системний мислитель.",
       "story": {
@@ -77,20 +101,36 @@
       },
       "primaryAction": "Переглянути проєкти",
       "secondaryAction": "Переглянути компетенції",
-      "taxonomy": ["WordPress і Next.js", "E-commerce системи", "ШІ й автоматизація"],
+      "taxonomy": [
+        "WordPress і Next.js",
+        "E-commerce системи",
+        "ШІ й автоматизація"
+      ],
       "facts": {
-        "locatedAt": { "label": "Живу", "value": "Одеса, Україна" },
+        "locatedAt": {
+          "label": "Живу",
+          "value": "Одеса, Україна"
+        },
         "latestPositions": {
           "label": "Останні довгострокові посади",
           "value": "Full-stack розробник · Провідний WordPress розробник"
         },
-        "overallExperience": { "label": "Загальний досвід", "value": "20+ років" },
-        "favoriteStack": { "label": "Улюблений стек", "value": "Next.js · Python" },
+        "overallExperience": {
+          "label": "Загальний досвід",
+          "value": "20+ років"
+        },
+        "favoriteStack": {
+          "label": "Улюблений стек",
+          "value": "Next.js · Python"
+        },
         "coreStack": {
           "label": "Основний стек",
           "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
         },
-        "aiOfChoice": { "label": "ШІ на вибір", "value": "Codex · Claude Code" },
+        "aiOfChoice": {
+          "label": "ШІ на вибір",
+          "value": "Codex · Claude Code"
+        },
         "passion": {
           "label": "Захоплення",
           "value": "Подорожі будь-яким способом · Вітрильний спорт · Гітара · Моя сім’я"
@@ -99,7 +139,7 @@
     },
     "tr": {
       "windowTitle": "Ben Kimim?",
-      "eyebrow": "Full-stack geliştirici · Teknik lider · Sistem kurucusu",
+      "eyebrow": "Kıdemli Full-stack Geliştirici / Teknik Lider",
       "titleLead": "Geliştirici ve",
       "titleAccent": "sistem düşünürü.",
       "story": {
@@ -117,26 +157,45 @@
       },
       "primaryAction": "Projeleri incele",
       "secondaryAction": "Yetkinlikleri incele",
-      "taxonomy": ["WordPress ve Next.js", "E-ticaret sistemleri", "Yapay zekâ ve otomasyon"],
+      "taxonomy": [
+        "WordPress ve Next.js",
+        "E-ticaret sistemleri",
+        "Yapay zekâ ve otomasyon"
+      ],
       "facts": {
-        "locatedAt": { "label": "Konum", "value": "Odesa, Ukrayna" },
+        "locatedAt": {
+          "label": "Konum",
+          "value": "Odesa, Ukrayna"
+        },
         "latestPositions": {
           "label": "Son uzun dönem görevler",
           "value": "Full-stack Geliştirici · Lider WordPress Geliştirici"
         },
-        "overallExperience": { "label": "Toplam deneyim", "value": "20+ yıl" },
-        "favoriteStack": { "label": "Favori teknoloji yığını", "value": "Next.js · Python" },
+        "overallExperience": {
+          "label": "Toplam deneyim",
+          "value": "20+ yıl"
+        },
+        "favoriteStack": {
+          "label": "Favori teknoloji yığını",
+          "value": "Next.js · Python"
+        },
         "coreStack": {
           "label": "Ana teknoloji yığını",
           "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
         },
-        "aiOfChoice": { "label": "Tercih ettiğim yapay zekâ", "value": "Codex · Claude Code" },
-        "passion": { "label": "Tutkular", "value": "Her yolla seyahat · Yelken · Gitar · Ailem" }
+        "aiOfChoice": {
+          "label": "Tercih ettiğim yapay zekâ",
+          "value": "Codex · Claude Code"
+        },
+        "passion": {
+          "label": "Tutkular",
+          "value": "Her yolla seyahat · Yelken · Gitar · Ailem"
+        }
       }
     },
     "uk-ru": {
       "windowTitle": "Обо мне",
-      "eyebrow": "Full-stack разработчик · Технический лид · Системный архитектор",
+      "eyebrow": "Старший full-stack разработчик / Технический лид",
       "titleLead": "Разработчик и",
       "titleAccent": "системный мыслитель.",
       "story": {
@@ -154,20 +213,36 @@
       },
       "primaryAction": "Посмотреть проекты",
       "secondaryAction": "Изучить компетенции",
-      "taxonomy": ["WordPress и Next.js", "E-commerce системы", "ИИ и автоматизация"],
+      "taxonomy": [
+        "WordPress и Next.js",
+        "E-commerce системы",
+        "ИИ и автоматизация"
+      ],
       "facts": {
-        "locatedAt": { "label": "Живу", "value": "Одесса, Украина" },
+        "locatedAt": {
+          "label": "Живу",
+          "value": "Одесса, Украина"
+        },
         "latestPositions": {
           "label": "Последние долгосрочные должности",
           "value": "Full-stack разработчик · Ведущий WordPress разработчик"
         },
-        "overallExperience": { "label": "Общий опыт", "value": "20+ лет" },
-        "favoriteStack": { "label": "Любимый стек", "value": "Next.js · Python" },
+        "overallExperience": {
+          "label": "Общий опыт",
+          "value": "20+ лет"
+        },
+        "favoriteStack": {
+          "label": "Любимый стек",
+          "value": "Next.js · Python"
+        },
         "coreStack": {
           "label": "Основной стек",
           "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
         },
-        "aiOfChoice": { "label": "Предпочитаемый ИИ", "value": "Codex · Claude Code" },
+        "aiOfChoice": {
+          "label": "Предпочитаемый ИИ",
+          "value": "Codex · Claude Code"
+        },
         "passion": {
           "label": "Увлечения",
           "value": "Путешествия любым способом · Парусный спорт · Гитара · Моя семья"

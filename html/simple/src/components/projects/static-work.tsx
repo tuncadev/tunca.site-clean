@@ -15,7 +15,7 @@ export function StaticWork({ byLocale }: { byLocale: Record<Locale, Project[]> }
   const active = !!(query.q || query.capability || query.context);
   return <div className="work-page">
     <header className="work-intro"><div className="container"><p className="technical-label">Independent engineering / Selected work</p>
-      <div className="work-intro-grid"><h1>Serious work.<br /><span>Across the stack.</span></h1><div><p>Web platforms. AI systems.<br />Automation that does the work.</p><span className="intro-signature">Senior Full-stack Developer / Dev Lead</span></div></div>
+      <div className="work-intro-grid"><h1>Serious work.<br /><span>Across the stack.</span></h1><div><p>Web platforms. AI systems.<br />Automation that does the work.</p><span className="intro-signature">Senior Full-stack Developer / Technical Lead</span></div></div>
       <div className="work-intro-bottom"><span>{String(projects.length).padStart(2, "0")} projects. Find the experience your project needs.</span><a data-track="simple.static-work.link-1" href="#results-title">Explore the collection ↓</a></div>
     </div></header>
     <div className="container"><ProjectFilters query={query} options={filterOptions(projects)} active={active} />

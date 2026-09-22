@@ -11,7 +11,7 @@ import "@/styles/home.css";
 // Export case content statically; select featured cases per visit in the browser.
 export const dynamic = "force-static";
 
-export const metadata: Metadata = { title: "Senior Full-stack Developer / Dev Lead", description: "Web platforms, business applications, AI systems and automation. Explore real client work and engineering projects for your next freelance engagement." };
+export const metadata: Metadata = { title: "Senior Full-stack Developer / Technical Lead", description: "Web platforms, business applications, AI systems and automation. Explore real client work and engineering projects for your next freelance engagement." };
 export default async function Home() {
   const projects = await getProjects();
   const previews = projects.map(projectPreview);

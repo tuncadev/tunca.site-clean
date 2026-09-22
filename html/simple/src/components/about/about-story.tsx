@@ -5,7 +5,7 @@ export function AboutIntroduction() {
   return <section className="about-intro container" aria-labelledby="about-title">
     <div><p className="technical-label">About / The person behind the work</p>
       <h1 id="about-title">Ozgur<br />Murat Tunca<span className="accent">.</span></h1>
-      <p className="about-role">Full-stack developer.<br />Lead WordPress developer.<br /><span>Curious by nature.</span></p>
+      <p className="about-role">Senior Full-stack Developer.<br />Technical Lead.<br /><span>Curious by nature.</span></p>
       <a data-track="simple.about-story.link-1" className="text-link" href="#my-story">A little about my journey ↓</a>
     </div>
     <div className="about-intro-copy">

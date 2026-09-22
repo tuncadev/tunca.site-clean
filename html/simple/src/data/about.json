@@ -1,7 +1,7 @@
 {
   "profile": {
     "windowTitle": "About",
-    "eyebrow": "Full-stack developer · Lead WordPress developer · Systems-first",
+    "eyebrow": "Senior Full-stack Developer / Technical Lead",
     "title": "About Ozgur Murat Tunca",
     "intro": [
       "I’m Ozgur Murat Tunca, a full-stack developer and lead WordPress developer with more than 20 years of hands-on experience building web systems, from WordPress and headless architectures to Next.js and React applications.",
@@ -22,7 +22,7 @@
       },
       "roles": {
         "label": "Roles",
-        "value": "Full-stack Developer · Lead WordPress Developer"
+        "value": "Senior Full-stack Developer / Technical Lead"
       },
       "mindset": {
         "label": "Approach",
