@@ -1,9 +1,11 @@
+import { getContact } from "@/lib/contact";
 import { getContactPageContent } from "@/content/components";
 import { WorkspaceWindowBreadcrumb } from "@/components/ui/workspace-window-breadcrumb";
 import type { AppLocale } from "@/i18n/routing";
 
 export function ContactPage({ locale }: { locale: AppLocale }) {
   const content = getContactPageContent(locale);
+  const contact = getContact();
 
   return (
     <>
@@ -29,6 +31,11 @@ export function ContactPage({ locale }: { locale: AppLocale }) {
           </p>
           <p className="mt-2 text-base leading-6 font-semibold">{content.channelTitle}</p>
           <p className="text-muted mt-2 text-xs leading-5">{content.channelDescription}</p>
+          <div className="mt-4 flex flex-wrap gap-x-4 gap-y-3 text-sm">
+            {contact.email && <a data-track="pardus.contact.email" className="text-accent underline underline-offset-4" href={`mailto:${contact.email}`}>{contact.email} ↗</a>}
+            {contact.upworkUrl && <a data-track="pardus.contact.upwork" className="text-accent underline underline-offset-4" href={contact.upworkUrl}>Upwork ↗</a>}
+            {contact.profiles.map((profile) => <a key={profile.label} data-track="pardus.contact.profile" data-track-item={profile.label} className="text-accent underline underline-offset-4" href={profile.url}>{profile.label} ↗</a>)}
+          </div>
           <p className="border-line text-quiet mt-4 border-t pt-4 font-mono text-[0.6875rem] leading-5">
             {content.location}
           </p>

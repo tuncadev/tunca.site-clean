@@ -91,5 +91,10 @@
   "pardus.workspace-sidebar.link-1": "Open sidebar page",
   "pardus.site-shell.link-1": "Skip to page content",
   "pardus.workspace-toolbar.link-1": "Toolbar: home",
-  "pardus.workspace-toolbar.link-2": "Back to Simple"
+  "pardus.workspace-toolbar.link-2": "Back to Simple",
+  "pardus.contact.email": "Contact: email",
+  "pardus.contact.upwork": "Contact: Upwork profile",
+  "pardus.contact.profile": "Contact: public profile",
+  "simple.contact-page.profile": "Contact: public profile",
+  "simple.home-contact.profile": "Home: public contact profile"
 }
