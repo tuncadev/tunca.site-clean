@@ -35,9 +35,15 @@ export function EnquiryForm({ mode, locale = "en", theme }: { mode: Mode; locale
   const optionLabel = (key: Choice | "stack", value: string) => key === "currency" ? value :
     c.options[key][(options[key] as string[]).indexOf(value)] ?? value;
   const select = (name: Choice, label: string, value?: string, onChange?: (value: string) => void) =>
-    <Field label={label}><select name={name} defaultValue={value} onChange={onChange ? event => onChange(event.target.value) : undefined}>
-      {options[name].map(value => <option key={value} value={value}>{optionLabel(name, value)}</option>)}
-    </select></Field>;
+    <fieldset className={`enquiry-choice enquiry-choice-${name}`}><legend>{label}</legend>
+      <div className="enquiry-choice-grid">{options[name].map(item => <label key={item}>
+        <input type="radio" name={name} value={item}
+          checked={onChange ? item === value : undefined}
+          defaultChecked={onChange ? undefined : item === (value ?? options[name][0])}
+          onChange={onChange ? () => onChange(item) : undefined} />
+        <span>{optionLabel(name, item)}</span>
+      </label>)}</div>
+    </fieldset>;
   function chooseStack(value: string, checked: boolean) {
     setStack(previous => checked ? ["unsure", "unknown"].includes(value) ? [value] :
       [...previous.filter(item => !["unsure", "unknown"].includes(item)), value] : previous.filter(item => item !== value));
@@ -106,8 +112,8 @@ export function EnquiryForm({ mode, locale = "en", theme }: { mode: Mode; locale
     <h2>{c.successTitle}</h2><p>{c.success}</p><button type="button" onClick={() => { setSent(false); setStep(0); setKind("project"); setStack(["unsure"]); setTiming("flexible"); attempt.current = { body: "", id: "" }; }}>{c.newMessage}</button>
   </div>;
   return <form ref={form} className={`enquiry enquiry-${mode}`} data-track="public.enquiry.form" noValidate onSubmit={submit} aria-busy={busy}>
-    <p className="enquiry-note">{c.required}</p>
-    {mode === "brief" && <ol className="enquiry-progress" aria-label={c.briefTitle}>{c.steps.map((label, index) => <li key={label}>
+    <div className="enquiry-topline"><p className="enquiry-note">{c.required}</p>{mode === "brief" && <span className="enquiry-position" aria-hidden="true">{String(step + 1).padStart(2, "0")} / 04</span>}</div>
+    {mode === "brief" && <ol className="enquiry-progress" aria-label={c.briefTitle}>{c.steps.map((label, index) => <li key={label} data-complete={index < step || undefined}>
       <button type="button" disabled={index > step || busy} aria-current={index === step ? "step" : undefined} onClick={() => go(index)}><span>{index + 1}</span>{label}</button>
     </li>)}</ol>}
     <fieldset disabled={busy} className="enquiry-body">
@@ -135,7 +141,7 @@ export function EnquiryForm({ mode, locale = "en", theme }: { mode: Mode; locale
           </>}
         </fieldset>
         <fieldset data-enquiry-step="2" hidden={step !== 2} className="enquiry-step"><legend tabIndex={-1}>{c.steps[2]}</legend>
-          <div className="enquiry-columns">{select("currency", c.currency, "USD")}
+          <div className="enquiry-budget">{select("currency", c.currency, "USD")}
             {kind === "project" ? select("budget", c.budget, "unsure") : <Field label={`${c.compensation} (${c.optional})`} hint={c.compensationHint}><input name="compensation" maxLength={250} /></Field>}
           </div>
           {kind === "project" && <p className="enquiry-note">{c.budgetHint}</p>}
