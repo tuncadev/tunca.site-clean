@@ -12,7 +12,7 @@ const LOCALES: { key: string; label: string }[] = [
   { key: "uk-ru", label: "Русский" },
 ];
 
-const FACT_KEYS = ["primary", "system", "proof"] as const;
+const FACT_KEYS = ["primary"] as const;
 type FactKey = (typeof FACT_KEYS)[number];
 
 const ALL_CATEGORIES = ["ai", "web", "commerce"];

@@ -78,17 +78,16 @@ export interface Project {
   summary: string;
   tag: string;
   role: string;
-  stack: string;
   focus: string;
   facts: Fact[];
   categories: string[];
   capabilityIds: string[];
-  technologyIds: string[];
   context?: WorkContext;
   flagshipOrder?: number;
   featured: boolean;
   featuredSecondary: boolean;
   cover?: ProjectMedia;
   media: ProjectMedia[];
-  source: CaseSource;
+  relatedCaseIds: string[];
+  searchSummary: string;
 }

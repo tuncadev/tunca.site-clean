@@ -1,12 +1,12 @@
 import { locales, type Locale, type Project } from "./types.ts";
 
-export interface ProjectQuery { q: string; capability: string; technology: string; context: string; lang: Locale }
+export interface ProjectQuery { q: string; capability: string; context: string; lang: Locale }
 export type SearchValues = Record<string, string | string[] | undefined>;
 const first = (value: string | string[] | undefined) => (Array.isArray(value) ? value[0] : value) ?? "";
 export function parseQuery(values: SearchValues): ProjectQuery {
   const lang = first(values.lang);
   return {
-    q: first(values.q).trim().slice(0, 160), capability: first(values.capability), technology: first(values.technology), context: first(values.context),
+    q: first(values.q).trim().slice(0, 160), capability: first(values.capability), context: first(values.context),
     lang: locales.includes(lang as Locale) ? lang as Locale : "en",
   };
 }
@@ -21,17 +21,11 @@ export function filterProjects(projects: Project[], query: ProjectQuery): Projec
   return projects.filter((project) => {
     const capabilityMatch = query.capability === "ai-automation"
       ? project.capabilityIds.some((id) => id === "ai-applications" || id === "automation")
-      : query.capability === "next-react"
-        ? project.technologyIds.some((id) => id === "nextjs" || id === "react")
-        : query.capability === "wordpress"
-          ? project.technologyIds.some((id) => id === "wordpress" || id === "wordpress-vip")
-          : project.capabilityIds.includes(query.capability);
+      : project.capabilityIds.includes(query.capability);
     if (query.capability && !capabilityMatch) return false;
-    if (query.technology && !project.technologyIds.includes(query.technology)) return false;
     if (query.context && (query.context === "unspecified" ? !!project.context : project.context !== query.context)) return false;
-    const english = project.source.locales.en;
-    const content = searchable([project.title, project.summary, project.role, project.stack, project.focus, english.title, english.summary,
-      ...project.capabilityIds, ...project.technologyIds, ...(project.source.locales[project.locale]?.problemTerms ?? [])].join(" "));
+    const content = searchable([project.title, project.summary, project.role, project.focus, project.searchSummary,
+      ...project.capabilityIds].join(" "));
     return terms.every((term) => content.includes(term));
   });
 }

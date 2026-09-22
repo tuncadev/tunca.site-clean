@@ -2,7 +2,7 @@ import type { WorkContext } from "../features/projects/types.ts";
 
 export const capabilities: Record<string, string> = {
   "web-platforms": "Web platforms", "full-stack": "Full-stack applications", "ai-applications": "AI / LLM applications",
-  "automation": "Python & automation", "cms": "WordPress & content systems", "commerce": "Commerce",
+  "automation": "Automation", "cms": "Content systems", "commerce": "Commerce",
   "integrations": "Integrations", "desktop": "Desktop applications", "internal-tools": "Internal tools",
 };
 export const contexts: Record<WorkContext, string> = { client: "Client work", personal: "Personal", internal: "Internal tool", experiment: "Experiment" };
@@ -41,10 +41,4 @@ export function taxonomyFor(slug: string) {
     context: rank >= 0 ? "client" as const : undefined,
     flagshipOrder: rank >= 0 ? rank + 1 : undefined,
   };
-}
-export function technologyId(label: string): string {
-  return label.toLowerCase().replace(/\./g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-}
-export function stackTechnologies(stack: string): { id: string; label: string }[] {
-  return stack.split(" + ").map((label) => ({ id: technologyId(label.trim()), label: label.trim() })).filter((item) => item.label);
 }

@@ -8,7 +8,7 @@ const display = localFont({ src: "../styles/fonts/SpaceGrotesk.ttf", variable: "
 
 export const metadata: Metadata = {
   title: { default: "Tunca — Full-stack development", template: "%s — Tunca" },
-  description: "Selected client work, web platforms, applications, AI and automation. Explore projects by capability and technology.",
+  description: "Selected client work, web platforms, applications, AI and automation. Explore projects by type of work.",
 };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return <html lang="en" className={display.variable}><head><script src="/tracking.js" defer /></head><body>

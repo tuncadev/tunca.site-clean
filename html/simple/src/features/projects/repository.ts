@@ -3,7 +3,7 @@ import path from "node:path";
 import { cache } from "react";
 import sharp from "sharp";
 import { parseCase, safeFile } from "./parse.ts";
-import { stackTechnologies, taxonomyFor } from "../../data/project-taxonomy.ts";
+import { taxonomyFor } from "../../data/project-taxonomy.ts";
 import { locales, type CaseSource, type Locale, type Project, type ProjectMedia } from "./types.ts";
 
 export const casesRoot = path.resolve(process.cwd(), "../../cases");
@@ -47,12 +47,11 @@ export const getProjects = cache(async (requestedLocale: Locale = "en"): Promise
     const locale = source.locales[requestedLocale] ? requestedLocale : "en";
     const content = source.locales[locale] ?? source.locales.en;
     const overlay = taxonomyFor(source.slug);
-    const facts = Object.fromEntries(source.factOrder.map((key) => {
+    const facts = Object.fromEntries(["primary"].map((key) => {
       const fact = content.facts[key] ?? source.locales.en.facts[key];
       return [key, { ...fact, value: source.nonTranslatableFacts.includes(key) ? source.locales.en.facts[key].value : fact.value }];
     }));
     const role = facts.primary?.value ?? "";
-    const stack = source.locales.en.facts.system?.value ?? "";
     const media = files.map((file) => ({ ...file,
       alt: content.media?.[file.id]?.alt ?? (file.file === source.image.file && !/placeholder|заповнювач|заполнитель|yer tutucu/i.test(content.imageAlt)
         ? content.imageAlt : `${content.title} — ${file.file === source.image.file ? content.tag : "interface"}`),
@@ -60,10 +59,10 @@ export const getProjects = cache(async (requestedLocale: Locale = "en"): Promise
     }));
     return { id: source.id, slug: source.slug, order: source.order, locale, requestedLocale,
       availableLocales: locales.filter((locale) => !!source.locales[locale]), title: content.title, summary: content.summary, tag: content.tag,
-      role, stack, focus: content.tag, facts: Object.values(facts),
+      role, focus: content.tag, facts: Object.values(facts),
       categories: source.categoryIds, capabilityIds: source.capabilityIds ?? overlay.capabilityIds,
-      technologyIds: source.technologyIds ?? stackTechnologies(stack).map((item) => item.id), context: source.engagement?.context ?? overlay.context,
+      context: source.engagement?.context ?? overlay.context,
       flagshipOrder: source.selection?.flagshipOrder ?? overlay.flagshipOrder, featured: source.featured ?? false,
-      featuredSecondary: source.featuredSecondary ?? false, cover: media[0], media, source };
+      featuredSecondary: source.featuredSecondary ?? false, cover: media[0], media, relatedCaseIds: source.relatedCaseIds ?? [], searchSummary: `${source.locales.en.title} ${source.locales.en.summary}` };
   });
 });

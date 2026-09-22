@@ -18,7 +18,7 @@ export function ProjectBrowser({ projects, total, query }: { projects: ProjectPr
   const select = (id: string) => { setPreview(id); setPinned((value) => value === id ? null : id); };
   return <LazyMotion features={domAnimation}>
     <section className="project-results" aria-labelledby="results-title">
-      <div className="results-heading"><h2 id="results-title">{query.capability ? capabilityLabel(query.capability) : "Project index"}<span className="technical-label"> / {query.capability || query.q || query.technology || query.context ? "Matching work" : "Selected clients + complete catalog"}</span></h2><p role="status">{projects.length} <span>of {total}</span></p></div>
+      <div className="results-heading"><h2 id="results-title">{query.capability ? capabilityLabel(query.capability) : "Project index"}<span className="technical-label"> / {query.capability || query.q || query.context ? "Matching work" : "Selected clients + complete catalog"}</span></h2><p role="status">{projects.length} <span>of {total}</span></p></div>
       {selected ? <div className="project-browser">
         <m.ol key={queryString(query)} initial={reduced || initialQuery === queryString(query) ? false : { opacity: .8 }} animate={{ opacity: 1 }} transition={{ duration: reduced ? 0 : .14 }} className="browser-index" onMouseLeave={() => setPreview(null)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setPreview(null); }}>
           {projects.map((project, index) => <li key={project.id} className={`browser-row ${selected.id === project.id ? "is-selected" : ""}`} lang={languageTags[project.locale]}
@@ -36,7 +36,7 @@ export function ProjectBrowser({ projects, total, query }: { projects: ProjectPr
             <ProjectEvidence project={selected} href={href(selected)} priority={selected.id === projects[0]?.id} />
           </m.div>
         </aside>
-      </div> : <div className="empty-state"><p className="technical-label">0 matches</p><h3>Let’s widen the search.</h3><p>Try another term or remove a filter to explore the full collection.</p><Link data-track="simple.project-browser.link-2" className="button" href={`/work${queryString({ q: "", capability: "", technology: "", context: "", lang: query.lang })}`}>View all {total} projects ↗</Link></div>}
+      </div> : <div className="empty-state"><p className="technical-label">0 matches</p><h3>Let’s widen the search.</h3><p>Try another term or remove a filter to explore the full collection.</p><Link data-track="simple.project-browser.link-2" className="button" href={`/work${queryString({ q: "", capability: "", context: "", lang: query.lang })}`}>View all {total} projects ↗</Link></div>}
     </section>
   </LazyMotion>;
 }

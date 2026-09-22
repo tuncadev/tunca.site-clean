@@ -87,11 +87,11 @@ export async function createCaseFile(slug: string, title: string): Promise<CaseF
   const data: CaseFile = {
     id: slug, slug, order, published: false, featured: 0, "featured-secondary": 0, git: "",
     categoryIds: ["web"], image: { file: "placeholder.png", width: 1440, height: 900 },
-    factOrder: ["primary", "system", "proof"], nonTranslatableFacts: ["system"],
+    factOrder: ["primary"], nonTranslatableFacts: [],
     locales: {
       en: {
         tag: "", title, summary: "", imageAlt: "",
-        facts: { primary: { label: "Role", value: "" }, system: { label: "Stack", value: "" }, proof: { label: "Focus", value: "" } },
+        facts: { primary: { label: "Role", value: "" } },
       },
     },
   };

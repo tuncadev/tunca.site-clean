@@ -12,7 +12,7 @@ export function StaticWork({ byLocale }: { byLocale: Record<Locale, Project[]> }
   const query = parseQuery(Object.fromEntries(params.entries()));
   const projects = byLocale[query.lang];
   const results = orderForBrowser(filterProjects(projects, query));
-  const active = !!(query.q || query.capability || query.technology || query.context);
+  const active = !!(query.q || query.capability || query.context);
   return <div className="work-page">
     <header className="work-intro"><div className="container"><p className="technical-label">Independent engineering / Selected work</p>
       <div className="work-intro-grid"><h1>Serious work.<br /><span>Across the stack.</span></h1><div><p>Web platforms. AI systems.<br />Automation that does the work.</p><span className="intro-signature">Senior Full-stack Developer / Dev Lead</span></div></div>
