@@ -23,7 +23,7 @@ function authorized(req, env) {
   return crypto.timingSafeEqual(hash(received), hash(expected));
 }
 
-async function body(req, origin) {
+async function body(req, origin, limit = 16384) {
   if (req.headers.origin !== origin || !req.headers['content-type']?.startsWith('application/json')) {
     throw new Error('A same-origin JSON request is required.');
   }
@@ -31,7 +31,7 @@ async function body(req, origin) {
   const chunks = [];
   for await (const chunk of req) {
     size += chunk.length;
-    if (size > 16384) throw new Error('Request is too large.');
+    if (size > limit) throw new Error('Request is too large.');
     chunks.push(chunk);
   }
   const data = JSON.parse(Buffer.concat(chunks).toString());

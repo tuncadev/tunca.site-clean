@@ -1102,3 +1102,11 @@ textarea::placeholder {
 .analytics-detail-note { color: var(--muted); font-size: 12px; margin-top: 20px; }
 #analytics-explorer { scroll-margin-top: 24px; }
 #analytics-detail-title:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+/* Private enquiry inbox */
+.enquiry-item { border-bottom: 1px solid var(--line, #d7dce0); padding: 20px 0; }
+.enquiry-item summary { cursor: pointer; display: grid; gap: 6px; overflow-wrap: anywhere; }
+.enquiry-item summary span, .enquiry-item summary small { font-size: .85rem; }
+.enquiry-details { display: grid; gap: 16px; margin: 24px 0; }
+.enquiry-details dt { font-size: .8rem; font-weight: 600; opacity: .75; }
+.enquiry-details dd { margin: 5px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }

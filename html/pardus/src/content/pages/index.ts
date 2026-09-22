@@ -1,3 +1,4 @@
+import discussProjectJson from "@/content/pages/discuss-project.json";
 import aboutJson from "@/content/pages/about.json";
 import approachJson from "@/content/pages/approach.json";
 import capabilitiesJson from "@/content/pages/capabilities.json";
@@ -19,6 +20,7 @@ export const workspacePageIds = [
   "insights",
   "about",
   "contact",
+  "discuss-project",
 ] as const;
 
 export const additionalWorkspacePageIds = [
@@ -28,6 +30,7 @@ export const additionalWorkspacePageIds = [
   "insights",
   "about",
   "contact",
+  "discuss-project",
 ] as const;
 
 export type WorkspacePageId = (typeof workspacePageIds)[number];
@@ -64,6 +67,7 @@ const pageDefinitions = {
   insights: insightsJson,
   about: aboutJson,
   contact: contactJson,
+  "discuss-project": discussProjectJson,
 } as unknown as Record<WorkspacePageId, PageDefinition>;
 
 export const workspacePages = workspacePageIds.map((id) => pageDefinitions[id]);

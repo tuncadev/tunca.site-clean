@@ -1,0 +1,50 @@
+{
+  "id": "discuss-project",
+  "route": "/discuss-project",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Discuss a project or role",
+        "description": "Tell me what you have in mind. Unsure about the technical details? We can work those out together."
+      },
+      "content": {
+        "kicker": "Discuss a project or role",
+        "title": "Discuss a project or role",
+        "description": "Tell me what you have in mind. Unsure about the technical details? We can work those out together."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Обговорімо проєкт або вакансію",
+        "description": "Розкажіть про ваш задум. Не впевнені в технічних деталях? З’ясуємо їх разом."
+      },
+      "content": {
+        "kicker": "Обговорімо проєкт або вакансію",
+        "title": "Обговорімо проєкт або вакансію",
+        "description": "Розкажіть про ваш задум. Не впевнені в технічних деталях? З’ясуємо їх разом."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Bir projeyi veya pozisyonu konuşalım",
+        "description": "Aklınızdakini anlatın. Teknik ayrıntılardan emin değil misiniz? Birlikte netleştirebiliriz."
+      },
+      "content": {
+        "kicker": "Bir projeyi veya pozisyonu konuşalım",
+        "title": "Bir projeyi veya pozisyonu konuşalım",
+        "description": "Aklınızdakini anlatın. Teknik ayrıntılardan emin değil misiniz? Birlikte netleştirebiliriz."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Обсудим проект или вакансию",
+        "description": "Расскажите о вашей идее. Не уверены в технических деталях? Разберёмся вместе."
+      },
+      "content": {
+        "kicker": "Обсудим проект или вакансию",
+        "title": "Обсудим проект или вакансию",
+        "description": "Расскажите о вашей идее. Не уверены в технических деталях? Разберёмся вместе."
+      }
+    }
+  }
+}

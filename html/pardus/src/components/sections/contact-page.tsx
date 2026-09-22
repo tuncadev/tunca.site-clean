@@ -1,3 +1,6 @@
+import { EnquiryForm } from "../../../../shared/enquiry-form";
+import formCopy from "../../../../shared/enquiry-copy.json";
+import { Link } from "@/i18n/navigation";
 import { getContact } from "@/lib/contact";
 import { getContactPageContent } from "@/content/components";
 import { WorkspaceWindowBreadcrumb } from "@/components/ui/workspace-window-breadcrumb";
@@ -42,6 +45,11 @@ export function ContactPage({ locale }: { locale: AppLocale }) {
         </div>
       </header>
 
+      <section className="px-5 py-8 sm:px-8">
+        <p className="text-muted">{formCopy[locale].contactIntro}</p>
+        <EnquiryForm mode="contact" locale={locale} theme="pardus" />
+        <Link href="/discuss-project" className="text-accent underline underline-offset-4">{formCopy[locale].briefTitle} ↗</Link>
+      </section>
       <div className="grid gap-8 px-5 py-8 sm:px-8 lg:grid-cols-[minmax(0,1fr)_minmax(18rem,0.72fr)] lg:gap-12">
         <section aria-labelledby="contact-fit-title">
           <h3 id="contact-fit-title" className="font-display text-xl font-semibold">

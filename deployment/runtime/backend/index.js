@@ -5,6 +5,7 @@ const { Store } = require('./store');
 const { Upwork } = require('./upwork');
 const { Monitor } = require('./monitor');
 const { Analytics } = require('./analytics');
+const { Enquiries } = require('./enquiries');
 const { json, headers, authorized, body, callbackPage } = require('./http');
 
 function createBackend(env) {
@@ -19,10 +20,11 @@ function createBackend(env) {
   const origin = env.SITE_ORIGIN || 'https://www.tunca.site';
   env.SITE_ORIGIN = origin;
   env.UPWORK_REDIRECT_URI ||= origin + '/api/upwork/callback';
-  let store, upwork, monitor, analytics;
+  let store, upwork, monitor, analytics, enquiries;
   if (env.DASHBOARD_ADMIN_USER && !/[:\r\n]/.test(env.DASHBOARD_ADMIN_USER) && env.DASHBOARD_ADMIN_PASS && /^[a-f0-9]{64}$/i.test(env.BACKEND_ENCRYPTION_KEY || '')) {
     store = new Store(env.BACKEND_DATA_DIR || '/home/citymody/tunca.site/shared/backend', env.BACKEND_ENCRYPTION_KEY);
     analytics = new Analytics(store, env);
+    enquiries = new Enquiries(store, env, req => analytics.clientIP(req));
     upwork = new Upwork(store, env);
     monitor = new Monitor(store, upwork, env);
     monitor.start();
@@ -35,15 +37,21 @@ function createBackend(env) {
     [dashboardPath + '/analytics-explorer.js']: ['analytics-explorer.js', 'text/javascript'],
     [dashboardPath + '/analytics.js']: ['analytics.js', 'text/javascript'],
     [dashboardPath + '/workspace.js']: ['workspace.js', 'text/javascript'],
+    [dashboardPath + '/enquiries.js']: ['enquiries.js', 'text/javascript'],
     [dashboardPath + '/dashboard.css']: ['dashboard.css', 'text/css'] };
 
   return async function handle(req, res) {
     const url = new URL(req.url, origin);
     const pathname = url.pathname;
     if (!(pathname === dashboardPath || pathname.startsWith(dashboardPath + '/') ||
-      pathname.startsWith('/api/analytics/') || pathname.startsWith('/api/dashboard/') || pathname.startsWith('/api/upwork/'))) return false;
+      pathname === '/api/enquiries' || pathname.startsWith('/api/analytics/') || pathname.startsWith('/api/dashboard/') || pathname.startsWith('/api/upwork/'))) return false;
     headers(res);
     try {
+      if (pathname === '/api/enquiries') {
+        if (!enquiries) json(res, 503, { code: 'unavailable' });
+        else await enquiries.receive(req, res);
+        return true;
+      }
       if (pathname.startsWith('/api/analytics/')) {
         if (!analytics) json(res, 503, { enabled: false });
         else await analytics.publicRequest(req, res, pathname);
@@ -84,6 +92,9 @@ function createBackend(env) {
         const content = fs.readFileSync(path.join(__dirname, '../dashboard', filename), 'utf8');
         res.end(filename === 'index.html' ? content.replaceAll('__DASHBOARD_PATH__', dashboardPath) : content); return true;
       }
+      if (pathname === '/api/dashboard/enquiries' && req.method === 'GET') {
+        json(res, 200, enquiries.list(url.searchParams)); return true;
+      }
       if (pathname === '/api/dashboard/analytics/details' && req.method === 'GET') {
         json(res, 200, analytics.details(url.searchParams)); return true;
       }
@@ -101,6 +112,9 @@ function createBackend(env) {
       }
       if (!['POST', 'PUT', 'DELETE'].includes(req.method)) { json(res, 404, { error: 'Not found.' }); return true; }
       const data = await body(req, origin);
+      if (pathname === '/api/dashboard/enquiries' && req.method === 'PUT') {
+        enquiries.update(data); json(res, 200, { ok: true }); return true;
+      }
       if (pathname === '/api/dashboard/analytics/exclusions' && ['POST', 'DELETE'].includes(req.method)) {
         analytics.updateRules(req.method, data); json(res, 200, { ok: true }); return true;
       }

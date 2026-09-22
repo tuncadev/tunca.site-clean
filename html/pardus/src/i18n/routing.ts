@@ -21,6 +21,7 @@ export const routing = defineRouting({
     "/insights": "/insights",
     "/about": "/about",
     "/contact": "/contact",
+    "/discuss-project": "/discuss-project",
   },
 });
 

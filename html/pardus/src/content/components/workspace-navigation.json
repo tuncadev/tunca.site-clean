@@ -2,14 +2,42 @@
   "id": "workspace-navigation",
   "data": {
     "items": [
-      { "pageId": "home", "icon": "⌂" },
-      { "pageId": "work", "icon": "▣" },
-      { "pageId": "capabilities", "icon": "⌘" },
-      { "pageId": "approach", "icon": "↳" },
-      { "pageId": "independent-work", "icon": "◇" },
-      { "pageId": "insights", "icon": "¶" },
-      { "pageId": "about", "icon": "ⓘ" },
-      { "pageId": "contact", "icon": "@" }
+      {
+        "pageId": "home",
+        "icon": "⌂"
+      },
+      {
+        "pageId": "work",
+        "icon": "▣"
+      },
+      {
+        "pageId": "capabilities",
+        "icon": "⌘"
+      },
+      {
+        "pageId": "approach",
+        "icon": "↳"
+      },
+      {
+        "pageId": "independent-work",
+        "icon": "◇"
+      },
+      {
+        "pageId": "insights",
+        "icon": "¶"
+      },
+      {
+        "pageId": "about",
+        "icon": "ⓘ"
+      },
+      {
+        "pageId": "contact",
+        "icon": "@"
+      },
+      {
+        "pageId": "discuss-project",
+        "icon": "↗"
+      }
     ]
   },
   "locales": {
@@ -22,7 +50,8 @@
         "independent-work": "Independent Work",
         "insights": "Insights",
         "about": "About",
-        "contact": "Contact"
+        "contact": "Contact",
+        "discuss-project": "Discuss a project or role"
       }
     },
     "uk": {
@@ -34,7 +63,8 @@
         "independent-work": "Незалежні проєкти",
         "insights": "Матеріали",
         "about": "Докладніше",
-        "contact": "Контакти"
+        "contact": "Контакти",
+        "discuss-project": "Обговорімо проєкт або вакансію"
       }
     },
     "tr": {
@@ -46,7 +76,8 @@
         "independent-work": "Bağımsız Çalışmalar",
         "insights": "İçgörüler",
         "about": "Hakkımda",
-        "contact": "İletişim"
+        "contact": "İletişim",
+        "discuss-project": "Bir projeyi veya pozisyonu konuşalım"
       }
     },
     "uk-ru": {
@@ -58,7 +89,8 @@
         "independent-work": "Независимые проекты",
         "insights": "Материалы",
         "about": "Подробнее",
-        "contact": "Контакты"
+        "contact": "Контакты",
+        "discuss-project": "Обсудим проект или вакансию"
       }
     }
   }

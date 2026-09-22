@@ -55,6 +55,7 @@ for (const name of ["pardus", "simple"]) {
 }
 const actions = new Set();
 for (const directory of [
+  "shared",
   "src/components",
   "pardus/src/components",
   "pardus/src/app",

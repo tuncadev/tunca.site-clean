@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import "../../../shared/enquiry-form.css";
 @import "./tokens.css";
 @import "./work.css";
 @import "./project-detail.css";

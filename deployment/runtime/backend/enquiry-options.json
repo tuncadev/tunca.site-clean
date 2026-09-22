@@ -1,0 +1,10 @@
+{
+  "kind": ["project", "employment"],
+  "projectType": ["website", "ecommerce", "application", "automation", "maintenance", "consultation", "unsure"],
+  "stack": ["wordpress", "woocommerce", "shopify", "react-next", "node", "php-laravel", "python", "other", "unsure", "unknown"],
+  "budget": ["under-1000", "1000-3000", "3000-10000", "10000-25000", "25000-plus", "unsure"],
+  "currency": ["USD", "EUR"],
+  "timing": ["flexible", "asap", "1-3-months", "3-6-months", "specific"],
+  "employmentType": ["full-time", "part-time", "contract", "flexible"],
+  "workMode": ["remote", "hybrid", "onsite", "flexible"]
+}

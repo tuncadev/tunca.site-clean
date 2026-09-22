@@ -1,3 +1,4 @@
+import { ProjectEnquiryPage } from "./project-enquiry-page";
 import { AboutPage } from "@/components/sections/about-page";
 import { ApproachPage } from "@/components/sections/approach-page";
 import { CapabilitiesPage } from "@/components/sections/capabilities-page";
@@ -24,6 +25,8 @@ export function WorkspacePageContent({ locale, pageId }: WorkspacePageContentPro
       return <InsightsPage locale={locale} />;
     case "about":
       return <AboutPage locale={locale} />;
+    case "discuss-project":
+      return <ProjectEnquiryPage locale={locale} />;
     case "contact":
       return <ContactPage locale={locale} />;
   }

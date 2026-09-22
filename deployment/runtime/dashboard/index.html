@@ -10,6 +10,7 @@
     <script src="__DASHBOARD_PATH__/analytics-explorer.js" defer></script>
     <script src="__DASHBOARD_PATH__/analytics.js" defer></script>
     <script src="__DASHBOARD_PATH__/dashboard.js" defer></script>
+    <script src="__DASHBOARD_PATH__/enquiries.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -233,7 +234,7 @@
                   ><span
                     ><strong>Forms</strong
                     ><small>Capture &amp; follow up</small></span
-                  ><span class="badge">Planned</span></a
+                  ><span class="badge">Connected</span></a
                 >
                 <a href="__DASHBOARD_PATH__/analytics" class="connection-row"
                   ><span class="connection-icon aqua"
@@ -270,10 +271,7 @@
                     <tbody>
                       <tr>
                         <td colspan="4" class="table-empty">
-                          Form collection is not connected yet.<br /><small
-                            >Submissions will appear here once tracking is
-                            available.</small
-                          >
+                          Contact messages, project briefs, and employment offers are available in <a href="__DASHBOARD_PATH__/#submissions">Submissions</a>.
                         </td>
                       </tr>
                     </tbody>
@@ -391,41 +389,18 @@
             </div>
           </div>
           <div data-page="forms" hidden>
-            <section class="panel">
-              <div class="empty-state">
-                <span class="empty-icon"
-                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M6 3h12v18H6z M9 7h6 M9 11h6 M9 15h3" /></svg
-                ></span>
-                <h2>Build better conversations</h2>
-                <p>
-                  Manage your forms, track completions, and choose where
-                  notifications go. Form registration and tracking are planned;
-                  no form data is being collected.
-                </p>
-                <span class="badge">Coming soon</span>
-              </div>
-              <div class="feature-strip">
-                <span>Form inventory</span><span>Completion tracking</span
-                ><span>Email notifications</span>
+            <section class="panel"><div class="panel-heading"><div><h2>Public enquiry forms</h2><p>Messages are saved to your private Submissions inbox. No email notifications are sent.</p></div></div>
+              <div class="columns">
+                <article><h3>Quick contact</h3><p>Name, email, and a message.</p><div class="actions"><a href="/simple/contact/">Simple ↗</a><a href="/pardus/en/contact/">Pardus ↗</a></div></article>
+                <article><h3>Project &amp; employment enquiry</h3><p>Four steps covering the work, technical needs, budget and timing, then contact details and review.</p><div class="actions"><a href="/simple/discuss-project/">Simple ↗</a><a href="/pardus/en/discuss-project/">Pardus ↗</a></div></article>
               </div>
             </section>
           </div>
           <div data-page="submissions" hidden>
-            <section class="panel">
-              <div class="empty-state">
-                <span class="empty-icon"
-                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M4 4h16v16H4z M4 13h5l2 3h2l2-3h5" /></svg
-                ></span>
-                <h2>A home for every submission</h2>
-                <p>
-                  Review messages, filter by form, and keep track of follow-ups.
-                  This inbox will become available when form collection is
-                  connected.
-                </p>
-                <span class="badge">Coming soon</span>
-              </div>
+            <section class="panel"><div class="panel-heading"><div><h2>Enquiry inbox</h2><p>Read messages, reply by email, and keep track of follow-ups.</p></div>
+              <div class="actions"><label>Status<select id="enquiry-status"><option value="all">All</option><option value="new">New</option><option value="read">Read</option><option value="archived">Archived</option></select></label><button id="enquiry-refresh" type="button" class="secondary">Refresh enquiries</button></div>
+            </div><p id="enquiry-feedback" role="status" aria-live="polite"></p><div id="enquiry-list" class="list"></div>
+              <div class="actions"><button id="enquiry-prev" type="button" class="secondary" disabled>Previous page</button><button id="enquiry-next" type="button" class="secondary" disabled>Next page</button></div>
             </section>
           </div>
           <div data-page="analytics" hidden>

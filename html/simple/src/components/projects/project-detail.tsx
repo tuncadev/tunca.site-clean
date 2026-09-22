@@ -20,6 +20,6 @@ export function ProjectDetail({ project, backHref, related = [] }: { project: Pr
     </div></section>
     {project.cover && <ProjectMediaGallery project={project} />}
     {!!related.length && <section className="related-section container"><div className="related-heading"><p className="technical-label">Continue exploring</p><h2>Related projects.</h2><p>Explore similar types of work.</p></div><div className="related-projects">{related.map((item) => <Link data-track="simple.project-detail.link-3" href={`/work/${item.slug}${query}`} key={item.id}><span className="technical-label">{item.role}</span><h3>{displayTitle(item)} <span aria-hidden="true">↗</span></h3><p>{item.focus}</p></Link>)}</div></section>}
-    <div className="container detail-end"><Link data-track="simple.project-detail.link-4" href={backHref}>← Explore all projects</Link><Link data-track="simple.project-detail.link-5" href="/contact">Discuss a similar project ↗</Link></div>
+    <div className="container detail-end"><Link data-track="simple.project-detail.link-4" href={backHref}>← Explore all projects</Link><Link data-track="simple.project-detail.link-5" href="/discuss-project">Discuss a similar project ↗</Link></div>
   </article>;
 }

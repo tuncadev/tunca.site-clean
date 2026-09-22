@@ -1,0 +1,47 @@
+.enquiry {
+  --enquiry-ink: var(--palette-foreground, var(--ink, #101526));
+  --enquiry-muted: var(--palette-muted, var(--muted, #585d69));
+  --enquiry-line: var(--palette-line, var(--rule, #cfcec9));
+  --enquiry-field: var(--palette-background, var(--field, #fffcf6));
+  --enquiry-accent: var(--palette-accent, var(--accent, #2448f5));
+  color: var(--enquiry-ink); width: 100%; max-width: 860px; margin: 32px 0;
+  font-size: 1rem; line-height: 1.5;
+}
+.enquiry fieldset { min-width: 0; border: 0; padding: 0; margin: 0; }
+.enquiry .enquiry-body { margin-top: 24px; }
+.enquiry .enquiry-step { display: grid; gap: 22px; }
+.enquiry [hidden] { display: none !important; }
+.enquiry legend { font-size: 1.3rem; font-weight: 600; margin-bottom: 24px; padding: 0; }
+.enquiry-field { display: flex; flex-direction: column; gap: 8px; min-width: 0; font-weight: 500; }
+.enquiry :is(input:not([type=checkbox]), select, textarea) {
+  width: 100%; min-height: 48px; border: 1px solid var(--enquiry-line); border-radius: 8px;
+  padding: 12px 14px; font: inherit; color: var(--enquiry-ink); background: var(--enquiry-field);
+}
+.enquiry textarea { resize: vertical; }
+.enquiry :is(input,select,textarea,button,summary):focus-visible { outline: 2px solid var(--enquiry-accent); outline-offset: 3px; }
+.enquiry input[type=checkbox] { width: 19px; height: 19px; accent-color: var(--enquiry-accent); flex: 0 0 auto; }
+.enquiry .enquiry-note, .enquiry small { font-size: .875rem; font-weight: 400; color: var(--enquiry-muted); line-height: 1.6; }
+.enquiry-columns { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.enquiry-progress { padding: 0; margin: 24px 0 32px; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; list-style: none; }
+.enquiry button { font: inherit; cursor: pointer; border: 1px solid var(--enquiry-accent); border-radius: 8px; background: var(--enquiry-accent); color: var(--palette-background, #fff); padding: 12px 24px; min-height: 48px; }
+.enquiry button:disabled { cursor: default; opacity: .55; }
+.enquiry-progress button { width: 100%; display: flex; gap: 8px; flex-direction: column; align-items: start; text-align: left; font-size: .8rem; padding: 12px; background: transparent; color: var(--enquiry-muted); border-color: var(--enquiry-line); }
+.enquiry-progress button[aria-current=step] { border-color: var(--enquiry-accent); color: var(--enquiry-ink); opacity: 1; }
+.enquiry-progress span { font: 600 1rem ui-monospace, monospace; color: var(--enquiry-accent); }
+.enquiry .enquiry-stack legend { font-size: 1rem; margin-bottom: 8px; }
+.enquiry-checks { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 10px; margin-top: 16px; }
+.enquiry-checks label { display: flex; align-items: center; gap: 12px; border: 1px solid var(--enquiry-line); padding: 12px; border-radius: 8px; cursor: pointer; }
+.enquiry-checks label:has(input:checked) { border-color: var(--enquiry-accent); }
+.enquiry-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 28px; }
+.enquiry button.enquiry-back { background: transparent; color: var(--enquiry-ink); border-color: var(--enquiry-line); margin-right: auto; }
+.enquiry-error { border-left: 3px solid var(--enquiry-accent); padding: 12px; margin-top: 18px; font-weight: 600; }
+.enquiry-review { border: 1px solid var(--enquiry-line); border-radius: 8px; padding: 16px; }
+.enquiry-review summary { cursor: pointer; font-weight: 600; }
+.enquiry-review dl { margin: 16px 0 0; display: grid; gap: 12px; }
+.enquiry-review dt { font-size: .8rem; color: var(--enquiry-muted); }
+.enquiry-review dd { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.enquiry-trap { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.enquiry-success { border: 1px solid var(--enquiry-line); padding: clamp(20px,4vw,40px); border-radius: 12px; }
+.enquiry-success h2 { font-size: 1.8rem; }
+.enquiry-success p { margin: 20px 0; }
+@media (max-width: 600px) { .enquiry-columns,.enquiry-checks { grid-template-columns: 1fr; } .enquiry-progress { grid-template-columns: repeat(2,minmax(0,1fr)); } }
