@@ -104,9 +104,7 @@ export type IndependentWorkPageContent = {
   title: string;
   description: string;
   note: string;
-  stackLabel: string;
   groups: Record<string, { label: string }>;
-  items: Record<string, { title: string; summary: string; stack: string }>;
 };
 
 type IndependentWorkPageDefinition = LocalizedDefinition<IndependentWorkPageContent> & {

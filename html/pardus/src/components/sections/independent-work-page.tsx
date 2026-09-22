@@ -1,9 +1,11 @@
+import { getCases } from "@/lib/cases/repository";
 import { getIndependentWorkPageContent } from "@/content/components";
 import { WorkspaceWindowBreadcrumb } from "@/components/ui/workspace-window-breadcrumb";
 import type { AppLocale } from "@/i18n/routing";
 
-export function IndependentWorkPage({ locale }: { locale: AppLocale }) {
+export async function IndependentWorkPage({ locale }: { locale: AppLocale }) {
   const { content, data } = getIndependentWorkPageContent(locale);
+  const cases = new Map((await getCases(locale)).map((item) => [item.id, item]));
 
   return (
     <>
@@ -28,6 +30,8 @@ export function IndependentWorkPage({ locale }: { locale: AppLocale }) {
           const group = data.groups[groupId];
           const localizedGroup = content.groups[groupId];
           if (!group || !localizedGroup) return null;
+          const itemIds = group.itemIds.filter((id) => cases.has(id));
+          if (itemIds.length === 0) return null;
 
           return (
             <section key={groupId} aria-labelledby={`independent-work-group-${groupId}`}>
@@ -38,8 +42,8 @@ export function IndependentWorkPage({ locale }: { locale: AppLocale }) {
                 {localizedGroup.label}
               </h3>
               <ul className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                {group.itemIds.map((itemId) => {
-                  const item = content.items[itemId];
+                {itemIds.map((itemId) => {
+                  const item = cases.get(itemId);
                   if (!item) return null;
 
                   return (
@@ -52,9 +56,7 @@ export function IndependentWorkPage({ locale }: { locale: AppLocale }) {
                       </h4>
                       <p className="text-muted text-sm leading-6">{item.summary}</p>
                       <p className="text-quiet mt-1 font-mono text-[0.625rem] leading-4 font-medium tracking-[0.07em] uppercase">
-                        <span translate="no">
-                          {content.stackLabel}: {item.stack}
-                        </span>
+                        {item.facts.map((fact) => <span key={fact.label} translate={fact.translate}>{fact.label}: {fact.value}</span>)}
                       </p>
                     </li>
                   );
