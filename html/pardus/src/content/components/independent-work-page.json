@@ -1,0 +1,244 @@
+{
+  "id": "independent-work-page",
+  "data": {
+    "groupOrder": ["ai-automation", "personal-platforms", "sailing-learning"],
+    "groups": {
+      "ai-automation": {
+        "itemIds": [
+          "agent-control-center",
+          "pardus-voice-assistant",
+          "product-translator",
+          "sailing-passage-simulator"
+        ]
+      },
+      "personal-platforms": {
+        "itemIds": ["pardus-portfolio", "sitepeeker", "home-assistant-desktop"]
+      },
+      "sailing-learning": {
+        "itemIds": ["offshore-sailing-course"]
+      }
+    }
+  },
+  "locales": {
+    "en": {
+      "windowTitle": "Independent Work",
+      "eyebrow": "Personal tools · Local builds",
+      "title": "Independent Work",
+      "description": "Local tools and personal builds made to support my own workflows, sailing interests, and experiments with AI-assisted development.",
+      "note": "These are personal or local builds. Availability varies; this page does not imply an open-source or public release.",
+      "stackLabel": "Stack",
+      "groups": {
+        "ai-automation": { "label": "AI & automation tools" },
+        "personal-platforms": { "label": "Personal platforms & tools" },
+        "sailing-learning": { "label": "Sailing & learning" }
+      },
+      "items": {
+        "agent-control-center": {
+          "title": "Agent Control Center",
+          "summary": "A local dashboard for agent activity logs, project settings, and global LLM CLI configuration across development workspaces.",
+          "stack": "Next.js · TypeScript · Local APIs"
+        },
+        "pardus-voice-assistant": {
+          "title": "Pardus Voice Assistant",
+          "summary": "A native Ubuntu voice assistant handling speech recognition, intent interpretation, desktop actions, dictation, and browser control.",
+          "stack": "Python · PySide6 · Whisper"
+        },
+        "product-translator": {
+          "title": "Product Translator",
+          "summary": "A command-line tool that translates selected fields in product JSON while preserving document structure.",
+          "stack": "Python · OpenAI Agents SDK"
+        },
+        "sailing-passage-simulator": {
+          "title": "Sailing Passage Simulator",
+          "summary": "An interactive sailing simulator covering navigation, weather, boat motion, and passage timing, with AI-generated scenarios.",
+          "stack": "React · TypeScript · Simulation API"
+        },
+        "pardus-portfolio": {
+          "title": "Pardus Portfolio",
+          "summary": "This multilingual case-study and publishing system, presented as a desktop workspace with typed content contracts.",
+          "stack": "Next.js · TypeScript · Tailwind CSS"
+        },
+        "sitepeeker": {
+          "title": "SitePeeker",
+          "summary": "A WordPress REST inspection utility that exports site metadata, content, and endpoint schemas into Markdown research files.",
+          "stack": "Python · WordPress REST API"
+        },
+        "home-assistant-desktop": {
+          "title": "Home Assistant Desktop",
+          "summary": "A Linux desktop wrapper for a local Home Assistant instance with system-tray show, hide, reload, and browser controls.",
+          "stack": "Electron · Node.js · Linux"
+        },
+        "offshore-sailing-course": {
+          "title": "Offshore Sailing Course",
+          "summary": "A curriculum-first sailing course moving from physical intuition to practical offshore passage planning, with structured lessons and a glossary.",
+          "stack": "Next.js · React · MDX"
+        }
+      }
+    },
+    "uk": {
+      "windowTitle": "Незалежні проєкти",
+      "eyebrow": "Особисті інструменти · Локальні розробки",
+      "title": "Незалежні проєкти",
+      "description": "Локальні інструменти та особисті розробки, створені для власних робочих процесів, захоплення вітрильним спортом і експериментів зі ШІ-розробкою.",
+      "note": "Це особисті або локальні проєкти. Їх доступність різниться; ця сторінка не означає, що вони мають відкритий код або публічний реліз.",
+      "stackLabel": "Стек",
+      "groups": {
+        "ai-automation": { "label": "ШІ та автоматизація" },
+        "personal-platforms": { "label": "Особисті платформи та інструменти" },
+        "sailing-learning": { "label": "Вітрильний спорт і навчання" }
+      },
+      "items": {
+        "agent-control-center": {
+          "title": "Agent Control Center",
+          "summary": "Локальна панель для журналів активності агентів, налаштувань проєктів і глобальної конфігурації LLM CLI.",
+          "stack": "Next.js · TypeScript · Local APIs"
+        },
+        "pardus-voice-assistant": {
+          "title": "Pardus Voice Assistant",
+          "summary": "Нативний голосовий асистент для Ubuntu з розпізнаванням мовлення, інтерпретацією намірів, діями на робочому столі та керуванням браузером.",
+          "stack": "Python · PySide6 · Whisper"
+        },
+        "product-translator": {
+          "title": "Product Translator",
+          "summary": "CLI-інструмент, що перекладає вибрані поля в продуктовому JSON, зберігаючи структуру документа.",
+          "stack": "Python · OpenAI Agents SDK"
+        },
+        "sailing-passage-simulator": {
+          "title": "Sailing Passage Simulator",
+          "summary": "Інтерактивний симулятор вітрильного переходу з навігацією, погодою, рухом човна та AI-сценаріями.",
+          "stack": "React · TypeScript · Simulation API"
+        },
+        "pardus-portfolio": {
+          "title": "Pardus Portfolio",
+          "summary": "Багатомовна система кейсів і публікацій у вигляді робочого столу з типізованими контентними контрактами.",
+          "stack": "Next.js · TypeScript · Tailwind CSS"
+        },
+        "sitepeeker": {
+          "title": "SitePeeker",
+          "summary": "Утиліта інспекції WordPress REST, що експортує метадані сайту, контент і схеми endpoint-ів у Markdown-файли.",
+          "stack": "Python · WordPress REST API"
+        },
+        "home-assistant-desktop": {
+          "title": "Home Assistant Desktop",
+          "summary": "Linux desktop wrapper для локального Home Assistant із керуванням через системний трей.",
+          "stack": "Electron · Node.js · Linux"
+        },
+        "offshore-sailing-course": {
+          "title": "Offshore Sailing Course",
+          "summary": "Структурований курс вітрильного спорту від фізичної інтуїції до практичного планування офшорних маршрутів.",
+          "stack": "Next.js · React · MDX"
+        }
+      }
+    },
+    "tr": {
+      "windowTitle": "Bağımsız Çalışmalar",
+      "eyebrow": "Kişisel araçlar · Yerel yapımlar",
+      "title": "Bağımsız Çalışmalar",
+      "description": "Kendi iş akışlarımı, yelken ilgimi ve yapay zekâ destekli geliştirme denemelerimi desteklemek için oluşturduğum yerel araçlar ve kişisel yapımlar.",
+      "note": "Bunlar kişisel veya yerel projelerdir. Erişilebilirlikleri değişir; bu sayfa açık kaynak ya da herkese açık bir sürüm olduğunu ima etmez.",
+      "stackLabel": "Teknoloji",
+      "groups": {
+        "ai-automation": { "label": "Yapay zekâ ve otomasyon araçları" },
+        "personal-platforms": { "label": "Kişisel platformlar ve araçlar" },
+        "sailing-learning": { "label": "Yelken ve öğrenme" }
+      },
+      "items": {
+        "agent-control-center": {
+          "title": "Agent Control Center",
+          "summary": "Ajan etkinlik günlükleri, proje ayarları ve global LLM CLI yapılandırması için yerel yönetim paneli.",
+          "stack": "Next.js · TypeScript · Local APIs"
+        },
+        "pardus-voice-assistant": {
+          "title": "Pardus Voice Assistant",
+          "summary": "Konuşma tanıma, niyet yorumlama, masaüstü eylemleri ve tarayıcı kontrolü sunan yerel Ubuntu sesli asistanı.",
+          "stack": "Python · PySide6 · Whisper"
+        },
+        "product-translator": {
+          "title": "Product Translator",
+          "summary": "Belge yapısını koruyarak ürün JSON dosyalarındaki seçili alanları çeviren komut satırı aracı.",
+          "stack": "Python · OpenAI Agents SDK"
+        },
+        "sailing-passage-simulator": {
+          "title": "Sailing Passage Simulator",
+          "summary": "Navigasyon, hava durumu, tekne hareketi ve AI üretimli senaryolara sahip etkileşimli yelken simülatörü.",
+          "stack": "React · TypeScript · Simulation API"
+        },
+        "pardus-portfolio": {
+          "title": "Pardus Portfolio",
+          "summary": "Tip güvenli içerik sözleşmeleri içeren, masaüstü çalışma alanı olarak sunulan çok dilli vaka ve yayın sistemi.",
+          "stack": "Next.js · TypeScript · Tailwind CSS"
+        },
+        "sitepeeker": {
+          "title": "SitePeeker",
+          "summary": "Site meta verilerini, içeriği ve endpoint şemalarını Markdown dosyalarına aktaran WordPress REST inceleme aracı.",
+          "stack": "Python · WordPress REST API"
+        },
+        "home-assistant-desktop": {
+          "title": "Home Assistant Desktop",
+          "summary": "Yerel Home Assistant örneği için sistem tepsisi kontrolleri sunan Linux masaüstü sarmalayıcısı.",
+          "stack": "Electron · Node.js · Linux"
+        },
+        "offshore-sailing-course": {
+          "title": "Offshore Sailing Course",
+          "summary": "Fiziksel sezgiden pratik açık deniz seyir planlamasına ilerleyen müfredat odaklı yelken kursu.",
+          "stack": "Next.js · React · MDX"
+        }
+      }
+    },
+    "uk-ru": {
+      "windowTitle": "Независимые проекты",
+      "eyebrow": "Личные инструменты · Локальные разработки",
+      "title": "Независимые проекты",
+      "description": "Локальные инструменты и личные разработки, созданные для собственных рабочих процессов, увлечения парусным спортом и экспериментов с ИИ-разработкой.",
+      "note": "Это личные или локальные проекты. Их доступность различается; эта страница не подразумевает открытый исходный код или публичный релиз.",
+      "stackLabel": "Стек",
+      "groups": {
+        "ai-automation": { "label": "ИИ и автоматизация" },
+        "personal-platforms": { "label": "Личные платформы и инструменты" },
+        "sailing-learning": { "label": "Парусный спорт и обучение" }
+      },
+      "items": {
+        "agent-control-center": {
+          "title": "Agent Control Center",
+          "summary": "Локальная панель для журналов активности агентов, настроек проектов и глобальной конфигурации LLM CLI.",
+          "stack": "Next.js · TypeScript · Local APIs"
+        },
+        "pardus-voice-assistant": {
+          "title": "Pardus Voice Assistant",
+          "summary": "Нативный голосовой ассистент для Ubuntu с распознаванием речи, интерпретацией намерений, действиями на рабочем столе и управлением браузером.",
+          "stack": "Python · PySide6 · Whisper"
+        },
+        "product-translator": {
+          "title": "Product Translator",
+          "summary": "CLI-инструмент, переводящий выбранные поля в продуктовом JSON с сохранением структуры документа.",
+          "stack": "Python · OpenAI Agents SDK"
+        },
+        "sailing-passage-simulator": {
+          "title": "Sailing Passage Simulator",
+          "summary": "Интерактивный симулятор парусного перехода с навигацией, погодой, движением лодки и AI-сценариями.",
+          "stack": "React · TypeScript · Simulation API"
+        },
+        "pardus-portfolio": {
+          "title": "Pardus Portfolio",
+          "summary": "Многоязычная система кейсов и публикаций в виде рабочего стола с типизированными контрактами контента.",
+          "stack": "Next.js · TypeScript · Tailwind CSS"
+        },
+        "sitepeeker": {
+          "title": "SitePeeker",
+          "summary": "Утилита инспекции WordPress REST, экспортирующая метаданные сайта, контент и схемы endpoint-ов в Markdown-файлы.",
+          "stack": "Python · WordPress REST API"
+        },
+        "home-assistant-desktop": {
+          "title": "Home Assistant Desktop",
+          "summary": "Linux desktop wrapper для локального Home Assistant с управлением через системный трей.",
+          "stack": "Electron · Node.js · Linux"
+        },
+        "offshore-sailing-course": {
+          "title": "Offshore Sailing Course",
+          "summary": "Структурированный курс парусного спорта от физической интуиции до практического планирования офшорных маршрутов.",
+          "stack": "Next.js · React · MDX"
+        }
+      }
+    }
+  }
+}

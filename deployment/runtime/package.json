@@ -1,0 +1,13 @@
+{
+  "name": "tunca-static-runtime",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "nodemailer": "10.0.10",
+    "sirv": "3.0.2"
+  },
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}

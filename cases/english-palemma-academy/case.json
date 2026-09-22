@@ -1,0 +1,98 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "english-palemma-academy",
+  "slug": "english-palemma-academy",
+  "order": 270,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Education platform",
+      "title": "English Palemma Academy",
+      "summary": "An English-language education website combining a Laravel application foundation with a modern frontend asset pipeline.",
+      "imageAlt": "Placeholder image for English Palemma Academy",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Laravel + Vite + Tailwind"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Modern education web experience"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Освітня платформа",
+      "title": "English Palemma Academy",
+      "summary": "Освітній сайт для вивчення англійської, що поєднує Laravel-основу застосунку із сучасним frontend asset pipeline.",
+      "imageAlt": "Зображення-заповнювач для English Palemma Academy",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Laravel + Vite + Tailwind"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Сучасний освітній вебдосвід"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Eğitim platformu",
+      "title": "English Palemma Academy",
+      "summary": "Laravel uygulama temelini modern bir frontend asset pipeline ile birleştiren İngilizce eğitim sitesi.",
+      "imageAlt": "Yer tutucu görsel: English Palemma Academy",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Laravel + Vite + Tailwind"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Modern eğitim web deneyimi"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Образовательная платформа",
+      "title": "English Palemma Academy",
+      "summary": "Образовательный сайт для изучения английского, объединяющий Laravel-основу приложения с современным frontend asset pipeline.",
+      "imageAlt": "Изображение-заполнитель для English Palemma Academy",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Laravel + Vite + Tailwind"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Современный образовательный веб-опыт"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "featured": 1,
+  "featured-secondary": 0,
+  "id": "quantum-machines",
+  "slug": "quantum-machines",
+  "order": 200,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "quantum-machines.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Quantum technology",
+      "title": "Quantum Machines",
+      "summary": "A corporate and product-marketing website for quantum-computer control hardware and software, with technical resources, code, mathematics, media, gated content, and attribution.",
+      "imageAlt": "Quantum Machines hybrid quantum-control platform homepage",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "WordPress + Gutenberg + MathJax"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Technical content and rich media"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Квантові технології",
+      "title": "Quantum Machines",
+      "summary": "Корпоративний і продуктовий сайт для обладнання та ПЗ керування квантовими комп’ютерами з технічними ресурсами, кодом, математикою, медіа, gated-контентом і атрибуцією.",
+      "imageAlt": "Головна сторінка платформи гібридного керування Quantum Machines",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + MathJax"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Технічний контент і мультимедіа"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Kuantum teknolojisi",
+      "title": "Quantum Machines",
+      "summary": "Teknik kaynaklar, kod, matematik, medya, erişim kontrollü içerik ve ilişkilendirme sunan kuantum bilgisayar kontrol donanımı ve yazılımı kurumsal ürün sitesi.",
+      "imageAlt": "Quantum Machines hibrit kuantum kontrol platformunun ana sayfası",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "WordPress + Gutenberg + MathJax"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Teknik içerik ve zengin medya"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Квантовые технологии",
+      "title": "Quantum Machines",
+      "summary": "Корпоративный и продуктовый сайт для оборудования и ПО управления квантовыми компьютерами с техническими ресурсами, кодом, математикой, медиа, gated-контентом и атрибуцией.",
+      "imageAlt": "Главная страница платформы гибридного управления Quantum Machines",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + MathJax"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Технический контент и мультимедиа"
+        }
+      }
+    }
+  }
+}

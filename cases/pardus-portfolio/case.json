@@ -1,0 +1,107 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "pardus-portfolio",
+  "slug": "pardus-portfolio",
+  "order": 70,
+  "published": true,
+  "categoryIds": [
+    "web"
+  ],
+  "image": {
+    "file": "pardus.webp",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": [
+    "primary",
+    "system",
+    "proof"
+  ],
+  "nonTranslatableFacts": [
+    "system"
+  ],
+  "locales": {
+    "en": {
+      "tag": "Portfolio system",
+      "title": "Pardus Portfolio",
+      "summary": "A multilingual case-study and publishing system presented as a desktop workspace, with typed content contracts and dynamically discovered project folders.",
+      "imageAlt": "Placeholder image for Pardus Portfolio",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Next.js + TypeScript + Tailwind"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Typed multilingual content system"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Портфоліо-система",
+      "title": "Pardus Portfolio",
+      "summary": "Багатомовна система кейсів і публікацій у вигляді робочого столу з типізованими контентними контрактами та динамічним пошуком папок проєктів.",
+      "imageAlt": "Зображення-заповнювач для Pardus Portfolio",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Next.js + TypeScript + Tailwind"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Типізована багатомовна контентна система"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Portföy sistemi",
+      "title": "Pardus Portfolio",
+      "summary": "Masaüstü çalışma alanı olarak sunulan, tip güvenli içerik sözleşmeleri ve dinamik proje klasörü keşfi içeren çok dilli vaka ve yayın sistemi.",
+      "imageAlt": "Yer tutucu görsel: Pardus Portfolio",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Next.js + TypeScript + Tailwind"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Tip güvenli çok dilli içerik sistemi"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Система портфолио",
+      "title": "Pardus Portfolio",
+      "summary": "Многоязычная система кейсов и публикаций в виде рабочего стола с типизированными контрактами контента и динамическим обнаружением папок проектов.",
+      "imageAlt": "Изображение-заполнитель для Pardus Portfolio",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Next.js + TypeScript + Tailwind"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Типизированная многоязычная контентная система"
+        }
+      }
+    }
+  },
+  "archived": true
+}

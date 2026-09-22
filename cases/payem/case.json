@@ -1,0 +1,98 @@
+{
+  "featured": 1,
+  "featured-secondary": 0,
+  "id": "payem",
+  "slug": "payem",
+  "order": 30,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "payem.webp",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Headless platform",
+      "title": "Payem",
+      "summary": "A multilingual spend-management website joining a WordPress editorial backend to a Next.js frontend for product content, resources, forms, media, and localized journeys.",
+      "imageAlt": "Placeholder image for Payem",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Next.js + WordPress + WPGraphQL"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Headless editorial delivery"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Headless-платформа",
+      "title": "Payem",
+      "summary": "Багатомовний сайт керування витратами, що поєднує редакційний WordPress-бекенд із Next.js-фронтендом для продуктового контенту, ресурсів, форм, медіа та локалізованих сценаріїв.",
+      "imageAlt": "Зображення-заповнювач для Payem",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Next.js + WordPress + WPGraphQL"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Headless-доставка редакційного контенту"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Headless platform",
+      "title": "Payem",
+      "summary": "Ürün içeriği, kaynaklar, formlar, medya ve yerelleştirilmiş akışlar için WordPress içerik altyapısını Next.js arayüzüyle birleştiren çok dilli harcama yönetimi sitesi.",
+      "imageAlt": "Yer tutucu görsel: Payem",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Next.js + WordPress + WPGraphQL"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Headless editoryal içerik sunumu"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Headless-платформа",
+      "title": "Payem",
+      "summary": "Многоязычный сайт управления расходами, объединяющий редакционный WordPress-бэкенд с Next.js-фронтендом для продуктового контента, ресурсов, форм, медиа и локализованных сценариев.",
+      "imageAlt": "Изображение-заполнитель для Payem",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Next.js + WordPress + WPGraphQL"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Headless-доставка редакционного контента"
+        }
+      }
+    }
+  }
+}

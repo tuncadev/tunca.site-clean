@@ -1,0 +1,50 @@
+{
+  "id": "capabilities",
+  "route": "/capabilities",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Capabilities",
+        "description": "Technical leadership and hands-on delivery across web platforms, content systems, commerce, integrations, automation, and applied AI."
+      },
+      "content": {
+        "kicker": "Systems I can lead and build",
+        "title": "Capabilities",
+        "description": "A practical range shaped by more than twenty years of solving product, platform, and workflow problems."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Компетенції",
+        "description": "Технічне лідерство та практична реалізація вебплатформ, контентних систем, e-commerce, інтеграцій, автоматизації й прикладного ШІ."
+      },
+      "content": {
+        "kicker": "Системи, які я можу очолити та створити",
+        "title": "Компетенції",
+        "description": "Практичний діапазон, сформований більш ніж двадцятьма роками розв’язання продуктових, платформних і процесних задач."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Yetkinlikler",
+        "description": "Web platformları, içerik sistemleri, e-ticaret, entegrasyonlar, otomasyon ve uygulamalı yapay zekâ alanlarında teknik liderlik ve uygulama."
+      },
+      "content": {
+        "kicker": "Liderlik edebildiğim ve kurabildiğim sistemler",
+        "title": "Yetkinlikler",
+        "description": "Ürün, platform ve iş akışı sorunlarını çözerek geçen yirmi yılı aşkın sürede oluşan pratik bir yetkinlik alanı."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Компетенции",
+        "description": "Техническое лидерство и практическая реализация веб-платформ, контентных систем, e-commerce, интеграций, автоматизации и прикладного ИИ."
+      },
+      "content": {
+        "kicker": "Системы, которые я могу возглавить и создать",
+        "title": "Компетенции",
+        "description": "Практический диапазон, сформированный более чем двадцатью годами решения продуктовых, платформенных и процессных задач."
+      }
+    }
+  }
+}

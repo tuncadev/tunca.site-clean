@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env*
+!.env.example
+illustrations/
+static/pardus/
+static/simple/
+static/tracking.js
+
+static/tracking-manifest.json

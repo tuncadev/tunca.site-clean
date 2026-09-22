@@ -1,0 +1,277 @@
+{
+  "id": "capabilities-page",
+  "locales": {
+    "en": {
+      "windowTitle": "Capabilities",
+      "eyebrow": "Capabilities",
+      "title": "What I build and lead",
+      "description": "A working set of practices proven across enterprise marketing sites, headless commerce, and AI-assisted product tooling, not a list of buzzwords.",
+      "areas": [
+        {
+          "id": "technical-leadership",
+          "title": "Technical leadership",
+          "description": "Owning architecture decisions and delivery across a project's full lifecycle, from early scoping through production handover, while keeping a small team or a solo build moving without rework.",
+          "highlights": [
+            "Scoping and estimating features before implementation starts",
+            "Setting coding conventions, review standards, and release discipline",
+            "Coordinating design, content, and engineering so shared components stay reused instead of duplicated"
+          ]
+        },
+        {
+          "id": "wordpress-gutenberg",
+          "title": "WordPress & Gutenberg",
+          "description": "Building enterprise marketing sites and editorial platforms on WordPress with custom Gutenberg and ACF blocks that content teams can operate without touching code.",
+          "highlights": [
+            "Migrating static reference sections into reusable, editor-managed Gutenberg and ACF blocks",
+            "Modeling ACF field structures that map cleanly to design intent",
+            "Building rich content types such as technical documentation, gated resources, and mathematics or code rendering"
+          ]
+        },
+        {
+          "id": "nextjs-headless",
+          "title": "Next.js & headless architecture",
+          "description": "Connecting Next.js and React frontends to WordPress and other content sources through typed APIs, so editorial teams keep familiar tools while the public site runs on modern rendering.",
+          "highlights": [
+            "Joining WordPress editorial backends to Next.js frontends over WPGraphQL",
+            "Server Component-first routing with narrow, deliberate client boundaries",
+            "Structured, localized content models that keep copy out of JSX"
+          ]
+        },
+        {
+          "id": "commerce-integrations",
+          "title": "Commerce & integrations",
+          "description": "Wiring storefronts to real commerce and data backends, including WooCommerce, product catalogs, and relational databases, so checkout, inventory, and content stay in sync.",
+          "highlights": [
+            "Headless WooCommerce storefronts built on Next.js",
+            "Multilingual product catalogs synchronized with backend inventory",
+            "Database-backed product and order data alongside CMS content"
+          ]
+        },
+        {
+          "id": "ai-automation",
+          "title": "AI & automation",
+          "description": "Building assistants and internal tools that use LLMs for a specific job, such as retrieval, transcription, translation, or workflow automation, rather than a chat window bolted onto a product.",
+          "highlights": [
+            "Retrieval-ready knowledge preparation for AI-assisted content and analysis workspaces",
+            "A native desktop voice assistant using local speech recognition and intent handling",
+            "A local dashboard for agent activity, project configuration, and LLM CLI settings"
+          ]
+        },
+        {
+          "id": "audits-modernization",
+          "title": "Audits & modernization",
+          "description": "Reviewing an existing site or codebase against its actual constraints and turning static or legacy sections into maintainable, editor-friendly systems.",
+          "highlights": [
+            "Auditing theme generations and static references before proposing a migration path",
+            "Replacing one-off markup with reusable, versioned block components",
+            "Prioritizing changes that reduce future maintenance over cosmetic rewrites"
+          ]
+        }
+      ]
+    },
+    "uk": {
+      "windowTitle": "Компетенції",
+      "eyebrow": "Компетенції",
+      "title": "Що я будую та очолюю",
+      "description": "Набір практик, перевірених на корпоративних маркетингових сайтах, headless-комерції та інструментах на основі AI, а не список модних слів.",
+      "areas": [
+        {
+          "id": "technical-leadership",
+          "title": "Технічне лідерство",
+          "description": "Відповідальність за архітектурні рішення та постачання протягом усього циклу проєкту — від початкового скоупінгу до передачі в продакшн — з утриманням команди чи соло-розробки без переробок.",
+          "highlights": [
+            "Оцінка та скоупінг фіч до початку реалізації",
+            "Встановлення стандартів кодування, рев'ю та дисципліни релізів",
+            "Координація дизайну, контенту та розробки, щоб спільні компоненти перевикористовувались, а не дублювались"
+          ]
+        },
+        {
+          "id": "wordpress-gutenberg",
+          "title": "WordPress і Gutenberg",
+          "description": "Створення корпоративних маркетингових сайтів і редакційних платформ на WordPress із кастомними блоками Gutenberg і ACF, якими контент-команди керують без звернення до коду.",
+          "highlights": [
+            "Перенесення статичних референс-секцій у повторно використовувані блоки Gutenberg та ACF для редакторів",
+            "Моделювання структур полів ACF, що чітко відповідають задуму дизайну",
+            "Створення насичених типів контенту: технічної документації, gated-ресурсів, рендерингу математики та коду"
+          ]
+        },
+        {
+          "id": "nextjs-headless",
+          "title": "Next.js і headless-архітектура",
+          "description": "З'єднання фронтендів на Next.js і React із WordPress та іншими джерелами контенту через типізовані API, щоб редакційні команди зберігали звичні інструменти, а публічний сайт працював на сучасному рендерингу.",
+          "highlights": [
+            "З'єднання редакційних бекендів WordPress із фронтендами Next.js через WPGraphQL",
+            "Маршрутизація з пріоритетом Server Component і вузькими, свідомими клієнтськими межами",
+            "Структуровані локалізовані моделі контенту, що тримають текст поза JSX"
+          ]
+        },
+        {
+          "id": "commerce-integrations",
+          "title": "Комерція та інтеграції",
+          "description": "З'єднання вітрин із реальними бекендами комерції та даних, зокрема WooCommerce, каталогами товарів і реляційними базами даних, щоб оформлення замовлення, інвентар і контент лишались синхронізованими.",
+          "highlights": [
+            "Headless-вітрини WooCommerce, побудовані на Next.js",
+            "Багатомовні каталоги товарів, синхронізовані з бекенд-інвентарем",
+            "Дані товарів і замовлень на базі бази даних поруч із контентом CMS"
+          ]
+        },
+        {
+          "id": "ai-automation",
+          "title": "AI та автоматизація",
+          "description": "Створення асистентів і внутрішніх інструментів, що використовують LLM для конкретної задачі, як-от пошук, транскрипція, переклад чи автоматизація процесів, а не чат-вікна, приробленого до продукту.",
+          "highlights": [
+            "Підготовка знань, готових до retrieval, для AI-асистованих робочих просторів контенту й аналізу",
+            "Нативний десктопний голосовий асистент із локальним розпізнаванням мовлення й обробкою намірів",
+            "Локальний дашборд для активності агентів, конфігурації проєктів і налаштувань LLM CLI"
+          ]
+        },
+        {
+          "id": "audits-modernization",
+          "title": "Аудити та модернізація",
+          "description": "Перевірка наявного сайту чи кодової бази щодо реальних обмежень і перетворення статичних або застарілих секцій на підтримувані, зручні для редакторів системи.",
+          "highlights": [
+            "Аудит поколінь тем і статичних референсів перед пропозицією шляху міграції",
+            "Заміна разової розмітки на повторно використовувані, версійовані блокові компоненти",
+            "Пріоритизація змін, що знижують майбутню підтримку, над косметичними переписуваннями"
+          ]
+        }
+      ]
+    },
+    "tr": {
+      "windowTitle": "Yetkinlikler",
+      "eyebrow": "Yetkinlikler",
+      "title": "Ne inşa ediyorum ve neyi yönetiyorum",
+      "description": "Kurumsal pazarlama siteleri, headless e-ticaret ve AI destekli ürün araçlarında kanıtlanmış bir dizi uygulama, moda kelimeler listesi değil.",
+      "areas": [
+        {
+          "id": "technical-leadership",
+          "title": "Teknik liderlik",
+          "description": "Erken kapsam belirlemeden üretime teslimata kadar bir projenin tüm yaşam döngüsünde mimari kararları ve teslimatı üstlenmek; küçük bir ekibi veya tek başına geliştirmeyi yeniden iş yapmadan ilerletmek.",
+          "highlights": [
+            "Uygulama başlamadan önce özellikleri kapsamlamak ve tahmin etmek",
+            "Kodlama kurallarını, inceleme standartlarını ve sürüm disiplinini belirlemek",
+            "Paylaşılan bileşenlerin çoğaltılmak yerine yeniden kullanılması için tasarım, içerik ve mühendisliği koordine etmek"
+          ]
+        },
+        {
+          "id": "wordpress-gutenberg",
+          "title": "WordPress ve Gutenberg",
+          "description": "İçerik ekiplerinin koda dokunmadan çalıştırabileceği özel Gutenberg ve ACF bloklarıyla WordPress üzerinde kurumsal pazarlama siteleri ve editoryal platformlar inşa etmek.",
+          "highlights": [
+            "Statik referans bölümlerini editör tarafından yönetilen yeniden kullanılabilir Gutenberg ve ACF bloklarına taşımak",
+            "Tasarım amacına net biçimde karşılık gelen ACF alan yapıları modellemek",
+            "Teknik dokümantasyon, erişim kontrollü kaynaklar, matematik ve kod render'ı gibi zengin içerik türleri oluşturmak"
+          ]
+        },
+        {
+          "id": "nextjs-headless",
+          "title": "Next.js ve headless mimari",
+          "description": "Editoryal ekiplerin tanıdık araçları kullanmaya devam etmesi, herkese açık sitenin ise modern render üzerinde çalışması için Next.js ve React ön yüzlerini WordPress ve diğer içerik kaynaklarına tipli API'ler üzerinden bağlamak.",
+          "highlights": [
+            "WordPress editoryal arka uçlarını WPGraphQL üzerinden Next.js ön yüzlerine bağlamak",
+            "Server Component öncelikli yönlendirme ile dar ve kasıtlı istemci sınırları",
+            "Metni JSX dışında tutan yapılandırılmış, yerelleştirilmiş içerik modelleri"
+          ]
+        },
+        {
+          "id": "commerce-integrations",
+          "title": "E-ticaret ve entegrasyonlar",
+          "description": "Ödeme, envanter ve içeriğin senkronize kalması için mağaza ön yüzlerini WooCommerce, ürün katalogları ve ilişkisel veritabanları gibi gerçek e-ticaret ve veri arka uçlarına bağlamak.",
+          "highlights": [
+            "Next.js üzerine kurulu headless WooCommerce mağazaları",
+            "Arka uç envanteriyle senkronize çok dilli ürün katalogları",
+            "CMS içeriğinin yanında veritabanı destekli ürün ve sipariş verisi"
+          ]
+        },
+        {
+          "id": "ai-automation",
+          "title": "AI ve otomasyon",
+          "description": "Ürüne eklenmiş bir sohbet penceresi yerine bilgi erişimi, transkripsiyon, çeviri veya iş akışı otomasyonu gibi belirli bir işi yapan LLM tabanlı asistanlar ve dahili araçlar oluşturmak.",
+          "highlights": [
+            "AI destekli içerik ve analiz çalışma alanları için erişime hazır bilgi hazırlığı",
+            "Yerel konuşma tanıma ve niyet işleme kullanan bir masaüstü sesli asistan",
+            "Ajan etkinliği, proje yapılandırması ve LLM CLI ayarları için yerel bir pano"
+          ]
+        },
+        {
+          "id": "audits-modernization",
+          "title": "Denetimler ve modernizasyon",
+          "description": "Mevcut bir siteyi veya kod tabanını gerçek kısıtlar açısından incelemek ve statik veya eski bölümleri bakımı yapılabilir, editör dostu sistemlere dönüştürmek.",
+          "highlights": [
+            "Geçiş yolu önermeden önce tema nesillerini ve statik referansları denetlemek",
+            "Tek seferlik markup'ı yeniden kullanılabilir, sürümlenmiş blok bileşenleriyle değiştirmek",
+            "Kozmetik yeniden yazımlar yerine gelecekteki bakımı azaltan değişikliklere öncelik vermek"
+          ]
+        }
+      ]
+    },
+    "uk-ru": {
+      "windowTitle": "Компетенции",
+      "eyebrow": "Компетенции",
+      "title": "Что я строю и чем руковожу",
+      "description": "Набор практик, проверенных на корпоративных маркетинговых сайтах, headless-коммерции и AI-инструментах, а не список модных слов.",
+      "areas": [
+        {
+          "id": "technical-leadership",
+          "title": "Техническое лидерство",
+          "description": "Ответственность за архитектурные решения и поставку на протяжении всего цикла проекта — от начального скоупинга до передачи в продакшн — с удержанием команды или соло-разработки без переделок.",
+          "highlights": [
+            "Оценка и скоупинг функций до начала реализации",
+            "Установление стандартов кодирования, ревью и дисциплины релизов",
+            "Координация дизайна, контента и разработки, чтобы общие компоненты переиспользовались, а не дублировались"
+          ]
+        },
+        {
+          "id": "wordpress-gutenberg",
+          "title": "WordPress и Gutenberg",
+          "description": "Создание корпоративных маркетинговых сайтов и редакционных платформ на WordPress с кастомными блоками Gutenberg и ACF, которыми контент-команды управляют без обращения к коду.",
+          "highlights": [
+            "Перенос статических референс-секций в переиспользуемые блоки Gutenberg и ACF для редакторов",
+            "Моделирование структур полей ACF, чётко соответствующих замыслу дизайна",
+            "Создание насыщенных типов контента: технической документации, gated-ресурсов, рендеринга математики и кода"
+          ]
+        },
+        {
+          "id": "nextjs-headless",
+          "title": "Next.js и headless-архитектура",
+          "description": "Соединение фронтендов на Next.js и React с WordPress и другими источниками контента через типизированные API, чтобы редакционные команды сохраняли привычные инструменты, а публичный сайт работал на современном рендеринге.",
+          "highlights": [
+            "Соединение редакционных бэкендов WordPress с фронтендами Next.js через WPGraphQL",
+            "Маршрутизация с приоритетом Server Component и узкими, осознанными клиентскими границами",
+            "Структурированные локализованные модели контента, удерживающие текст вне JSX"
+          ]
+        },
+        {
+          "id": "commerce-integrations",
+          "title": "Коммерция и интеграции",
+          "description": "Соединение витрин с реальными бэкендами коммерции и данных, включая WooCommerce, каталоги товаров и реляционные базы данных, чтобы оформление заказа, инвентарь и контент оставались синхронизированными.",
+          "highlights": [
+            "Headless-витрины WooCommerce, построенные на Next.js",
+            "Многоязычные каталоги товаров, синхронизированные с бэкенд-инвентарём",
+            "Данные товаров и заказов на основе базы данных рядом с контентом CMS"
+          ]
+        },
+        {
+          "id": "ai-automation",
+          "title": "AI и автоматизация",
+          "description": "Создание ассистентов и внутренних инструментов, использующих LLM для конкретной задачи, такой как поиск, транскрипция, перевод или автоматизация процессов, а не чат-окна, приделанного к продукту.",
+          "highlights": [
+            "Подготовка знаний, готовых к retrieval, для AI-ассистированных рабочих пространств контента и анализа",
+            "Нативный десктопный голосовой ассистент с локальным распознаванием речи и обработкой намерений",
+            "Локальный дашборд для активности агентов, конфигурации проектов и настроек LLM CLI"
+          ]
+        },
+        {
+          "id": "audits-modernization",
+          "title": "Аудиты и модернизация",
+          "description": "Проверка существующего сайта или кодовой базы на соответствие реальным ограничениям и превращение статических или устаревших секций в поддерживаемые, удобные для редакторов системы.",
+          "highlights": [
+            "Аудит поколений тем и статических референсов перед предложением пути миграции",
+            "Замена разовой разметки на переиспользуемые, версионированные блочные компоненты",
+            "Приоритизация изменений, снижающих будущую поддержку, над косметическими переписываниями"
+          ]
+        }
+      ]
+    }
+  }
+}

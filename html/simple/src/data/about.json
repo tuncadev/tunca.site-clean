@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "windowTitle": "About",
+    "eyebrow": "Full-stack developer · Lead WordPress developer · Systems-first",
+    "title": "About Ozgur Murat Tunca",
+    "intro": [
+      "I’m Ozgur Murat Tunca, a full-stack developer and lead WordPress developer with more than 20 years of hands-on experience building web systems, from WordPress and headless architectures to Next.js and React applications.",
+      "Based in Odesa, Ukraine, I work across APIs, databases, automation, ecommerce, and AI integrations with a systems-first mindset: understand how the pieces fit together before writing the first line of code."
+    ],
+    "facts": {
+      "name": {
+        "label": "Name",
+        "value": "Ozgur Murat Tunca"
+      },
+      "location": {
+        "label": "Located at",
+        "value": "Odesa, Ukraine"
+      },
+      "experience": {
+        "label": "Experience",
+        "value": "20+ years"
+      },
+      "roles": {
+        "label": "Roles",
+        "value": "Full-stack Developer · Lead WordPress Developer"
+      },
+      "mindset": {
+        "label": "Approach",
+        "value": "Systems-first mindset"
+      }
+    },
+    "languagesTitle": "Languages",
+    "languages": {
+      "turkish": {
+        "label": "Turkish",
+        "value": "Native language"
+      },
+      "english": {
+        "label": "English",
+        "value": "Comfortable working language"
+      },
+      "russian": {
+        "label": "Russian",
+        "value": "Comfortable working language"
+      },
+      "ukrainian": {
+        "label": "Ukrainian",
+        "value": "Daily and administrative use"
+      }
+    },
+    "scopeTitle": "Technical scope",
+    "scope": {
+      "wordpress": "WordPress & headless WordPress",
+      "nextjs": "Next.js",
+      "react": "React",
+      "python": "Python",
+      "laravel": "Laravel",
+      "apis": "APIs",
+      "databases": "Databases",
+      "automation": "Automation",
+      "ecommerce": "Ecommerce",
+      "ai": "AI"
+    },
+    "interestsTitle": "Outside of work",
+    "interests": {
+      "family": "Family",
+      "sailing": "Sailing",
+      "travel": "Travel",
+      "guitar": "Guitar"
+    }
+  },
+  "story": [
+    "My journey with computers started pretty early with Amstrad machines back in my preschool years. Since then, programming has somehow always been part of my life, whether professionally, through personal projects, or simply because I enjoy figuring out how things work and making them work better.\n\nI wouldn't describe myself as the kind of programmer who keeps thousands of lines of syntax memorized and can reproduce an entire framework from memory. I could probably train my brain to do that, but I'd rather keep some of that storage space for my family, sailing, traveling, and the other things I enjoy in life.\n\nWhat I am very good at is understanding systems, logic, patterns, and learning fast.",
+    "Give me a programming language or framework I've never worked with before, and I can usually become productive with it surprisingly quickly. Once you understand how programming works, a new language is mostly a different way of expressing the same ideas.\n\nMaybe being good with human languages helps too. Turkish is my native language, I speak English and Russian comfortably enough to live and work in them, and my Ukrainian has reached the slightly ridiculous level where I can deal with my own accounting, contracts, government services, and legislation without running away screaming.\n\nI approach programming in a similar way.",
+    "I don't particularly care about being \"a PHP developer\", \"a Python developer\", or \"a JavaScript developer\". Those are tools. What interests me is the problem: understanding it properly, choosing the right tools, designing a sensible structure, and building something that actually works.\n\nOver the years I've worked with web applications, WordPress, APIs, databases, automation, Python applications, AI integrations, e-commerce systems, and plenty of strange problems that didn't fit neatly into any particular category.\n\nAnd that's probably the part of development I enjoy most."
+  ],
+  "motto": "Give me something I haven't done before!",
+  "facts": [
+    {
+      "label": "Located at",
+      "value": "Odesa, Ukraine"
+    },
+    {
+      "label": "Latest long-term positions",
+      "value": "Full-stack Developer · Lead WordPress Developer"
+    },
+    {
+      "label": "Overall experience",
+      "value": "20+ years"
+    },
+    {
+      "label": "Favorite stack",
+      "value": "Next.js · Python"
+    },
+    {
+      "label": "Core stack",
+      "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
+    },
+    {
+      "label": "AI of choice",
+      "value": "Codex · Claude Code"
+    },
+    {
+      "label": "Passion",
+      "value": "Travel by any means · Sailing · Guitar · My family"
+    }
+  ],
+  "languages": [
+    {
+      "label": "Turkish",
+      "value": "Native language"
+    },
+    {
+      "label": "English",
+      "value": "Comfortable working language"
+    },
+    {
+      "label": "Russian",
+      "value": "Comfortable working language"
+    },
+    {
+      "label": "Ukrainian",
+      "value": "Daily and administrative use"
+    }
+  ],
+  "scope": [
+    "WordPress & headless WordPress",
+    "Next.js",
+    "React",
+    "Python",
+    "Laravel",
+    "APIs",
+    "Databases",
+    "Automation",
+    "Ecommerce",
+    "AI"
+  ],
+  "interests": [
+    "Family",
+    "Sailing",
+    "Travel",
+    "Guitar"
+  ],
+  "capabilities": [
+    {
+      "id": "technical-leadership",
+      "title": "Technical leadership",
+      "description": "Owning architecture decisions and delivery across a project's full lifecycle, from early scoping through production handover, while keeping a small team or a solo build moving without rework.",
+      "highlights": [
+        "Scoping and estimating features before implementation starts",
+        "Setting coding conventions, review standards, and release discipline",
+        "Coordinating design, content, and engineering so shared components stay reused instead of duplicated"
+      ]
+    },
+    {
+      "id": "wordpress-gutenberg",
+      "title": "WordPress & Gutenberg",
+      "description": "Building enterprise marketing sites and editorial platforms on WordPress with custom Gutenberg and ACF blocks that content teams can operate without touching code.",
+      "highlights": [
+        "Migrating static reference sections into reusable, editor-managed Gutenberg and ACF blocks",
+        "Modeling ACF field structures that map cleanly to design intent",
+        "Building rich content types such as technical documentation, gated resources, and mathematics or code rendering"
+      ]
+    },
+    {
+      "id": "nextjs-headless",
+      "title": "Next.js & headless architecture",
+      "description": "Connecting Next.js and React frontends to WordPress and other content sources through typed APIs, so editorial teams keep familiar tools while the public site runs on modern rendering.",
+      "highlights": [
+        "Joining WordPress editorial backends to Next.js frontends over WPGraphQL",
+        "Server Component-first routing with narrow, deliberate client boundaries",
+        "Structured, localized content models that keep copy out of JSX"
+      ]
+    },
+    {
+      "id": "commerce-integrations",
+      "title": "Commerce & integrations",
+      "description": "Wiring storefronts to real commerce and data backends, including WooCommerce, product catalogs, and relational databases, so checkout, inventory, and content stay in sync.",
+      "highlights": [
+        "Headless WooCommerce storefronts built on Next.js",
+        "Multilingual product catalogs synchronized with backend inventory",
+        "Database-backed product and order data alongside CMS content"
+      ]
+    },
+    {
+      "id": "ai-automation",
+      "title": "AI & automation",
+      "description": "Building assistants and internal tools that use LLMs for a specific job, such as retrieval, transcription, translation, or workflow automation, rather than a chat window bolted onto a product.",
+      "highlights": [
+        "Retrieval-ready knowledge preparation for AI-assisted content and analysis workspaces",
+        "A native desktop voice assistant using local speech recognition and intent handling",
+        "A local dashboard for agent activity, project configuration, and LLM CLI settings"
+      ]
+    },
+    {
+      "id": "audits-modernization",
+      "title": "Audits & modernization",
+      "description": "Reviewing an existing site or codebase against its actual constraints and turning static or legacy sections into maintainable, editor-friendly systems.",
+      "highlights": [
+        "Auditing theme generations and static references before proposing a migration path",
+        "Replacing one-off markup with reusable, versioned block components",
+        "Prioritizing changes that reduce future maintenance over cosmetic rewrites"
+      ]
+    }
+  ],
+  "principles": [
+    "Prefer the smallest change that solves the actual problem",
+    "Keep content and configuration out of code so non-developers can operate it",
+    "Treat accessibility and reduced motion as requirements, not polish"
+  ]
+}

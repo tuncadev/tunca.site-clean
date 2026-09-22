@@ -1,0 +1,494 @@
+{
+  "id": "studio",
+  "locales": {
+    "en": {
+      "productName": "Pardus Studio",
+      "productLabel": "Portfolio control room",
+      "connected": "Local content source connected",
+      "skipLink": "Skip to studio content",
+      "login": {
+        "eyebrow": "Private workspace",
+        "title": "Sign in to the studio",
+        "description": "Manage portfolio content, languages, and publishing settings from one focused workspace.",
+        "username": "Username",
+        "password": "Password",
+        "submit": "Sign in",
+        "submitting": "Signing in…",
+        "invalid": "The username or password is incorrect.",
+        "throttled": "Too many attempts. Try again in 15 minutes.",
+        "manifestTitle": "One source for every surface",
+        "manifestDescription": "The studio will edit the same validated JSON records used by the live portfolio.",
+        "manifestItems": ["Four languages", "Eight workspace pages", "One synchronized menu"]
+      },
+      "navigation": {
+        "label": "Studio navigation",
+        "overview": "Overview",
+        "content": "Content",
+        "account": "Account",
+        "viewSite": "View portfolio",
+        "logout": "Sign out"
+      },
+      "overview": {
+        "eyebrow": "Workspace overview",
+        "title": "Content command center",
+        "description": "A quiet control surface for the information behind the portfolio.",
+        "roleLabel": "Access level",
+        "statusLabel": "System status",
+        "statusValue": "Protected",
+        "pagesLabel": "Workspace pages",
+        "pagesValue": "8",
+        "languagesLabel": "Languages",
+        "languagesValue": "4",
+        "libraryTitle": "Content library",
+        "libraryEyebrow": "JSON library",
+        "stageLabel": "Ready",
+        "libraryDescription": "Edit the validated JSON content behind the portfolio through clear, language-specific fields.",
+        "libraryItems": [
+          {
+            "title": "Profile and hero",
+            "description": "Biography, headings, actions, and personal facts."
+          },
+          {
+            "title": "Navigation",
+            "description": "Labels, order, visibility, tabs, and system folders."
+          },
+          {
+            "title": "Case studies",
+            "description": "Projects, categories, summaries, proof, and media."
+          }
+        ],
+        "securityTitle": "Security baseline",
+        "securityEyebrow": "Active controls",
+        "securityItems": [
+          "Passwords are stored as scrypt hashes.",
+          "Sessions are opaque, server-side, and expire after 12 hours.",
+          "Every protected action checks the active role again."
+        ]
+      },
+      "account": {
+        "eyebrow": "Account settings",
+        "title": "Your access",
+        "description": "Update the password used for this studio account.",
+        "formTitle": "Change password",
+        "usernameLabel": "Username",
+        "roleLabel": "Role",
+        "currentPassword": "Current password",
+        "newPassword": "New password",
+        "confirmPassword": "Confirm new password",
+        "passwordHint": "Use at least 8 characters.",
+        "submit": "Update password",
+        "submitting": "Updating…",
+        "success": "Password updated. Other sessions were signed out.",
+        "invalidCurrent": "The current password is incorrect.",
+        "mismatch": "The new passwords do not match.",
+        "weak": "The new password must contain at least 8 characters.",
+        "unauthorized": "Your session no longer allows this change."
+      },
+      "content": {
+        "eyebrow": "Next milestone",
+        "title": "Content library",
+        "description": "The editing interface will arrive in the next milestone. Authentication and permissions are now active.",
+        "formatLabel": "JSON",
+        "readyTitle": "The secure editing foundation is ready.",
+        "readyDescription": "Field-level editors, validation, previews, and publishing controls come next."
+      },
+      "editor": {
+        "eyebrow": "Content library",
+        "title": "Edit portfolio content",
+        "description": "Choose a content area, then update its fields in any supported language.",
+        "groups": {
+          "portfolio": "Homepage & navigation",
+          "pages": "Workspace pages",
+          "interface": "Interface messages"
+        },
+        "fieldCount": "{count} editable fields",
+        "fieldCountSingle": "{count} editable field",
+        "edit": "Edit content",
+        "back": "Back to content library",
+        "preview": "Open live preview",
+        "language": "Content language",
+        "save": "Save changes",
+        "saving": "Saving…",
+        "reset": "Reset fields",
+        "saved": "Changes saved to the JSON source and validated.",
+        "invalid": "Review the fields and try again.",
+        "conflict": "This content changed in another session. Reload before saving again.",
+        "validationFailed": "Validation rejected the update and restored the previous content.",
+        "unauthorized": "Your session does not allow content changes.",
+        "unsavedConfirm": "Leave this page and discard your unsaved changes?",
+        "localeNames": {
+          "en": "English",
+          "uk": "Ukrainian",
+          "tr": "Turkish",
+          "uk-ru": "Russian"
+        }
+      }
+    },
+    "uk": {
+      "productName": "Pardus Studio",
+      "productLabel": "Центр керування портфоліо",
+      "connected": "Локальне джерело вмісту підключено",
+      "skipLink": "Перейти до вмісту студії",
+      "login": {
+        "eyebrow": "Приватний простір",
+        "title": "Увійдіть до студії",
+        "description": "Керуйте вмістом портфоліо, мовами та налаштуваннями публікації в одному робочому просторі.",
+        "username": "Ім’я користувача",
+        "password": "Пароль",
+        "submit": "Увійти",
+        "submitting": "Вхід…",
+        "invalid": "Ім’я користувача або пароль неправильні.",
+        "throttled": "Забагато спроб. Повторіть через 15 хвилин.",
+        "manifestTitle": "Одне джерело для кожної поверхні",
+        "manifestDescription": "Студія редагуватиме ті самі перевірені JSON-записи, які використовує портфоліо.",
+        "manifestItems": ["Чотири мови", "Вісім сторінок", "Одне синхронізоване меню"]
+      },
+      "navigation": {
+        "label": "Навігація студії",
+        "overview": "Огляд",
+        "content": "Вміст",
+        "account": "Обліковий запис",
+        "viewSite": "Переглянути портфоліо",
+        "logout": "Вийти"
+      },
+      "overview": {
+        "eyebrow": "Огляд простору",
+        "title": "Центр керування вмістом",
+        "description": "Спокійна панель керування інформацією портфоліо.",
+        "roleLabel": "Рівень доступу",
+        "statusLabel": "Стан системи",
+        "statusValue": "Захищено",
+        "pagesLabel": "Сторінки",
+        "pagesValue": "8",
+        "languagesLabel": "Мови",
+        "languagesValue": "4",
+        "libraryTitle": "Бібліотека вмісту",
+        "libraryEyebrow": "Бібліотека JSON",
+        "stageLabel": "Готово",
+        "libraryDescription": "Редагуйте перевірений JSON-вміст портфоліо через зрозумілі поля для кожної мови.",
+        "libraryItems": [
+          {
+            "title": "Профіль і герой",
+            "description": "Біографія, заголовки, дії та особисті факти."
+          },
+          {
+            "title": "Навігація",
+            "description": "Назви, порядок, видимість, вкладки та системні папки."
+          },
+          { "title": "Кейси", "description": "Проєкти, категорії, описи, докази та медіа." }
+        ],
+        "securityTitle": "Основа безпеки",
+        "securityEyebrow": "Активні засоби захисту",
+        "securityItems": [
+          "Паролі зберігаються як scrypt-хеші.",
+          "Сесії непрозорі, серверні та діють 12 годин.",
+          "Кожна захищена дія повторно перевіряє роль."
+        ]
+      },
+      "account": {
+        "eyebrow": "Налаштування облікового запису",
+        "title": "Ваш доступ",
+        "description": "Оновіть пароль для цього облікового запису студії.",
+        "formTitle": "Змінити пароль",
+        "usernameLabel": "Ім’я користувача",
+        "roleLabel": "Роль",
+        "currentPassword": "Поточний пароль",
+        "newPassword": "Новий пароль",
+        "confirmPassword": "Підтвердьте новий пароль",
+        "passwordHint": "Використайте щонайменше 8 символів.",
+        "submit": "Оновити пароль",
+        "submitting": "Оновлення…",
+        "success": "Пароль оновлено. Інші сесії завершено.",
+        "invalidCurrent": "Поточний пароль неправильний.",
+        "mismatch": "Нові паролі не збігаються.",
+        "weak": "Новий пароль має містити щонайменше 8 символів.",
+        "unauthorized": "Ваша сесія більше не дозволяє цю зміну."
+      },
+      "content": {
+        "eyebrow": "Наступний етап",
+        "title": "Бібліотека вмісту",
+        "description": "Інтерфейс редагування з’явиться на наступному етапі. Автентифікація та дозволи вже активні.",
+        "formatLabel": "JSON",
+        "readyTitle": "Захищена основа редагування готова.",
+        "readyDescription": "Далі — редактори полів, перевірка, попередній перегляд і керування публікацією."
+      },
+      "editor": {
+        "eyebrow": "Бібліотека вмісту",
+        "title": "Редагування вмісту портфоліо",
+        "description": "Оберіть розділ і оновлюйте його поля будь-якою підтримуваною мовою.",
+        "groups": {
+          "portfolio": "Головна сторінка й навігація",
+          "pages": "Сторінки простору",
+          "interface": "Повідомлення інтерфейсу"
+        },
+        "fieldCount": "Редагованих полів: {count}",
+        "fieldCountSingle": "Редаговане поле: {count}",
+        "edit": "Редагувати вміст",
+        "back": "Назад до бібліотеки вмісту",
+        "preview": "Відкрити попередній перегляд",
+        "language": "Мова вмісту",
+        "save": "Зберегти зміни",
+        "saving": "Збереження…",
+        "reset": "Скинути поля",
+        "saved": "Зміни збережено у JSON-джерелі та перевірено.",
+        "invalid": "Перевірте поля та повторіть спробу.",
+        "conflict": "Вміст змінено в іншій сесії. Перезавантажте сторінку перед збереженням.",
+        "validationFailed": "Перевірка відхилила оновлення та відновила попередній вміст.",
+        "unauthorized": "Ваша сесія не дозволяє змінювати вміст.",
+        "unsavedConfirm": "Залишити сторінку та відкинути незбережені зміни?",
+        "localeNames": {
+          "en": "Англійська",
+          "uk": "Українська",
+          "tr": "Турецька",
+          "uk-ru": "Російська"
+        }
+      }
+    },
+    "tr": {
+      "productName": "Pardus Studio",
+      "productLabel": "Portföy kontrol odası",
+      "connected": "Yerel içerik kaynağı bağlı",
+      "skipLink": "Stüdyo içeriğine geç",
+      "login": {
+        "eyebrow": "Özel çalışma alanı",
+        "title": "Stüdyoya giriş yapın",
+        "description": "Portföy içeriğini, dilleri ve yayın ayarlarını tek bir odaklı alandan yönetin.",
+        "username": "Kullanıcı adı",
+        "password": "Parola",
+        "submit": "Giriş yap",
+        "submitting": "Giriş yapılıyor…",
+        "invalid": "Kullanıcı adı veya parola yanlış.",
+        "throttled": "Çok fazla deneme. 15 dakika sonra tekrar deneyin.",
+        "manifestTitle": "Her yüzey için tek kaynak",
+        "manifestDescription": "Stüdyo, canlı portföyün kullandığı doğrulanmış JSON kayıtlarını düzenleyecek.",
+        "manifestItems": ["Dört dil", "Sekiz çalışma sayfası", "Tek senkronize menü"]
+      },
+      "navigation": {
+        "label": "Stüdyo navigasyonu",
+        "overview": "Genel bakış",
+        "content": "İçerik",
+        "account": "Hesap",
+        "viewSite": "Portföyü görüntüle",
+        "logout": "Çıkış yap"
+      },
+      "overview": {
+        "eyebrow": "Çalışma alanı özeti",
+        "title": "İçerik kontrol merkezi",
+        "description": "Portföyün arkasındaki bilgi için sade bir kontrol yüzeyi.",
+        "roleLabel": "Erişim düzeyi",
+        "statusLabel": "Sistem durumu",
+        "statusValue": "Korumalı",
+        "pagesLabel": "Çalışma sayfaları",
+        "pagesValue": "8",
+        "languagesLabel": "Diller",
+        "languagesValue": "4",
+        "libraryTitle": "İçerik kütüphanesi",
+        "libraryEyebrow": "JSON kütüphanesi",
+        "stageLabel": "Hazır",
+        "libraryDescription": "Portföyün doğrulanan JSON içeriğini anlaşılır ve dile özel alanlarla düzenleyin.",
+        "libraryItems": [
+          {
+            "title": "Profil ve kahraman",
+            "description": "Biyografi, başlıklar, eylemler ve kişisel bilgiler."
+          },
+          {
+            "title": "Navigasyon",
+            "description": "Etiketler, sıra, görünürlük, sekmeler ve sistem klasörleri."
+          },
+          {
+            "title": "Vaka çalışmaları",
+            "description": "Projeler, kategoriler, özetler, kanıtlar ve medya."
+          }
+        ],
+        "securityTitle": "Güvenlik temeli",
+        "securityEyebrow": "Etkin kontroller",
+        "securityItems": [
+          "Parolalar scrypt karmaları olarak saklanır.",
+          "Oturumlar opak, sunucu taraflı ve 12 saatliktir.",
+          "Her korumalı işlem etkin rolü tekrar denetler."
+        ]
+      },
+      "account": {
+        "eyebrow": "Hesap ayarları",
+        "title": "Erişiminiz",
+        "description": "Bu stüdyo hesabı için kullanılan parolayı güncelleyin.",
+        "formTitle": "Parolayı değiştir",
+        "usernameLabel": "Kullanıcı adı",
+        "roleLabel": "Rol",
+        "currentPassword": "Mevcut parola",
+        "newPassword": "Yeni parola",
+        "confirmPassword": "Yeni parolayı doğrulayın",
+        "passwordHint": "En az 8 karakter kullanın.",
+        "submit": "Parolayı güncelle",
+        "submitting": "Güncelleniyor…",
+        "success": "Parola güncellendi. Diğer oturumlar kapatıldı.",
+        "invalidCurrent": "Mevcut parola yanlış.",
+        "mismatch": "Yeni parolalar eşleşmiyor.",
+        "weak": "Yeni parola en az 8 karakter içermelidir.",
+        "unauthorized": "Oturumunuz artık bu değişikliğe izin vermiyor."
+      },
+      "content": {
+        "eyebrow": "Sonraki aşama",
+        "title": "İçerik kütüphanesi",
+        "description": "Düzenleme arayüzü sonraki aşamada gelecek. Kimlik doğrulama ve izinler artık etkin.",
+        "formatLabel": "JSON",
+        "readyTitle": "Güvenli düzenleme temeli hazır.",
+        "readyDescription": "Sırada alan düzenleyicileri, doğrulama, önizleme ve yayın kontrolleri var."
+      },
+      "editor": {
+        "eyebrow": "İçerik kütüphanesi",
+        "title": "Portföy içeriğini düzenle",
+        "description": "Bir içerik alanı seçin ve alanlarını desteklenen herhangi bir dilde güncelleyin.",
+        "groups": {
+          "portfolio": "Ana sayfa ve navigasyon",
+          "pages": "Çalışma alanı sayfaları",
+          "interface": "Arayüz mesajları"
+        },
+        "fieldCount": "{count} düzenlenebilir alan",
+        "fieldCountSingle": "{count} düzenlenebilir alan",
+        "edit": "İçeriği düzenle",
+        "back": "İçerik kütüphanesine dön",
+        "preview": "Canlı önizlemeyi aç",
+        "language": "İçerik dili",
+        "save": "Değişiklikleri kaydet",
+        "saving": "Kaydediliyor…",
+        "reset": "Alanları sıfırla",
+        "saved": "Değişiklikler JSON kaynağına kaydedildi ve doğrulandı.",
+        "invalid": "Alanları kontrol edip tekrar deneyin.",
+        "conflict": "Bu içerik başka bir oturumda değişti. Yeniden kaydetmeden önce sayfayı yenileyin.",
+        "validationFailed": "Doğrulama güncellemeyi reddetti ve önceki içeriği geri yükledi.",
+        "unauthorized": "Oturumunuz içerik değişikliklerine izin vermiyor.",
+        "unsavedConfirm": "Bu sayfadan ayrılıp kaydedilmemiş değişiklikleri silmek istiyor musunuz?",
+        "localeNames": {
+          "en": "İngilizce",
+          "uk": "Ukraynaca",
+          "tr": "Türkçe",
+          "uk-ru": "Rusça"
+        }
+      }
+    },
+    "uk-ru": {
+      "productName": "Pardus Studio",
+      "productLabel": "Центр управления портфолио",
+      "connected": "Локальный источник контента подключён",
+      "skipLink": "Перейти к контенту студии",
+      "login": {
+        "eyebrow": "Закрытое пространство",
+        "title": "Войдите в студию",
+        "description": "Управляйте контентом портфолио, языками и публикацией в одном рабочем пространстве.",
+        "username": "Имя пользователя",
+        "password": "Пароль",
+        "submit": "Войти",
+        "submitting": "Вход…",
+        "invalid": "Имя пользователя или пароль неверны.",
+        "throttled": "Слишком много попыток. Повторите через 15 минут.",
+        "manifestTitle": "Один источник для всех интерфейсов",
+        "manifestDescription": "Студия будет редактировать те же проверенные JSON-записи, которые использует портфолио.",
+        "manifestItems": ["Четыре языка", "Восемь страниц", "Одно синхронизированное меню"]
+      },
+      "navigation": {
+        "label": "Навигация студии",
+        "overview": "Обзор",
+        "content": "Контент",
+        "account": "Аккаунт",
+        "viewSite": "Открыть портфолио",
+        "logout": "Выйти"
+      },
+      "overview": {
+        "eyebrow": "Обзор пространства",
+        "title": "Центр управления контентом",
+        "description": "Спокойная панель управления информацией портфолио.",
+        "roleLabel": "Уровень доступа",
+        "statusLabel": "Состояние системы",
+        "statusValue": "Защищено",
+        "pagesLabel": "Страницы",
+        "pagesValue": "8",
+        "languagesLabel": "Языки",
+        "languagesValue": "4",
+        "libraryTitle": "Библиотека контента",
+        "libraryEyebrow": "Библиотека JSON",
+        "stageLabel": "Готово",
+        "libraryDescription": "Редактируйте проверенный JSON-контент портфолио через понятные поля для каждого языка.",
+        "libraryItems": [
+          {
+            "title": "Профиль и главный экран",
+            "description": "Биография, заголовки, действия и личные факты."
+          },
+          {
+            "title": "Навигация",
+            "description": "Названия, порядок, видимость, вкладки и системные папки."
+          },
+          {
+            "title": "Кейсы",
+            "description": "Проекты, категории, описания, подтверждения и медиа."
+          }
+        ],
+        "securityTitle": "Основа безопасности",
+        "securityEyebrow": "Активные средства защиты",
+        "securityItems": [
+          "Пароли хранятся в виде scrypt-хешей.",
+          "Сессии непрозрачны, хранятся на сервере и действуют 12 часов.",
+          "Каждое защищённое действие повторно проверяет роль."
+        ]
+      },
+      "account": {
+        "eyebrow": "Настройки аккаунта",
+        "title": "Ваш доступ",
+        "description": "Обновите пароль для этого аккаунта студии.",
+        "formTitle": "Изменить пароль",
+        "usernameLabel": "Имя пользователя",
+        "roleLabel": "Роль",
+        "currentPassword": "Текущий пароль",
+        "newPassword": "Новый пароль",
+        "confirmPassword": "Подтвердите новый пароль",
+        "passwordHint": "Используйте не менее 8 символов.",
+        "submit": "Обновить пароль",
+        "submitting": "Обновление…",
+        "success": "Пароль обновлён. Другие сессии завершены.",
+        "invalidCurrent": "Текущий пароль неверен.",
+        "mismatch": "Новые пароли не совпадают.",
+        "weak": "Новый пароль должен содержать не менее 8 символов.",
+        "unauthorized": "Ваша сессия больше не позволяет это изменение."
+      },
+      "content": {
+        "eyebrow": "Следующий этап",
+        "title": "Библиотека контента",
+        "description": "Интерфейс редактирования появится на следующем этапе. Аутентификация и права уже активны.",
+        "formatLabel": "JSON",
+        "readyTitle": "Защищённая основа редактирования готова.",
+        "readyDescription": "Далее — редакторы полей, проверка, предпросмотр и управление публикацией."
+      },
+      "editor": {
+        "eyebrow": "Библиотека контента",
+        "title": "Редактирование контента портфолио",
+        "description": "Выберите раздел и обновляйте его поля на любом поддерживаемом языке.",
+        "groups": {
+          "portfolio": "Главная страница и навигация",
+          "pages": "Страницы пространства",
+          "interface": "Сообщения интерфейса"
+        },
+        "fieldCount": "Редактируемых полей: {count}",
+        "fieldCountSingle": "Редактируемое поле: {count}",
+        "edit": "Редактировать контент",
+        "back": "Назад к библиотеке контента",
+        "preview": "Открыть предпросмотр",
+        "language": "Язык контента",
+        "save": "Сохранить изменения",
+        "saving": "Сохранение…",
+        "reset": "Сбросить поля",
+        "saved": "Изменения сохранены в JSON-источнике и проверены.",
+        "invalid": "Проверьте поля и повторите попытку.",
+        "conflict": "Контент изменён в другой сессии. Обновите страницу перед повторным сохранением.",
+        "validationFailed": "Проверка отклонила обновление и восстановила предыдущий контент.",
+        "unauthorized": "Ваша сессия не позволяет изменять контент.",
+        "unsavedConfirm": "Покинуть страницу и отменить несохранённые изменения?",
+        "localeNames": {
+          "en": "Английский",
+          "uk": "Украинский",
+          "tr": "Турецкий",
+          "uk-ru": "Русский"
+        }
+      }
+    }
+  }
+}

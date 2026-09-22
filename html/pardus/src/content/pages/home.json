@@ -1,0 +1,50 @@
+{
+  "id": "home",
+  "route": "/",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Who am I? — PARRDUS-SOLUTIONS",
+        "description": "Meet Ozgur Murat Tunca, a full-stack developer and technical lead building WordPress, Next.js, commerce, automation, and AI systems."
+      },
+      "content": {
+        "kicker": "Developer profile",
+        "title": "Who am I?",
+        "description": "I’m Ozgur Murat Tunca, a full-stack developer and technical lead who turns complex platforms, integrations, and workflows into clear, maintainable digital products."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Про мене — PARRDUS-SOLUTIONS",
+        "description": "Познайомтеся з Ozgur Murat Tunca — full-stack розробником і технічним лідом, який створює системи на WordPress і Next.js, e-commerce рішення, автоматизацію та ШІ-інструменти."
+      },
+      "content": {
+        "kicker": "Профіль розробника",
+        "title": "Про мене",
+        "description": "Я Ozgur Murat Tunca — full-stack розробник і технічний лід, який перетворює складні платформи, інтеграції та процеси на зрозумілі й підтримувані цифрові продукти."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Ben Kimim? — PARRDUS-SOLUTIONS",
+        "description": "WordPress, Next.js, e-ticaret, otomasyon ve yapay zekâ sistemleri geliştiren full-stack geliştirici ve teknik lider Özgür Murat Tunca ile tanışın."
+      },
+      "content": {
+        "kicker": "Geliştirici profili",
+        "title": "Ben Kimim?",
+        "description": "Ben Özgür Murat Tunca; karmaşık platformları, entegrasyonları ve iş akışlarını anlaşılır, sürdürülebilir dijital ürünlere dönüştüren bir full-stack geliştirici ve teknik liderim."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Обо мне — PARRDUS-SOLUTIONS",
+        "description": "Познакомьтесь с Ozgur Murat Tunca — full-stack разработчиком и техническим лидом, который создаёт системы на WordPress и Next.js, e-commerce решения, автоматизацию и ИИ-инструменты."
+      },
+      "content": {
+        "kicker": "Профиль разработчика",
+        "title": "Обо мне",
+        "description": "Я Ozgur Murat Tunca — full-stack разработчик и технический лид, который превращает сложные платформы, интеграции и процессы в понятные и поддерживаемые цифровые продукты."
+      }
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "mos-editorial-platform",
+  "slug": "mos-editorial-platform",
+  "order": 260,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "mos-editorial-platform.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Editorial platform",
+      "title": "MOS Editorial Platform",
+      "summary": "A multilingual content platform with articles, video, search, saved items, content scoring, and native-app or multisite support.",
+      "imageAlt": "Caesarstone Master of Stone platform homepage",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "WordPress + Gutenberg + Multisite"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Multilingual editorial experience"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Редакційна платформа",
+      "title": "MOS Editorial Platform",
+      "summary": "Багатомовна контентна платформа зі статтями, відео, пошуком, збереженими матеріалами, оцінюванням контенту та підтримкою native app або multisite.",
+      "imageAlt": "Головна сторінка платформи Caesarstone Master of Stone",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + Multisite"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Багатомовний редакційний досвід"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Editoryal platform",
+      "title": "MOS Editorial Platform",
+      "summary": "Makaleler, video, arama, kaydedilen öğeler, içerik puanlama ve yerel uygulama veya multisite desteği sunan çok dilli içerik platformu.",
+      "imageAlt": "Caesarstone Master of Stone platformunun ana sayfası",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "WordPress + Gutenberg + Multisite"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Çok dilli editoryal deneyim"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Редакционная платформа",
+      "title": "MOS Editorial Platform",
+      "summary": "Многоязычная контентная платформа со статьями, видео, поиском, сохраненными материалами, оценкой контента и поддержкой native app или multisite.",
+      "imageAlt": "Главная страница платформы Caesarstone Master of Stone",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + Multisite"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Многоязычный редакционный опыт"
+        }
+      }
+    }
+  }
+}

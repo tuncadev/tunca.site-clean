@@ -1,0 +1,25 @@
+{
+  "id": "locale-switcher",
+  "locales": {
+    "en": {
+      "label": "Language",
+      "switchTo": "Switch language to {language}",
+      "languages": { "en": "English", "uk": "Українська", "tr": "Türkçe", "uk-ru": "Русский" }
+    },
+    "uk": {
+      "label": "Мова",
+      "switchTo": "Перемкнути мову на {language}",
+      "languages": { "en": "English", "uk": "Українська", "tr": "Türkçe", "uk-ru": "Русский" }
+    },
+    "tr": {
+      "label": "Dil",
+      "switchTo": "Dili {language} olarak değiştir",
+      "languages": { "en": "English", "uk": "Українська", "tr": "Türkçe", "uk-ru": "Русский" }
+    },
+    "uk-ru": {
+      "label": "Язык",
+      "switchTo": "Переключить язык на {language}",
+      "languages": { "en": "English", "uk": "Українська", "tr": "Türkçe", "uk-ru": "Русский" }
+    }
+  }
+}

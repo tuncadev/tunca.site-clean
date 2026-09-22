@@ -1,0 +1,209 @@
+{
+  "id": "about-page",
+  "data": {
+    "factOrder": ["name", "location", "experience", "roles", "mindset"],
+    "languageOrder": ["turkish", "english", "russian", "ukrainian"],
+    "scopeOrder": [
+      "wordpress",
+      "nextjs",
+      "react",
+      "python",
+      "laravel",
+      "apis",
+      "databases",
+      "automation",
+      "ecommerce",
+      "ai"
+    ],
+    "interestOrder": ["family", "sailing", "travel", "guitar"]
+  },
+  "locales": {
+    "en": {
+      "windowTitle": "About",
+      "eyebrow": "Full-stack developer · Lead WordPress developer · Systems-first",
+      "title": "About Ozgur Murat Tunca",
+      "intro": [
+        "I’m Ozgur Murat Tunca, a full-stack developer and lead WordPress developer with more than 20 years of hands-on experience building web systems, from WordPress and headless architectures to Next.js and React applications.",
+        "Based in Odesa, Ukraine, I work across APIs, databases, automation, ecommerce, and AI integrations with a systems-first mindset: understand how the pieces fit together before writing the first line of code."
+      ],
+      "facts": {
+        "name": { "label": "Name", "value": "Ozgur Murat Tunca" },
+        "location": { "label": "Located at", "value": "Odesa, Ukraine" },
+        "experience": { "label": "Experience", "value": "20+ years" },
+        "roles": {
+          "label": "Roles",
+          "value": "Full-stack Developer · Lead WordPress Developer"
+        },
+        "mindset": { "label": "Approach", "value": "Systems-first mindset" }
+      },
+      "languagesTitle": "Languages",
+      "languages": {
+        "turkish": { "label": "Turkish", "value": "Native language" },
+        "english": { "label": "English", "value": "Comfortable working language" },
+        "russian": { "label": "Russian", "value": "Comfortable working language" },
+        "ukrainian": { "label": "Ukrainian", "value": "Daily and administrative use" }
+      },
+      "scopeTitle": "Technical scope",
+      "scope": {
+        "wordpress": "WordPress & headless WordPress",
+        "nextjs": "Next.js",
+        "react": "React",
+        "python": "Python",
+        "laravel": "Laravel",
+        "apis": "APIs",
+        "databases": "Databases",
+        "automation": "Automation",
+        "ecommerce": "Ecommerce",
+        "ai": "AI"
+      },
+      "interestsTitle": "Outside of work",
+      "interests": {
+        "family": "Family",
+        "sailing": "Sailing",
+        "travel": "Travel",
+        "guitar": "Guitar"
+      }
+    },
+    "uk": {
+      "windowTitle": "Про мене",
+      "eyebrow": "Full-stack розробник · Провідний WordPress розробник · Системний підхід",
+      "title": "Про Ozgur Murat Tunca",
+      "intro": [
+        "Я Ozgur Murat Tunca, full-stack розробник і провідний WordPress розробник із понад 20-річним практичним досвідом створення вебсистем: від WordPress і headless-архітектур до застосунків на Next.js і React.",
+        "Я працюю в Одесі, Україна, з API, базами даних, автоматизацією, e-commerce та інтеграціями ШІ. Мій підхід системний: спочатку зрозуміти, як поєднуються всі частини, і лише потім писати перший рядок коду."
+      ],
+      "facts": {
+        "name": { "label": "Ім'я", "value": "Ozgur Murat Tunca" },
+        "location": { "label": "Живу", "value": "Одеса, Україна" },
+        "experience": { "label": "Досвід", "value": "20+ років" },
+        "roles": {
+          "label": "Ролі",
+          "value": "Full-stack розробник · Провідний WordPress розробник"
+        },
+        "mindset": { "label": "Підхід", "value": "Системне мислення" }
+      },
+      "languagesTitle": "Мови",
+      "languages": {
+        "turkish": { "label": "Турецька", "value": "Рідна мова" },
+        "english": { "label": "Англійська", "value": "Вільна робоча мова" },
+        "russian": { "label": "Російська", "value": "Вільна робоча мова" },
+        "ukrainian": { "label": "Українська", "value": "Щоденне та адміністративне використання" }
+      },
+      "scopeTitle": "Технічний профіль",
+      "scope": {
+        "wordpress": "WordPress і headless WordPress",
+        "nextjs": "Next.js",
+        "react": "React",
+        "python": "Python",
+        "laravel": "Laravel",
+        "apis": "API",
+        "databases": "Бази даних",
+        "automation": "Автоматизація",
+        "ecommerce": "E-commerce",
+        "ai": "ШІ"
+      },
+      "interestsTitle": "Поза роботою",
+      "interests": {
+        "family": "Сім'я",
+        "sailing": "Вітрильний спорт",
+        "travel": "Подорожі",
+        "guitar": "Гітара"
+      }
+    },
+    "tr": {
+      "windowTitle": "Hakkımda",
+      "eyebrow": "Full-stack geliştirici · Lider WordPress geliştirici · Sistem odaklı",
+      "title": "Özgür Murat Tunca Hakkında",
+      "intro": [
+        "Ben Özgür Murat Tunca; WordPress ve headless mimarilerden Next.js ve React uygulamalarına kadar web sistemleri geliştirmede 20 yılı aşkın uygulamalı deneyime sahip bir full-stack geliştirici ve lider WordPress geliştiricisiyim.",
+        "Odesa, Ukrayna’da API’ler, veritabanları, otomasyon, e-ticaret ve yapay zekâ entegrasyonları üzerinde çalışıyorum. Yaklaşımım sistem odaklı: ilk satır kodu yazmadan önce parçaların nasıl bir araya geldiğini anlamak."
+      ],
+      "facts": {
+        "name": { "label": "İsim", "value": "Özgür Murat Tunca" },
+        "location": { "label": "Konum", "value": "Odesa, Ukrayna" },
+        "experience": { "label": "Deneyim", "value": "20+ yıl" },
+        "roles": {
+          "label": "Roller",
+          "value": "Full-stack Geliştirici · Lider WordPress Geliştirici"
+        },
+        "mindset": { "label": "Yaklaşım", "value": "Sistem odaklı düşünce" }
+      },
+      "languagesTitle": "Diller",
+      "languages": {
+        "turkish": { "label": "Türkçe", "value": "Ana dil" },
+        "english": { "label": "İngilizce", "value": "Rahat çalışma dili" },
+        "russian": { "label": "Rusça", "value": "Rahat çalışma dili" },
+        "ukrainian": { "label": "Ukraynaca", "value": "Günlük ve idari kullanım" }
+      },
+      "scopeTitle": "Teknik kapsam",
+      "scope": {
+        "wordpress": "WordPress ve headless WordPress",
+        "nextjs": "Next.js",
+        "react": "React",
+        "python": "Python",
+        "laravel": "Laravel",
+        "apis": "API'ler",
+        "databases": "Veritabanları",
+        "automation": "Otomasyon",
+        "ecommerce": "E-ticaret",
+        "ai": "Yapay zekâ"
+      },
+      "interestsTitle": "İş dışında",
+      "interests": {
+        "family": "Aile",
+        "sailing": "Yelken",
+        "travel": "Seyahat",
+        "guitar": "Gitar"
+      }
+    },
+    "uk-ru": {
+      "windowTitle": "Обо мне",
+      "eyebrow": "Full-stack разработчик · Ведущий WordPress разработчик · Системный подход",
+      "title": "Об Ozgur Murat Tunca",
+      "intro": [
+        "Я Ozgur Murat Tunca, full-stack разработчик и ведущий WordPress разработчик с более чем 20-летним практическим опытом создания веб-систем: от WordPress и headless-архитектур до приложений на Next.js и React.",
+        "Я работаю в Одессе, Украина, с API, базами данных, автоматизацией, e-commerce и интеграциями ИИ. Мой подход системный: сначала понять, как сочетаются все части, и только потом писать первую строку кода."
+      ],
+      "facts": {
+        "name": { "label": "Имя", "value": "Ozgur Murat Tunca" },
+        "location": { "label": "Живу", "value": "Одесса, Украина" },
+        "experience": { "label": "Опыт", "value": "20+ лет" },
+        "roles": {
+          "label": "Роли",
+          "value": "Full-stack разработчик · Ведущий WordPress разработчик"
+        },
+        "mindset": { "label": "Подход", "value": "Системное мышление" }
+      },
+      "languagesTitle": "Языки",
+      "languages": {
+        "turkish": { "label": "Турецкий", "value": "Родной язык" },
+        "english": { "label": "Английский", "value": "Свободный рабочий язык" },
+        "russian": { "label": "Русский", "value": "Свободный рабочий язык" },
+        "ukrainian": {
+          "label": "Украинский",
+          "value": "Повседневное и административное использование"
+        }
+      },
+      "scopeTitle": "Технический профиль",
+      "scope": {
+        "wordpress": "WordPress и headless WordPress",
+        "nextjs": "Next.js",
+        "react": "React",
+        "python": "Python",
+        "laravel": "Laravel",
+        "apis": "API",
+        "databases": "Базы данных",
+        "automation": "Автоматизация",
+        "ecommerce": "E-commerce",
+        "ai": "ИИ"
+      },
+      "interestsTitle": "Вне работы",
+      "interests": {
+        "family": "Семья",
+        "sailing": "Парусный спорт",
+        "travel": "Путешествия",
+        "guitar": "Гитара"
+      }
+    }
+  }
+}

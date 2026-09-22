@@ -1,0 +1,9 @@
+@font-face { font-family: 'Space Grotesk'; src: url('../../fonts/SpaceGrotesk.ttf') format('truetype'); font-display: swap; font-weight: 300 700; }
+:root { --sky-700: #0369a1; --sky-100: #e0f2fe; --opening-ink: #123a50; --opening-muted: #526c7b; --opening-font: 'Space Grotesk', system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button { font: inherit; }
+a { color: inherit; }
+button:focus-visible, a:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+[hidden] { display: none !important; }

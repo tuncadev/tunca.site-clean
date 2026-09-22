@@ -1,0 +1,50 @@
+{
+  "id": "independent-work",
+  "route": "/independent-work",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Independent Work",
+        "description": "Personal tools, learning systems, desktop integrations, and experiments that can be discussed without exposing client-confidential work."
+      },
+      "content": {
+        "kicker": "Owned experiments and systems",
+        "title": "Independent Work",
+        "description": "Projects where the problem, implementation, and learning can be shown more openly."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Незалежні проєкти",
+        "description": "Особисті інструменти, навчальні системи, desktop-інтеграції та експерименти, які можна обговорювати без розкриття конфіденційної клієнтської роботи."
+      },
+      "content": {
+        "kicker": "Власні експерименти та системи",
+        "title": "Незалежні проєкти",
+        "description": "Проєкти, у яких можна відкритіше показати задачу, реалізацію та отриманий досвід."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Bağımsız Çalışmalar",
+        "description": "Müşteriye özel gizli çalışmaları açığa çıkarmadan anlatılabilen kişisel araçlar, öğrenme sistemleri, masaüstü entegrasyonları ve deneyler."
+      },
+      "content": {
+        "kicker": "Kişisel deneyler ve sistemler",
+        "title": "Bağımsız Çalışmalar",
+        "description": "Problemin, uygulamanın ve edinilen deneyimin daha açık biçimde paylaşılabildiği projeler."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Независимые проекты",
+        "description": "Личные инструменты, учебные системы, desktop-интеграции и эксперименты, которые можно обсуждать без раскрытия конфиденциальной клиентской работы."
+      },
+      "content": {
+        "kicker": "Собственные эксперименты и системы",
+        "title": "Независимые проекты",
+        "description": "Проекты, в которых можно открытее показать задачу, реализацию и полученный опыт."
+      }
+    }
+  }
+}

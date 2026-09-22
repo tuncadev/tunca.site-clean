@@ -1,0 +1,50 @@
+{
+  "id": "contact",
+  "route": "/contact",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Contact",
+        "description": "A direct route for discussing a platform, integration, technical review, or product collaboration."
+      },
+      "content": {
+        "kicker": "Start a conversation",
+        "title": "Contact",
+        "description": "A direct route for discussing a platform, integration, technical review, or product collaboration."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Контакти",
+        "description": "Прямий зв’язок для обговорення платформи, інтеграції, технічного аудиту або співпраці над продуктом."
+      },
+      "content": {
+        "kicker": "Почати розмову",
+        "title": "Контакти",
+        "description": "Прямий зв’язок для обговорення платформи, інтеграції, технічного аудиту або співпраці над продуктом."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "İletişim",
+        "description": "Bir platformu, entegrasyonu, teknik incelemeyi veya ürün iş birliğini görüşmek için doğrudan bağlantı."
+      },
+      "content": {
+        "kicker": "Bir görüşme başlat",
+        "title": "İletişim",
+        "description": "Bir platformu, entegrasyonu, teknik incelemeyi veya ürün iş birliğini görüşmek için doğrudan bağlantı."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Контакты",
+        "description": "Прямая связь для обсуждения платформы, интеграции, технического аудита или совместной работы над продуктом."
+      },
+      "content": {
+        "kicker": "Начать разговор",
+        "title": "Контакты",
+        "description": "Прямая связь для обсуждения платформы, интеграции, технического аудита или совместной работы над продуктом."
+      }
+    }
+  }
+}

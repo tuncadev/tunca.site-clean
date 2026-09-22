@@ -1,0 +1,145 @@
+{
+  "id": "site-shell",
+  "locales": {
+    "en": {
+      "skipLink": "Skip to content",
+      "pageMenu": "Page menu",
+      "ubuntuTopPanel": {
+        "activities": "Activities",
+        "fileManagerName": "Files"
+      },
+      "appleDesktop": {
+        "dockLabel": "Apple Dock",
+        "ubuntuLauncherLabel": "Ubuntu launcher",
+        "windowsTaskbarLabel": "Windows taskbar",
+        "launcherShortcuts": "Workspace folders",
+        "windowsStart": "Open Start",
+        "openFolderMenu": "Open workspace folders",
+        "closeFolder": "Close {title}",
+        "openFolder": "Open {title}",
+        "folderClosed": "{title} closed",
+        "folderOpened": "{title} opened",
+        "minimizeFinder": "Minimize {title}",
+        "maximizeFolder": "Maximize {title}",
+        "restoreFolderSize": "Restore {title} window size",
+        "restoreFinder": "Restore {title} from the Dock",
+        "restoreFiles": "Restore {title} from the launcher",
+        "restoreExplorer": "Restore {title} from the taskbar",
+        "finderMinimized": "{title} minimized to the Dock",
+        "filesMinimized": "{title} minimized to the launcher",
+        "explorerMinimized": "{title} minimized to the taskbar",
+        "finderRestored": "{title} restored from the Dock",
+        "filesRestored": "{title} restored from the launcher",
+        "explorerRestored": "{title} restored from the taskbar",
+        "minimizedFinderWindows": "Minimized Finder windows",
+        "minimizedFilesWindows": "Minimized Files windows",
+        "minimizedExplorerWindows": "Minimized File Explorer windows"
+      }
+    },
+    "uk": {
+      "skipLink": "Перейти до вмісту",
+      "pageMenu": "Меню сторінок",
+      "ubuntuTopPanel": {
+        "activities": "Діяльність",
+        "fileManagerName": "Файли"
+      },
+      "appleDesktop": {
+        "dockLabel": "Док Apple",
+        "ubuntuLauncherLabel": "Панель запуску Ubuntu",
+        "windowsTaskbarLabel": "Панель завдань Windows",
+        "launcherShortcuts": "Папки робочого простору",
+        "windowsStart": "Відкрити меню «Пуск»",
+        "openFolderMenu": "Відкрити папки робочого простору",
+        "closeFolder": "Закрити {title}",
+        "openFolder": "Відкрити {title}",
+        "folderClosed": "Папку {title} закрито",
+        "folderOpened": "Папку {title} відкрито",
+        "minimizeFinder": "Згорнути {title}",
+        "maximizeFolder": "Розгорнути {title}",
+        "restoreFolderSize": "Відновити розмір вікна {title}",
+        "restoreFinder": "Відновити {title} з Дока",
+        "restoreFiles": "Відновити {title} з панелі запуску",
+        "restoreExplorer": "Відновити {title} з панелі завдань",
+        "finderMinimized": "{title} згорнуто в Док",
+        "filesMinimized": "{title} згорнуто на панель запуску",
+        "explorerMinimized": "{title} згорнуто на панель завдань",
+        "finderRestored": "{title} відновлено з Дока",
+        "filesRestored": "{title} відновлено з панелі запуску",
+        "explorerRestored": "{title} відновлено з панелі завдань",
+        "minimizedFinderWindows": "Згорнуті вікна Finder",
+        "minimizedFilesWindows": "Згорнуті вікна Files",
+        "minimizedExplorerWindows": "Згорнуті вікна Провідника"
+      }
+    },
+    "tr": {
+      "skipLink": "İçeriğe geç",
+      "pageMenu": "Sayfa menüsü",
+      "ubuntuTopPanel": {
+        "activities": "Etkinlikler",
+        "fileManagerName": "Dosyalar"
+      },
+      "appleDesktop": {
+        "dockLabel": "Apple Dock",
+        "ubuntuLauncherLabel": "Ubuntu başlatıcısı",
+        "windowsTaskbarLabel": "Windows görev çubuğu",
+        "launcherShortcuts": "Çalışma alanı klasörleri",
+        "windowsStart": "Başlat menüsünü aç",
+        "openFolderMenu": "Çalışma alanı klasörlerini aç",
+        "closeFolder": "{title} klasörünü kapat",
+        "openFolder": "{title} klasörünü aç",
+        "folderClosed": "{title} klasörü kapatıldı",
+        "folderOpened": "{title} klasörü açıldı",
+        "minimizeFinder": "{title} penceresini simge durumuna küçült",
+        "maximizeFolder": "{title} penceresini büyüt",
+        "restoreFolderSize": "{title} penceresini önceki boyutuna getir",
+        "restoreFinder": "{title} penceresini Dock'tan geri yükle",
+        "restoreFiles": "{title} penceresini başlatıcıdan geri yükle",
+        "restoreExplorer": "{title} penceresini görev çubuğundan geri yükle",
+        "finderMinimized": "{title} Dock'a küçültüldü",
+        "filesMinimized": "{title} başlatıcıya küçültüldü",
+        "explorerMinimized": "{title} görev çubuğuna küçültüldü",
+        "finderRestored": "{title} Dock'tan geri yüklendi",
+        "filesRestored": "{title} başlatıcıdan geri yüklendi",
+        "explorerRestored": "{title} görev çubuğundan geri yüklendi",
+        "minimizedFinderWindows": "Simge durumuna küçültülmüş Finder pencereleri",
+        "minimizedFilesWindows": "Simge durumuna küçültülmüş Files pencereleri",
+        "minimizedExplorerWindows": "Simge durumuna küçültülmüş Dosya Gezgini pencereleri"
+      }
+    },
+    "uk-ru": {
+      "skipLink": "Перейти к содержимому",
+      "pageMenu": "Меню страниц",
+      "ubuntuTopPanel": {
+        "activities": "Действия",
+        "fileManagerName": "Файлы"
+      },
+      "appleDesktop": {
+        "dockLabel": "Док Apple",
+        "ubuntuLauncherLabel": "Панель запуска Ubuntu",
+        "windowsTaskbarLabel": "Панель задач Windows",
+        "launcherShortcuts": "Папки рабочего пространства",
+        "windowsStart": "Открыть меню «Пуск»",
+        "openFolderMenu": "Открыть папки рабочего пространства",
+        "closeFolder": "Закрыть {title}",
+        "openFolder": "Открыть {title}",
+        "folderClosed": "Папка {title} закрыта",
+        "folderOpened": "Папка {title} открыта",
+        "minimizeFinder": "Свернуть {title}",
+        "maximizeFolder": "Развернуть {title}",
+        "restoreFolderSize": "Восстановить размер окна {title}",
+        "restoreFinder": "Восстановить {title} из Дока",
+        "restoreFiles": "Восстановить {title} с панели запуска",
+        "restoreExplorer": "Восстановить {title} с панели задач",
+        "finderMinimized": "{title} свернуто в Док",
+        "filesMinimized": "{title} свернуто на панель запуска",
+        "explorerMinimized": "{title} свернуто на панель задач",
+        "finderRestored": "{title} восстановлено из Дока",
+        "filesRestored": "{title} восстановлено с панели запуска",
+        "explorerRestored": "{title} восстановлено с панели задач",
+        "minimizedFinderWindows": "Свернутые окна Finder",
+        "minimizedFilesWindows": "Свернутые окна Files",
+        "minimizedExplorerWindows": "Свернутые окна Проводника"
+      }
+    }
+  }
+}

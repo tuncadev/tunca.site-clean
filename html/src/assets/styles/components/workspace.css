@@ -1,0 +1,9 @@
+.site-header, .site-footer, .workspace-intro { max-width: var(--page-width); margin-inline: auto; padding: 2rem var(--page-gutter); }
+.site-header { border-bottom: 1px solid var(--color-line); }
+.site-footer { border-top: 1px solid var(--color-line); }
+.workspace-intro { padding-block: clamp(4rem, 12vw, 9rem); }
+.workspace-intro h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; font-weight: 500; }
+.workspace-intro p { max-width: 42rem; }
+.workspace-eyebrow { font-size: 0.8rem; letter-spacing: 0.1em; }
+.skip-link { position: absolute; top: 0; left: var(--page-gutter); transform: translateY(-150%); }
+.skip-link:focus { transform: translateY(0); background: var(--color-paper); padding: 0.5rem; }

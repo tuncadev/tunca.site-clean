@@ -1,0 +1,98 @@
+{
+  "featured": 1,
+  "featured-secondary": 0,
+  "id": "checkmarx",
+  "slug": "checkmarx",
+  "order": 190,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "checkmarx.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Cybersecurity web",
+      "title": "Checkmarx",
+      "summary": "A family of enterprise cybersecurity websites and theme generations, including migration from static references to reusable editor-managed Gutenberg and ACF blocks.",
+      "imageAlt": "Checkmarx application security platform homepage",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "WordPress + Gutenberg + ACF"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Reusable Gutenberg block migration"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Cybersecurity web",
+      "title": "Checkmarx",
+      "summary": "Сімейство корпоративних сайтів із кібербезпеки та поколінь тем, включно з перенесенням статичних референсів у повторно використовувані Gutenberg- й ACF-блоки для редакторів.",
+      "imageAlt": "Головна сторінка платформи безпеки застосунків Checkmarx",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + ACF"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Міграція повторно використовуваних Gutenberg-блоків"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Siber güvenlik web",
+      "title": "Checkmarx",
+      "summary": "Statik referansların editör tarafından yönetilen yeniden kullanılabilir Gutenberg ve ACF bloklarına taşınmasını da kapsayan kurumsal siber güvenlik siteleri ve tema nesilleri ailesi.",
+      "imageAlt": "Checkmarx uygulama güvenliği platformunun ana sayfası",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "WordPress + Gutenberg + ACF"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Yeniden kullanılabilir Gutenberg blok geçişi"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Cybersecurity web",
+      "title": "Checkmarx",
+      "summary": "Семейство корпоративных сайтов по кибербезопасности и поколений тем, включая перенос статических референсов в переиспользуемые Gutenberg- и ACF-блоки для редакторов.",
+      "imageAlt": "Главная страница платформы безопасности приложений Checkmarx",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + ACF"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Миграция переиспользуемых Gutenberg-блоков"
+        }
+      }
+    }
+  }
+}

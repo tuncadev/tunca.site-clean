@@ -1,0 +1,98 @@
+{
+  "featured": 0,
+  "featured-secondary": 1,
+  "id": "buyer-personas-validator",
+  "slug": "buyer-personas-validator",
+  "order": 100,
+  "published": true,
+  "categoryIds": ["ai"],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "AI content analysis",
+      "title": "Buyer Personas Validator",
+      "summary": "An AI tool that evaluates proposed content against CFO, PMO, and general-manager priorities and returns a score, verdict, critique, strategic pillars, and revisions.",
+      "imageAlt": "Placeholder image for Buyer Personas Validator",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "React + Express + Gemini"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Persona-aligned content analysis"
+        }
+      }
+    },
+    "uk": {
+      "tag": "AI-аналіз контенту",
+      "title": "Buyer Personas Validator",
+      "summary": "AI-інструмент, що оцінює запропонований контент відповідно до пріоритетів CFO, PMO та генерального менеджера й повертає оцінку, вердикт, критику, стратегічні напрями та правки.",
+      "imageAlt": "Зображення-заповнювач для Buyer Personas Validator",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "React + Express + Gemini"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Аналіз контенту за персонами"
+        }
+      }
+    },
+    "tr": {
+      "tag": "AI içerik analizi",
+      "title": "Buyer Personas Validator",
+      "summary": "Önerilen içeriği CFO, PMO ve genel müdür önceliklerine göre değerlendiren; puan, karar, eleştiri, stratejik sütunlar ve düzeltmeler sunan AI aracı.",
+      "imageAlt": "Yer tutucu görsel: Buyer Personas Validator",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "React + Express + Gemini"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Persona odaklı içerik analizi"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "AI-анализ контента",
+      "title": "Buyer Personas Validator",
+      "summary": "AI-инструмент, оценивающий предложенный контент по приоритетам CFO, PMO и генерального менеджера и возвращающий оценку, вердикт, критику, стратегические направления и правки.",
+      "imageAlt": "Изображение-заполнитель для Buyer Personas Validator",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "React + Express + Gemini"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Анализ контента по персонам"
+        }
+      }
+    }
+  }
+}

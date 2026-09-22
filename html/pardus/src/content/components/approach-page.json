@@ -1,0 +1,241 @@
+{
+  "id": "approach-page",
+  "locales": {
+    "en": {
+      "windowTitle": "Approach",
+      "eyebrow": "Approach",
+      "title": "How the work happens",
+      "description": "A consistent sequence from first conversation to handover; scale changes, order does not.",
+      "phases": [
+        {
+          "id": "discovery",
+          "title": "Discovery",
+          "description": "Understanding the real constraint before proposing a solution: the existing stack, content workflows, and who has to operate the result after launch.",
+          "outputs": [
+            "A scoped list of requirements and open questions",
+            "An honest read on what the existing system already does well"
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Architecture",
+          "description": "Choosing the smallest stack that satisfies the requirement, then defining how content, rendering, and data responsibilities are split before any component gets built.",
+          "outputs": [
+            "A component and content ownership plan",
+            "Decisions on rendering boundaries and integration points"
+          ]
+        },
+        {
+          "id": "implementation",
+          "title": "Implementation",
+          "description": "Building in reviewable increments, reusing shared primitives and existing patterns instead of introducing parallel ones.",
+          "outputs": [
+            "Working increments reviewed against the architecture plan",
+            "Structured, localized content kept out of markup"
+          ]
+        },
+        {
+          "id": "qa",
+          "title": "Quality assurance",
+          "description": "Checking the result against real devices and real constraints, such as keyboard operation, reduced motion, and desktop and mobile layouts, not just a passing build.",
+          "outputs": [
+            "A recorded pass over keyboard, accessibility, and responsive behavior",
+            "A list of any known gaps before handover"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "Handover & iteration",
+          "description": "Leaving the system in a state the next person, or the next version of me, can operate without reconstructing the reasoning behind it.",
+          "outputs": [
+            "Documentation of what changed and why",
+            "A clear path for the next iteration instead of a closed black box"
+          ]
+        }
+      ],
+      "principlesTitle": "Principles",
+      "principles": [
+        "Prefer the smallest change that solves the actual problem",
+        "Keep content and configuration out of code so non-developers can operate it",
+        "Treat accessibility and reduced motion as requirements, not polish"
+      ]
+    },
+    "uk": {
+      "windowTitle": "Підхід",
+      "eyebrow": "Підхід",
+      "title": "Як відбувається робота",
+      "description": "Послідовний процес від першої розмови до передачі: масштаб змінюється, порядок — ні.",
+      "phases": [
+        {
+          "id": "discovery",
+          "title": "Дослідження",
+          "description": "Розуміння реального обмеження перед пропозицією рішення: наявний стек, робочі процеси з контентом і хто керуватиме результатом після запуску.",
+          "outputs": [
+            "Скоупований список вимог і відкритих питань",
+            "Чесна оцінка того, що наявна система вже робить добре"
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Архітектура",
+          "description": "Вибір найменшого стека, що задовольняє вимогу, і визначення розподілу відповідальності між контентом, рендерингом і даними ще до створення компонентів.",
+          "outputs": [
+            "План володіння компонентами й контентом",
+            "Рішення щодо меж рендерингу та точок інтеграції"
+          ]
+        },
+        {
+          "id": "implementation",
+          "title": "Реалізація",
+          "description": "Побудова в перевірюваних інкрементах, повторне використання спільних примітивів і наявних патернів замість введення паралельних.",
+          "outputs": [
+            "Робочі інкременти, перевірені проти архітектурного плану",
+            "Структурований локалізований контент поза розміткою"
+          ]
+        },
+        {
+          "id": "qa",
+          "title": "Забезпечення якості",
+          "description": "Перевірка результату на реальних пристроях і реальних обмеженнях, як-от керування з клавіатури, зменшений рух, десктопні й мобільні макети, а не лише успішна збірка.",
+          "outputs": [
+            "Задокументована перевірка клавіатури, доступності й адаптивної поведінки",
+            "Список відомих прогалин перед передачею"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "Передача та ітерація",
+          "description": "Залишення системи у стані, який наступна людина, чи наступна версія мене, може підтримувати без відновлення логіки з нуля.",
+          "outputs": [
+            "Документація того, що змінилось і чому",
+            "Чіткий шлях для наступної ітерації замість закритої чорної скриньки"
+          ]
+        }
+      ],
+      "principlesTitle": "Принципи",
+      "principles": [
+        "Перевага найменшій зміні, що вирішує реальну проблему",
+        "Тримати контент і конфігурацію поза кодом, щоб ним могли керувати нерозробники",
+        "Ставитися до доступності й зменшеного руху як до вимог, а не оздоблення"
+      ]
+    },
+    "tr": {
+      "windowTitle": "Yaklaşım",
+      "eyebrow": "Yaklaşım",
+      "title": "İş nasıl ilerliyor",
+      "description": "İlk görüşmeden teslimata kadar ölçekte değişen ama sırası değişmeyen tutarlı bir dizi.",
+      "phases": [
+        {
+          "id": "discovery",
+          "title": "Keşif",
+          "description": "Bir çözüm önermeden önce gerçek kısıtı anlamak: mevcut yığın, içerik iş akışları ve lansmandan sonra sonucu kimin işleteceği.",
+          "outputs": [
+            "Kapsamı belirlenmiş gereksinim ve açık soru listesi",
+            "Mevcut sistemin zaten iyi yaptığı şeylere dair dürüst bir değerlendirme"
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Mimari",
+          "description": "Gereksinimi karşılayan en küçük yığını seçmek, ardından herhangi bir bileşen inşa edilmeden önce içerik, render ve veri sorumluluklarının nasıl bölüneceğini tanımlamak.",
+          "outputs": [
+            "Bir bileşen ve içerik sahiplik planı",
+            "Render sınırları ve entegrasyon noktalarına dair kararlar"
+          ]
+        },
+        {
+          "id": "implementation",
+          "title": "Uygulama",
+          "description": "Paralel desenler eklemek yerine paylaşılan ilkel bileşenleri ve mevcut desenleri yeniden kullanarak incelenebilir artışlarla inşa etmek.",
+          "outputs": [
+            "Mimari plana göre incelenen çalışan artışlar",
+            "Markup dışında tutulan yapılandırılmış, yerelleştirilmiş içerik"
+          ]
+        },
+        {
+          "id": "qa",
+          "title": "Kalite güvencesi",
+          "description": "Sonucu yalnızca başarılı bir build ile değil, klavye kullanımı, azaltılmış hareket, masaüstü ve mobil düzenler gibi gerçek cihazlar ve gerçek kısıtlarla kontrol etmek.",
+          "outputs": [
+            "Klavye, erişilebilirlik ve duyarlı davranış üzerinde kaydedilmiş bir geçiş",
+            "Teslimattan önce bilinen boşlukların listesi"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "Teslim ve iterasyon",
+          "description": "Sistemi, bir sonraki kişinin ya da benim bir sonraki versiyonumun arkasındaki mantığı yeniden kurmadan işletebileceği bir durumda bırakmak.",
+          "outputs": [
+            "Neyin neden değiştiğine dair dokümantasyon",
+            "Kapalı bir kara kutu yerine bir sonraki iterasyon için net bir yol"
+          ]
+        }
+      ],
+      "principlesTitle": "İlkeler",
+      "principles": [
+        "Gerçek sorunu çözen en küçük değişikliği tercih etmek",
+        "Geliştirici olmayanların işletebilmesi için içeriği ve yapılandırmayı koddan ayrı tutmak",
+        "Erişilebilirliği ve azaltılmış hareketi süsleme değil gereksinim olarak ele almak"
+      ]
+    },
+    "uk-ru": {
+      "windowTitle": "Подход",
+      "eyebrow": "Подход",
+      "title": "Как происходит работа",
+      "description": "Последовательный процесс от первого разговора до передачи: масштаб меняется, порядок — нет.",
+      "phases": [
+        {
+          "id": "discovery",
+          "title": "Исследование",
+          "description": "Понимание реального ограничения перед предложением решения: существующий стек, рабочие процессы с контентом и кто будет управлять результатом после запуска.",
+          "outputs": [
+            "Скоупированный список требований и открытых вопросов",
+            "Честная оценка того, что существующая система уже делает хорошо"
+          ]
+        },
+        {
+          "id": "architecture",
+          "title": "Архитектура",
+          "description": "Выбор наименьшего стека, удовлетворяющего требованию, и определение распределения ответственности между контентом, рендерингом и данными ещё до создания компонентов.",
+          "outputs": [
+            "План владения компонентами и контентом",
+            "Решения по границам рендеринга и точкам интеграции"
+          ]
+        },
+        {
+          "id": "implementation",
+          "title": "Реализация",
+          "description": "Разработка перевериваемыми инкрементами, переиспользование общих примитивов и существующих паттернов вместо введения параллельных.",
+          "outputs": [
+            "Рабочие инкременты, проверенные по архитектурному плану",
+            "Структурированный локализованный контент вне разметки"
+          ]
+        },
+        {
+          "id": "qa",
+          "title": "Обеспечение качества",
+          "description": "Проверка результата на реальных устройствах и реальных ограничениях, таких как управление с клавиатуры, сниженное движение, десктопные и мобильные макеты, а не только успешная сборка.",
+          "outputs": [
+            "Задокументированная проверка клавиатуры, доступности и адаптивного поведения",
+            "Список известных пробелов перед передачей"
+          ]
+        },
+        {
+          "id": "handover",
+          "title": "Передача и итерация",
+          "description": "Оставление системы в состоянии, которым следующий человек, или следующая версия меня, может управлять без восстановления логики с нуля.",
+          "outputs": [
+            "Документация того, что изменилось и почему",
+            "Чёткий путь для следующей итерации вместо закрытого чёрного ящика"
+          ]
+        }
+      ],
+      "principlesTitle": "Принципы",
+      "principles": [
+        "Предпочтение наименьшему изменению, решающему реальную проблему",
+        "Удержание контента и конфигурации вне кода, чтобы им могли управлять неразработчики",
+        "Отношение к доступности и сниженному движению как к требованиям, а не украшению"
+      ]
+    }
+  }
+}

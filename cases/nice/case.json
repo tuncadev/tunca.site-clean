@@ -1,0 +1,98 @@
+{
+  "featured": 1,
+  "featured-secondary": 0,
+  "id": "nice",
+  "slug": "nice",
+  "order": 210,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "nice.webp",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Enterprise platform",
+      "title": "NICE",
+      "summary": "A large multilingual enterprise website with reusable marketing blocks, localized content, experimentation, analytics, and rich media across WordPress and headless delivery layers.",
+      "imageAlt": "NICE customer experience AI platform homepage",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "WordPress VIP + Next.js + i18n"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Multilingual headless content delivery"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Enterprise-платформа",
+      "title": "NICE",
+      "summary": "Великий багатомовний корпоративний сайт із повторно використовуваними маркетинговими блоками, локалізованим контентом, експериментами, аналітикою та rich media у WordPress і headless-шарах.",
+      "imageAlt": "Головна сторінка платформи ШІ для клієнтського досвіду NICE",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress VIP + Next.js + i18n"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Багатомовна headless-доставка контенту"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Kurumsal platform",
+      "title": "NICE",
+      "summary": "WordPress ve headless sunum katmanlarında yeniden kullanılabilir pazarlama blokları, yerelleştirilmiş içerik, deneyler, analiz ve zengin medya sunan büyük çok dilli kurumsal site.",
+      "imageAlt": "NICE müşteri deneyimi yapay zekâ platformunun ana sayfası",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "WordPress VIP + Next.js + i18n"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Çok dilli headless içerik sunumu"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Enterprise-платформа",
+      "title": "NICE",
+      "summary": "Крупный многоязычный корпоративный сайт с переиспользуемыми маркетинговыми блоками, локализованным контентом, экспериментами, аналитикой и rich media в WordPress и headless-слоях.",
+      "imageAlt": "Главная страница платформы ИИ для клиентского опыта NICE",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress VIP + Next.js + i18n"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Многоязычная headless-доставка контента"
+        }
+      }
+    }
+  }
+}

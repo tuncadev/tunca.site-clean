@@ -1,0 +1,50 @@
+{
+  "id": "about",
+  "route": "/about",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "About",
+        "description": "The experience, working principles, and technical responsibilities behind the systems presented in this portfolio."
+      },
+      "content": {
+        "kicker": "Practice profile",
+        "title": "About",
+        "description": "The experience, working principles, and technical responsibilities behind the systems presented in this portfolio."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Про мене",
+        "description": "Досвід, робочі принципи й технічна відповідальність, що стоять за системами в цьому портфоліо."
+      },
+      "content": {
+        "kicker": "Профіль практики",
+        "title": "Про мене",
+        "description": "Досвід, робочі принципи й технічна відповідальність, що стоять за системами в цьому портфоліо."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Hakkımda",
+        "description": "Bu portföyde sunulan sistemlerin arkasındaki deneyim, çalışma ilkeleri ve teknik sorumluluklar."
+      },
+      "content": {
+        "kicker": "Çalışma profili",
+        "title": "Hakkımda",
+        "description": "Bu portföyde sunulan sistemlerin arkasındaki deneyim, çalışma ilkeleri ve teknik sorumluluklar."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Обо мне",
+        "description": "Опыт, рабочие принципы и техническая ответственность, стоящие за системами в этом портфолио."
+      },
+      "content": {
+        "kicker": "Профиль практики",
+        "title": "Обо мне",
+        "description": "Опыт, рабочие принципы и техническая ответственность, стоящие за системами в этом портфолио."
+      }
+    }
+  }
+}

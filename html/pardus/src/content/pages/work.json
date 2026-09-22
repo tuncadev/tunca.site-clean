@@ -1,0 +1,50 @@
+{
+  "id": "work",
+  "route": "/work",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Projects",
+        "description": "A concise index of public-facing client work and independent systems, organized by role, stack, and delivery focus."
+      },
+      "content": {
+        "kicker": "Selected work",
+        "title": "Projects",
+        "description": "A concise index of public-facing client work and independent systems, organized by role, stack, and delivery focus."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Проєкти",
+        "description": "Стислий каталог публічних клієнтських робіт і незалежних систем, упорядкований за роллю, стеком і фокусом реалізації."
+      },
+      "content": {
+        "kicker": "Вибрані роботи",
+        "title": "Проєкти",
+        "description": "Стислий каталог публічних клієнтських робіт і незалежних систем, упорядкований за роллю, стеком і фокусом реалізації."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Projeler",
+        "description": "Kamuya açık müşteri çalışmaları ve bağımsız sistemlerden oluşan; rol, teknoloji yığını ve teslimat odağına göre düzenlenmiş kısa bir dizin."
+      },
+      "content": {
+        "kicker": "Seçilmiş çalışmalar",
+        "title": "Projeler",
+        "description": "Kamuya açık müşteri çalışmaları ve bağımsız sistemlerden oluşan; rol, teknoloji yığını ve teslimat odağına göre düzenlenmiş kısa bir dizin."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Проекты",
+        "description": "Краткий каталог публичных клиентских работ и независимых систем, организованный по роли, стеку и фокусу реализации."
+      },
+      "content": {
+        "kicker": "Избранные работы",
+        "title": "Проекты",
+        "description": "Краткий каталог публичных клиентских работ и независимых систем, организованный по роли, стеку и фокусу реализации."
+      }
+    }
+  }
+}

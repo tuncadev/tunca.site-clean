@@ -1,0 +1,178 @@
+{
+  "id": "homepage-hero",
+  "data": {
+    "actions": {
+      "primary": { "pageId": "work" },
+      "secondary": { "pageId": "capabilities" }
+    },
+    "factOrder": [
+      "locatedAt",
+      "latestPositions",
+      "overallExperience",
+      "favoriteStack",
+      "coreStack",
+      "aiOfChoice",
+      "passion"
+    ],
+    "nonTranslatableFacts": ["favoriteStack", "coreStack", "aiOfChoice"]
+  },
+  "locales": {
+    "en": {
+      "windowTitle": "Who am I?",
+      "eyebrow": "Full-stack developer · Technical lead · Systems builder",
+      "titleLead": "Give me something ",
+      "titleAccent": "I haven't done before!",
+      "story": {
+        "carouselLabel": "My programming story",
+        "continueReading": "Continue reading",
+        "restart": "Read from the beginning",
+        "previous": "Previous part",
+        "position": "Part {current} / {total}",
+        "slideLabel": "Story part {current} of {total}",
+        "slides": [
+          "My journey with computers started pretty early with Amstrad machines back in my preschool years. Since then, programming has somehow always been part of my life, whether professionally, through personal projects, or simply because I enjoy figuring out how things work and making them work better.\n\nI wouldn't describe myself as the kind of programmer who keeps thousands of lines of syntax memorized and can reproduce an entire framework from memory. I could probably train my brain to do that, but I'd rather keep some of that storage space for my family, sailing, traveling, and the other things I enjoy in life.\n\nWhat I am very good at is understanding systems, logic, patterns, and learning fast.",
+          "Give me a programming language or framework I've never worked with before, and I can usually become productive with it surprisingly quickly. Once you understand how programming works, a new language is mostly a different way of expressing the same ideas.\n\nMaybe being good with human languages helps too. Turkish is my native language, I speak English and Russian comfortably enough to live and work in them, and my Ukrainian has reached the slightly ridiculous level where I can deal with my own accounting, contracts, government services, and legislation without running away screaming.\n\nI approach programming in a similar way.",
+          "I don't particularly care about being \"a PHP developer\", \"a Python developer\", or \"a JavaScript developer\". Those are tools. What interests me is the problem: understanding it properly, choosing the right tools, designing a sensible structure, and building something that actually works.\n\nOver the years I've worked with web applications, WordPress, APIs, databases, automation, Python applications, AI integrations, e-commerce systems, and plenty of strange problems that didn't fit neatly into any particular category.\n\nAnd that's probably the part of development I enjoy most."
+        ]
+      },
+      "primaryAction": "Browse the projects",
+      "secondaryAction": "Explore the capabilities",
+      "taxonomy": ["WordPress & Next.js", "Commerce systems", "AI & automation"],
+      "facts": {
+        "locatedAt": { "label": "Located at", "value": "Odesa, Ukraine" },
+        "latestPositions": {
+          "label": "Latest long-term positions",
+          "value": "Full-stack Developer · Lead WordPress Developer"
+        },
+        "overallExperience": { "label": "Overall experience", "value": "20+ years" },
+        "favoriteStack": { "label": "Favorite stack", "value": "Next.js · Python" },
+        "coreStack": {
+          "label": "Core stack",
+          "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
+        },
+        "aiOfChoice": { "label": "AI of choice", "value": "Codex · Claude Code" },
+        "passion": {
+          "label": "Passion",
+          "value": "Travel by any means · Sailing · Guitar · My family"
+        }
+      }
+    },
+    "uk": {
+      "windowTitle": "Про мене",
+      "eyebrow": "Full-stack розробник · Технічний лід · Системний архітектор",
+      "titleLead": "Розробник і",
+      "titleAccent": "системний мислитель.",
+      "story": {
+        "carouselLabel": "Моя історія в програмуванні",
+        "continueReading": "Читати далі",
+        "restart": "Читати спочатку",
+        "previous": "Попередня частина",
+        "position": "Частина {current} / {total}",
+        "slideLabel": "Частина історії {current} із {total}",
+        "slides": [
+          "Моя подорож у світ комп’ютерів почалася досить рано — з машин Amstrad ще в дошкільні роки. Відтоді програмування так чи інакше завжди було частиною мого життя: у професійній роботі, особистих проєктах або просто тому, що мені подобається з’ясовувати, як усе влаштовано, і робити так, щоб воно працювало краще.\n\nЯ б не назвав себе програмістом, який тримає в пам’яті тисячі рядків синтаксису й може відтворити цілий фреймворк напам’ять. Напевно, я міг би натренувати мозок і для цього, але волію залишити трохи місця для сім’ї, вітрильного спорту, подорожей та інших речей, які люблю.\n\nНатомість я дуже добре розумію системи, логіку й закономірності та швидко навчаюся.",
+          "Дайте мені мову програмування або фреймворк, з якими я раніше не працював, — і зазвичай я напрочуд швидко починаю працювати продуктивно. Коли розумієш, як працює програмування, нова мова — це здебільшого просто інший спосіб висловити ті самі ідеї.\n\nМожливо, допомагає й те, що мені легко даються людські мови. Турецька — моя рідна; англійською та російською я володію достатньо вільно, щоб жити й працювати, а українська вже дійшла до трохи абсурдного рівня: я сам розбираюся з бухгалтерією, договорами, державними послугами й законодавством, не тікаючи з криками.\n\nДо програмування я ставлюся так само.",
+          "Мені не надто важливо називатися «PHP-розробником», «Python-розробником» чи «JavaScript-розробником». Це лише інструменти. Мене цікавить сама задача: правильно її зрозуміти, обрати доречні інструменти, спроєктувати розумну структуру й створити те, що справді працює.\n\nЗа ці роки я працював із вебзастосунками, WordPress, API, базами даних, автоматизацією, Python-застосунками, інтеграціями ШІ, e-commerce системами та безліччю дивних задач, які не вкладалися в жодну чітку категорію.\n\nІ, мабуть, саме ця частина розробки подобається мені найбільше."
+        ]
+      },
+      "primaryAction": "Переглянути проєкти",
+      "secondaryAction": "Переглянути компетенції",
+      "taxonomy": ["WordPress і Next.js", "E-commerce системи", "ШІ й автоматизація"],
+      "facts": {
+        "locatedAt": { "label": "Живу", "value": "Одеса, Україна" },
+        "latestPositions": {
+          "label": "Останні довгострокові посади",
+          "value": "Full-stack розробник · Провідний WordPress розробник"
+        },
+        "overallExperience": { "label": "Загальний досвід", "value": "20+ років" },
+        "favoriteStack": { "label": "Улюблений стек", "value": "Next.js · Python" },
+        "coreStack": {
+          "label": "Основний стек",
+          "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
+        },
+        "aiOfChoice": { "label": "ШІ на вибір", "value": "Codex · Claude Code" },
+        "passion": {
+          "label": "Захоплення",
+          "value": "Подорожі будь-яким способом · Вітрильний спорт · Гітара · Моя сім’я"
+        }
+      }
+    },
+    "tr": {
+      "windowTitle": "Ben Kimim?",
+      "eyebrow": "Full-stack geliştirici · Teknik lider · Sistem kurucusu",
+      "titleLead": "Geliştirici ve",
+      "titleAccent": "sistem düşünürü.",
+      "story": {
+        "carouselLabel": "Programlama hikâyem",
+        "continueReading": "Okumaya devam et",
+        "restart": "Baştan oku",
+        "previous": "Önceki bölüm",
+        "position": "Bölüm {current} / {total}",
+        "slideLabel": "{total} hikâye bölümünden {current}.",
+        "slides": [
+          "Bilgisayarlarla yolculuğum oldukça erken, daha okul öncesi yıllarımda Amstrad makineleriyle başladı. O zamandan beri programlama; profesyonel olarak, kişisel projeler aracılığıyla ya da yalnızca bir şeylerin nasıl çalıştığını anlayıp onları daha iyi hâle getirmekten keyif aldığım için, bir şekilde hep hayatımın parçası oldu.\n\nKendimi binlerce satır sözdizimini ezberinde tutan ve bütün bir framework'ü hafızadan yeniden yazabilen türden bir programcı olarak tanımlamam. Muhtemelen beynimi buna da alıştırabilirdim; ama o alanın bir kısmını ailem, yelken, seyahat ve hayattan keyif aldığım diğer şeyler için ayırmayı tercih ederim.\n\nGerçekten iyi olduğum şey; sistemleri, mantığı ve örüntüleri anlamak ve hızlı öğrenmektir.",
+          "Bana daha önce hiç çalışmadığım bir programlama dili ya da framework verin; genellikle şaşırtıcı derecede kısa sürede üretken hâle gelebilirim. Programlamanın nasıl çalıştığını kavradığınızda, yeni bir dil çoğunlukla aynı fikirleri ifade etmenin farklı bir yoludur.\n\nİnsan dillerine yatkın olmam da yardımcı oluyor olabilir. Türkçe ana dilim; İngilizce ve Rusçayı bu dillerde yaşayıp çalışabilecek kadar rahat konuşuyorum. Ukraynacam ise kendi muhasebemi, sözleşmelerimi, devlet hizmetlerini ve mevzuatı çığlık atarak kaçmadan halledebileceğim kadar hafifçe absürt bir seviyeye ulaştı.\n\nProgramlamaya da benzer şekilde yaklaşıyorum.",
+          "Kendimi “PHP geliştiricisi”, “Python geliştiricisi” ya da “JavaScript geliştiricisi” olarak tanımlamak pek umurumda değil. Bunlar araçtır. Beni ilgilendiren problemdir: onu doğru anlamak, doğru araçları seçmek, mantıklı bir yapı tasarlamak ve gerçekten çalışan bir şey ortaya çıkarmak.\n\nYıllar içinde web uygulamaları, WordPress, API'ler, veritabanları, otomasyon, Python uygulamaları, yapay zekâ entegrasyonları, e-ticaret sistemleri ve hiçbir kategoriye tam olarak sığmayan pek çok tuhaf problem üzerinde çalıştım.\n\nMuhtemelen geliştirme sürecinde en çok keyif aldığım kısım da bu."
+        ]
+      },
+      "primaryAction": "Projeleri incele",
+      "secondaryAction": "Yetkinlikleri incele",
+      "taxonomy": ["WordPress ve Next.js", "E-ticaret sistemleri", "Yapay zekâ ve otomasyon"],
+      "facts": {
+        "locatedAt": { "label": "Konum", "value": "Odesa, Ukrayna" },
+        "latestPositions": {
+          "label": "Son uzun dönem görevler",
+          "value": "Full-stack Geliştirici · Lider WordPress Geliştirici"
+        },
+        "overallExperience": { "label": "Toplam deneyim", "value": "20+ yıl" },
+        "favoriteStack": { "label": "Favori teknoloji yığını", "value": "Next.js · Python" },
+        "coreStack": {
+          "label": "Ana teknoloji yığını",
+          "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
+        },
+        "aiOfChoice": { "label": "Tercih ettiğim yapay zekâ", "value": "Codex · Claude Code" },
+        "passion": { "label": "Tutkular", "value": "Her yolla seyahat · Yelken · Gitar · Ailem" }
+      }
+    },
+    "uk-ru": {
+      "windowTitle": "Обо мне",
+      "eyebrow": "Full-stack разработчик · Технический лид · Системный архитектор",
+      "titleLead": "Разработчик и",
+      "titleAccent": "системный мыслитель.",
+      "story": {
+        "carouselLabel": "Моя история в программировании",
+        "continueReading": "Читать дальше",
+        "restart": "Читать сначала",
+        "previous": "Предыдущая часть",
+        "position": "Часть {current} / {total}",
+        "slideLabel": "Часть истории {current} из {total}",
+        "slides": [
+          "Моё знакомство с компьютерами началось довольно рано — с машин Amstrad ещё в дошкольные годы. С тех пор программирование так или иначе всегда было частью моей жизни: в профессиональной работе, личных проектах или просто потому, что мне нравится разбираться, как всё устроено, и заставлять это работать лучше.\n\nЯ бы не назвал себя программистом, который держит в памяти тысячи строк синтаксиса и может по памяти воспроизвести целый фреймворк. Наверное, я мог бы натренировать мозг и для этого, но предпочитаю оставить немного места для семьи, парусного спорта, путешествий и других вещей, которые люблю.\n\nЗато я очень хорошо понимаю системы, логику и закономерности и быстро учусь.",
+          "Дайте мне язык программирования или фреймворк, с которыми я раньше не работал, — и обычно я удивительно быстро начинаю работать продуктивно. Когда понимаешь, как устроено программирование, новый язык — это в основном просто другой способ выразить те же идеи.\n\nВозможно, помогает и склонность к человеческим языкам. Турецкий — мой родной; английским и русским я владею достаточно свободно, чтобы жить и работать, а украинский уже дошёл до слегка абсурдного уровня: я сам разбираюсь с бухгалтерией, договорами, государственными услугами и законодательством, не убегая с криками.\n\nК программированию я подхожу так же.",
+          "Мне не особенно важно называться «PHP-разработчиком», «Python-разработчиком» или «JavaScript-разработчиком». Это инструменты. Меня интересует сама задача: правильно её понять, выбрать подходящие инструменты, спроектировать разумную структуру и создать то, что действительно работает.\n\nЗа эти годы я работал с веб-приложениями, WordPress, API, базами данных, автоматизацией, Python-приложениями, интеграциями ИИ, e-commerce системами и множеством странных задач, которые не вписывались ни в одну чёткую категорию.\n\nИ, пожалуй, именно эта часть разработки нравится мне больше всего."
+        ]
+      },
+      "primaryAction": "Посмотреть проекты",
+      "secondaryAction": "Изучить компетенции",
+      "taxonomy": ["WordPress и Next.js", "E-commerce системы", "ИИ и автоматизация"],
+      "facts": {
+        "locatedAt": { "label": "Живу", "value": "Одесса, Украина" },
+        "latestPositions": {
+          "label": "Последние долгосрочные должности",
+          "value": "Full-stack разработчик · Ведущий WordPress разработчик"
+        },
+        "overallExperience": { "label": "Общий опыт", "value": "20+ лет" },
+        "favoriteStack": { "label": "Любимый стек", "value": "Next.js · Python" },
+        "coreStack": {
+          "label": "Основной стек",
+          "value": "WordPress (+ Headless) · Next.js · React · Python · Laravel"
+        },
+        "aiOfChoice": { "label": "Предпочитаемый ИИ", "value": "Codex · Claude Code" },
+        "passion": {
+          "label": "Увлечения",
+          "value": "Путешествия любым способом · Парусный спорт · Гитара · Моя семья"
+        }
+      }
+    }
+  }
+}

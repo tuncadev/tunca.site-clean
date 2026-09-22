@@ -1,0 +1,170 @@
+{
+  "id": "insights-page",
+  "data": {
+    "postOrder": [
+      "wordpress-block-architecture",
+      "headless-commerce-integration",
+      "local-ai-assistants",
+      "agent-workflows",
+      "accessibility-by-default"
+    ]
+  },
+  "locales": {
+    "en": {
+      "windowTitle": "Insights",
+      "eyebrow": "Example index · Draft",
+      "title": "Insights",
+      "description": "A static example of a future notes index. Topics reflect documented work; entries are drafts with no live articles behind them yet.",
+      "note": "This is a static layout example. Entries are sample drafts and do not link to published articles.",
+      "posts": {
+        "wordpress-block-architecture": {
+          "topic": "WordPress",
+          "title": "Structuring ACF blocks for reuse",
+          "excerpt": "Draft notes on keeping block render logic, field models, and reference sources consistent across a block library.",
+          "status": "Example draft"
+        },
+        "headless-commerce-integration": {
+          "topic": "Commerce",
+          "title": "Connecting headless storefronts to existing catalogs",
+          "excerpt": "A draft look at integrating headless commerce front ends with existing product, pricing, and inventory data.",
+          "status": "Example draft"
+        },
+        "local-ai-assistants": {
+          "topic": "AI",
+          "title": "Running assistants locally without losing control",
+          "excerpt": "Early thoughts on building local-first AI assistants that stay privacy-aware while remaining genuinely useful.",
+          "status": "Example draft"
+        },
+        "agent-workflows": {
+          "topic": "Agent workflows",
+          "title": "Giving coding agents a reliable memory",
+          "excerpt": "Draft notes on structuring agent skills, policies, and logs so repeatable tasks stay consistent across sessions.",
+          "status": "Example draft"
+        },
+        "accessibility-by-default": {
+          "topic": "Accessibility",
+          "title": "Treating accessibility as a default, not a pass",
+          "excerpt": "A draft on keyboard behavior, semantic structure, and reduced motion as baseline requirements rather than late fixes.",
+          "status": "Example draft"
+        }
+      }
+    },
+    "uk": {
+      "windowTitle": "Матеріали",
+      "eyebrow": "Приклад індексу · Чернетка",
+      "title": "Матеріали",
+      "description": "Статичний приклад майбутнього індексу нотаток. Теми відображають задокументовану роботу; записи є чернетками без опублікованих статей.",
+      "note": "Це статичний приклад макета. Записи є демонстраційними чернетками й не ведуть до опублікованих статей.",
+      "posts": {
+        "wordpress-block-architecture": {
+          "topic": "WordPress",
+          "title": "Структура ACF-блоків для повторного використання",
+          "excerpt": "Чернеткові нотатки про узгодженість логіки рендеру блоків, моделей полів і референс-джерел у бібліотеці блоків.",
+          "status": "Приклад-чернетка"
+        },
+        "headless-commerce-integration": {
+          "topic": "E-commerce",
+          "title": "Підключення headless-вітрин до наявних каталогів",
+          "excerpt": "Чернетковий погляд на інтеграцію headless-фронтендів е-комерції з наявними даними товарів, цін та залишків.",
+          "status": "Приклад-чернетка"
+        },
+        "local-ai-assistants": {
+          "topic": "ШІ",
+          "title": "Локальні асистенти без втрати контролю",
+          "excerpt": "Ранні думки про створення локальних ШІ-асистентів, які лишаються приватними та водночас справді корисними.",
+          "status": "Приклад-чернетка"
+        },
+        "agent-workflows": {
+          "topic": "Агентні процеси",
+          "title": "Надійна памʼять для кодових агентів",
+          "excerpt": "Чернеткові нотатки про структуру навичок, політик і журналів агентів для стабільних повторюваних завдань.",
+          "status": "Приклад-чернетка"
+        },
+        "accessibility-by-default": {
+          "topic": "Доступність",
+          "title": "Доступність за замовчуванням, а не після перевірки",
+          "excerpt": "Чернетка про клавіатурну поведінку, семантичну структуру та зменшений рух як базові вимоги, а не пізні виправлення.",
+          "status": "Приклад-чернетка"
+        }
+      }
+    },
+    "tr": {
+      "windowTitle": "İçgörüler",
+      "eyebrow": "Örnek dizin · Taslak",
+      "title": "İçgörüler",
+      "description": "Gelecekteki bir not dizininin statik bir örneği. Konular belgelenmiş çalışmaları yansıtır; girdiler henüz yayımlanmış makalesi olmayan taslaklardır.",
+      "note": "Bu, statik bir düzen örneğidir. Girdiler örnek taslaklardır ve yayımlanmış makalelere bağlanmaz.",
+      "posts": {
+        "wordpress-block-architecture": {
+          "topic": "WordPress",
+          "title": "Yeniden kullanılabilir ACF blokları yapılandırmak",
+          "excerpt": "Bir blok kütüphanesinde render mantığını, alan modellerini ve referans kaynaklarını tutarlı tutmaya dair taslak notlar.",
+          "status": "Örnek taslak"
+        },
+        "headless-commerce-integration": {
+          "topic": "E-ticaret",
+          "title": "Headless vitrinleri mevcut kataloglara bağlamak",
+          "excerpt": "Headless e-ticaret ön yüzlerini mevcut ürün, fiyat ve stok verileriyle entegre etmeye dair taslak bir bakış.",
+          "status": "Örnek taslak"
+        },
+        "local-ai-assistants": {
+          "topic": "Yapay zekâ",
+          "title": "Kontrolü kaybetmeden yerel asistanlar çalıştırmak",
+          "excerpt": "Gizliliği koruyan ve gerçekten kullanışlı kalan yerel öncelikli yapay zekâ asistanları üzerine ilk düşünceler.",
+          "status": "Örnek taslak"
+        },
+        "agent-workflows": {
+          "topic": "Ajan iş akışları",
+          "title": "Kodlama ajanlarına güvenilir bir hafıza kazandırmak",
+          "excerpt": "Tekrarlanabilir görevlerin oturumlar arasında tutarlı kalması için ajan becerilerini, politikalarını ve günlüklerini yapılandırmaya dair taslak notlar.",
+          "status": "Örnek taslak"
+        },
+        "accessibility-by-default": {
+          "topic": "Erişilebilirlik",
+          "title": "Erişilebilirliği sonradan değil, varsayılan olarak ele almak",
+          "excerpt": "Klavye davranışını, semantik yapıyı ve azaltılmış hareketi geç düzeltmeler yerine temel gereksinim sayan bir taslak.",
+          "status": "Örnek taslak"
+        }
+      }
+    },
+    "uk-ru": {
+      "windowTitle": "Материалы",
+      "eyebrow": "Пример индекса · Черновик",
+      "title": "Материалы",
+      "description": "Статичный пример будущего индекса заметок. Темы отражают задокументированную работу; записи — черновики без опубликованных статей.",
+      "note": "Это статичный пример макета. Записи являются демонстрационными черновиками и не ведут к опубликованным статьям.",
+      "posts": {
+        "wordpress-block-architecture": {
+          "topic": "WordPress",
+          "title": "Структура ACF-блоков для повторного использования",
+          "excerpt": "Черновые заметки о согласованности логики рендера блоков, моделей полей и референс-источников в библиотеке блоков.",
+          "status": "Пример-черновик"
+        },
+        "headless-commerce-integration": {
+          "topic": "E-commerce",
+          "title": "Подключение headless-витрин к существующим каталогам",
+          "excerpt": "Черновой взгляд на интеграцию headless-фронтендов e-commerce с существующими данными товаров, цен и остатков.",
+          "status": "Пример-черновик"
+        },
+        "local-ai-assistants": {
+          "topic": "ИИ",
+          "title": "Локальные ассистенты без потери контроля",
+          "excerpt": "Ранние мысли о создании локальных ИИ-ассистентов, которые остаются приватными и при этом действительно полезны.",
+          "status": "Пример-черновик"
+        },
+        "agent-workflows": {
+          "topic": "Агентные процессы",
+          "title": "Надёжная память для кодовых агентов",
+          "excerpt": "Черновые заметки о структуре навыков, политик и журналов агентов для стабильных повторяемых задач.",
+          "status": "Пример-черновик"
+        },
+        "accessibility-by-default": {
+          "topic": "Доступность",
+          "title": "Доступность по умолчанию, а не после проверки",
+          "excerpt": "Черновик о клавиатурном поведении, семантической структуре и сниженной анимации как базовых требованиях, а не поздних правках.",
+          "status": "Пример-черновик"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+public/cases/
+.env*
+!.env.example
+*.tsbuildinfo

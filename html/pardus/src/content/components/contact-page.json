@@ -1,0 +1,157 @@
+{
+  "id": "contact-page",
+  "locales": {
+    "en": {
+      "windowTitle": "Contact",
+      "eyebrow": "Start a conversation",
+      "title": "Start with the system, not the sales pitch.",
+      "description": "The most useful first message explains what exists today, where it is getting in the way, and what a better result should make possible.",
+      "channelLabel": "Preferred contact route",
+      "channelTitle": "Continue in the channel where this portfolio reached you",
+      "channelDescription": "Reply to the email, message thread, or introduction that brought you here. That keeps the conversation connected to the right context.",
+      "location": "Based in Odesa, Ukraine · Working across English, Russian, Turkish, and Ukrainian contexts",
+      "fitTitle": "Good reasons to get in touch",
+      "engagements": [
+        {
+          "title": "Platform delivery or modernization",
+          "description": "A new web platform, a headless frontend, or an existing WordPress system that needs a clearer structure."
+        },
+        {
+          "title": "Technical review",
+          "description": "An independent look at architecture, maintainability, accessibility, performance, or delivery risk."
+        },
+        {
+          "title": "Commerce and data integration",
+          "description": "A storefront or operational workflow that must connect cleanly to an existing catalog, CMS, API, or database."
+        },
+        {
+          "title": "Applied AI workflow",
+          "description": "A specific research, translation, content, desktop, or automation task that benefits from a focused AI system."
+        }
+      ],
+      "briefTitle": "A useful first brief",
+      "briefDescription": "It does not need to be polished. Four pieces of context are enough to begin:",
+      "briefItems": [
+        "What the current system or workflow does",
+        "What is failing, slow, expensive, or difficult to maintain",
+        "Which constraints cannot change",
+        "What a successful result should enable"
+      ],
+      "closingNote": "A clear problem statement is enough for the first conversation."
+    },
+    "uk": {
+      "windowTitle": "Контакти",
+      "eyebrow": "Почати розмову",
+      "title": "Почнімо із системи, а не з презентації.",
+      "description": "Найкорисніше перше повідомлення пояснює, що існує зараз, де це заважає роботі та що має стати можливим після покращення.",
+      "channelLabel": "Бажаний канал зв’язку",
+      "channelTitle": "Продовжте в каналі, через який ви отримали це портфоліо",
+      "channelDescription": "Відповідайте на email, повідомлення або представлення, яке привело вас сюди. Так розмова залишиться пов’язаною з правильним контекстом.",
+      "location": "Працюю в Одесі, Україна · Робочі контексти англійською, російською, турецькою та українською",
+      "fitTitle": "Коли варто звернутися",
+      "engagements": [
+        {
+          "title": "Розробка або модернізація платформи",
+          "description": "Нова вебплатформа, headless-фронтенд або наявна WordPress-система, якій потрібна зрозуміліша структура."
+        },
+        {
+          "title": "Технічний аудит",
+          "description": "Незалежний погляд на архітектуру, підтримуваність, доступність, продуктивність або ризики реалізації."
+        },
+        {
+          "title": "Інтеграція e-commerce і даних",
+          "description": "Магазин або операційний процес, який має надійно працювати з наявним каталогом, CMS, API чи базою даних."
+        },
+        {
+          "title": "Прикладний ШІ-процес",
+          "description": "Конкретна задача дослідження, перекладу, контенту, desktop-роботи або автоматизації, якій допоможе сфокусована ШІ-система."
+        }
+      ],
+      "briefTitle": "Корисний перший бриф",
+      "briefDescription": "Він не має бути ідеальним. Для початку достатньо чотирьох складових:",
+      "briefItems": [
+        "Що робить поточна система або процес",
+        "Що не працює, гальмує, дорого коштує або складно підтримується",
+        "Які обмеження не можна змінити",
+        "Що має стати можливим після успішної реалізації"
+      ],
+      "closingNote": "Для першої розмови достатньо чітко сформульованої задачі."
+    },
+    "tr": {
+      "windowTitle": "İletişim",
+      "eyebrow": "Bir görüşme başlat",
+      "title": "Satış sunumuyla değil, sistemle başlayalım.",
+      "description": "En yararlı ilk mesaj bugün neyin var olduğunu, nerede engel oluşturduğunu ve daha iyi bir sonucun neyi mümkün kılması gerektiğini açıklar.",
+      "channelLabel": "Tercih edilen iletişim yolu",
+      "channelTitle": "Bu portföyün size ulaştığı kanaldan devam edin",
+      "channelDescription": "Sizi buraya getiren e-postayı, mesaj dizisini veya tanıştırmayı yanıtlayın. Böylece görüşme doğru bağlamla birlikte kalır.",
+      "location": "Odesa, Ukrayna merkezli · İngilizce, Rusça, Türkçe ve Ukraynaca çalışma bağlamları",
+      "fitTitle": "İletişime geçmek için uygun konular",
+      "engagements": [
+        {
+          "title": "Platform teslimatı veya modernizasyonu",
+          "description": "Yeni bir web platformu, headless ön yüz ya da daha anlaşılır bir yapıya ihtiyaç duyan mevcut bir WordPress sistemi."
+        },
+        {
+          "title": "Teknik inceleme",
+          "description": "Mimari, sürdürülebilirlik, erişilebilirlik, performans veya teslimat riskine bağımsız bir bakış."
+        },
+        {
+          "title": "Ticaret ve veri entegrasyonu",
+          "description": "Mevcut katalog, CMS, API veya veritabanıyla düzgün çalışması gereken bir mağaza ya da operasyonel iş akışı."
+        },
+        {
+          "title": "Uygulamalı yapay zekâ iş akışı",
+          "description": "Odaklı bir yapay zekâ sisteminden yararlanabilecek belirli bir araştırma, çeviri, içerik, masaüstü veya otomasyon görevi."
+        }
+      ],
+      "briefTitle": "Yararlı bir ilk brif",
+      "briefDescription": "Kusursuz olması gerekmez. Başlamak için dört bağlam parçası yeterlidir:",
+      "briefItems": [
+        "Mevcut sistemin veya iş akışının ne yaptığı",
+        "Neyin çalışmadığı, yavaş, pahalı veya bakımı zor olduğu",
+        "Hangi kısıtların değişemeyeceği",
+        "Başarılı bir sonucun neyi mümkün kılması gerektiği"
+      ],
+      "closingNote": "İlk görüşme için açık bir problem tanımı yeterlidir."
+    },
+    "uk-ru": {
+      "windowTitle": "Контакты",
+      "eyebrow": "Начать разговор",
+      "title": "Начнём с системы, а не с презентации.",
+      "description": "Самое полезное первое сообщение объясняет, что существует сейчас, где это мешает работе и что должно стать возможным после улучшения.",
+      "channelLabel": "Предпочтительный канал связи",
+      "channelTitle": "Продолжите в канале, через который вы получили это портфолио",
+      "channelDescription": "Ответьте на письмо, сообщение или представление, которое привело вас сюда. Так разговор сохранит правильный контекст.",
+      "location": "Работаю в Одессе, Украина · Рабочие контексты на английском, русском, турецком и украинском",
+      "fitTitle": "Когда стоит связаться",
+      "engagements": [
+        {
+          "title": "Разработка или модернизация платформы",
+          "description": "Новая веб-платформа, headless-фронтенд или существующая WordPress-система, которой нужна более понятная структура."
+        },
+        {
+          "title": "Технический аудит",
+          "description": "Независимый взгляд на архитектуру, поддерживаемость, доступность, производительность или риски реализации."
+        },
+        {
+          "title": "Интеграция e-commerce и данных",
+          "description": "Магазин или операционный процесс, который должен надёжно работать с существующим каталогом, CMS, API или базой данных."
+        },
+        {
+          "title": "Прикладной ИИ-процесс",
+          "description": "Конкретная задача исследования, перевода, работы с контентом, desktop-средой или автоматизации, которой поможет сфокусированная ИИ-система."
+        }
+      ],
+      "briefTitle": "Полезный первый бриф",
+      "briefDescription": "Он не обязан быть идеальным. Для начала достаточно четырёх элементов контекста:",
+      "briefItems": [
+        "Что делает текущая система или процесс",
+        "Что не работает, тормозит, дорого стоит или сложно поддерживается",
+        "Какие ограничения нельзя изменить",
+        "Что должно стать возможным после успешной реализации"
+      ],
+      "closingNote": "Для первого разговора достаточно чётко сформулированной задачи."
+    }
+  }
+}

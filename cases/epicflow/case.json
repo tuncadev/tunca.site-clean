@@ -1,0 +1,98 @@
+{
+  "featured": 1,
+  "featured-secondary": 0,
+  "id": "epicflow",
+  "slug": "epicflow",
+  "order": 10,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "epicflow.webp",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Product platform",
+      "title": "Epicflow",
+      "summary": "A content-rich website for a resource and project-management product, including product pages, knowledge content, search, SEO, interactive experiences, and chatbot integration.",
+      "imageAlt": "Placeholder image for Epicflow",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "WordPress + PHP + ACF"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Product education and content discovery"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Продуктова платформа",
+      "title": "Epicflow",
+      "summary": "Контентний сайт продукту для керування ресурсами та проєктами з продуктовими сторінками, базою знань, пошуком, SEO, інтерактивними матеріалами й інтеграцією чатбота.",
+      "imageAlt": "Зображення-заповнювач для Epicflow",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + PHP + ACF"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Ознайомлення з продуктом і пошук контенту"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Ürün platformu",
+      "title": "Epicflow",
+      "summary": "Kaynak ve proje yönetimi ürünü için ürün sayfaları, bilgi içerikleri, arama, SEO, etkileşimli deneyimler ve sohbet botu entegrasyonu içeren kapsamlı bir web sitesi.",
+      "imageAlt": "Yer tutucu görsel: Epicflow",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "WordPress + PHP + ACF"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Ürün eğitimi ve içerik keşfi"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Продуктовая платформа",
+      "title": "Epicflow",
+      "summary": "Контентный сайт продукта для управления ресурсами и проектами с продуктовыми страницами, базой знаний, поиском, SEO, интерактивными материалами и интеграцией чатбота.",
+      "imageAlt": "Изображение-заполнитель для Epicflow",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + PHP + ACF"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Обучение продукту и поиск контента"
+        }
+      }
+    }
+  }
+}

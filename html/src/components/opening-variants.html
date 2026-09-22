@@ -1,0 +1,5 @@
+<nav class="variant-nav" aria-label="Opening page designs">
+  <% for (const item of [{ id: 'atmosphere', file: 'index.html', label: '01', name: 'Atmosphere' }, { id: 'horizon', file: 'horizon.html', label: '02', name: 'Horizon' }, { id: 'afterglow', file: 'afterglow.html', label: '03', name: 'Afterglow' }]) { %>
+    <a data-track="selector.opening-variants.link-1" href="./<%= item.file %>" aria-label="Design <%= item.label %>: <%= item.name %>" title="<%= item.name %>" <%- item.id === variant ? 'aria-current="page"' : '' %>><%= item.label %></a>
+  <% } %>
+</nav>

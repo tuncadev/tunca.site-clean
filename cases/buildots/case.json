@@ -1,0 +1,98 @@
+{
+  "featured": 1,
+  "featured-secondary": 0,
+  "id": "buildots",
+  "slug": "buildots",
+  "order": 40,
+  "published": true,
+  "categoryIds": ["web", "ai"],
+  "image": {
+    "file": "buildots.webp",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "AI construction",
+      "title": "Buildots",
+      "summary": "A reusable editorial website for an AI construction progress platform, covering the product, industry use cases, resources, careers, and lead-generation journeys.",
+      "imageAlt": "Placeholder image for Buildots",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "WordPress + Gutenberg + Tailwind"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Reusable editorial platform"
+        }
+      }
+    },
+    "uk": {
+      "tag": "AI у будівництві",
+      "title": "Buildots",
+      "summary": "Редакційний сайт із повторно використовуваними блоками для AI-платформи контролю будівельного прогресу, що охоплює продукт, галузеві сценарії, ресурси, вакансії та залучення лідів.",
+      "imageAlt": "Зображення-заповнювач для Buildots",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + Tailwind"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Повторно використовувана редакційна платформа"
+        }
+      }
+    },
+    "tr": {
+      "tag": "İnşaat için AI",
+      "title": "Buildots",
+      "summary": "AI destekli inşaat ilerleme platformu için ürün, sektör kullanım alanları, kaynaklar, kariyer ve potansiyel müşteri akışlarını kapsayan yeniden kullanılabilir editoryal web sitesi.",
+      "imageAlt": "Yer tutucu görsel: Buildots",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "WordPress + Gutenberg + Tailwind"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Yeniden kullanılabilir editoryal platform"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "AI в строительстве",
+      "title": "Buildots",
+      "summary": "Редакционный сайт с переиспользуемыми блоками для AI-платформы контроля строительного прогресса, охватывающий продукт, отраслевые сценарии, ресурсы, вакансии и привлечение лидов.",
+      "imageAlt": "Изображение-заполнитель для Buildots",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "WordPress + Gutenberg + Tailwind"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Переиспользуемая редакционная платформа"
+        }
+      }
+    }
+  }
+}

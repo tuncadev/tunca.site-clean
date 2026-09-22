@@ -1,0 +1,98 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "pardus-voice-assistant",
+  "slug": "pardus-voice-assistant",
+  "order": 80,
+  "published": true,
+  "categoryIds": ["ai"],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Desktop AI",
+      "title": "Pardus Voice Assistant",
+      "summary": "A native Ubuntu voice assistant for speech recognition, intent interpretation, desktop actions, dictation, browser control, and privacy-aware confirmations.",
+      "imageAlt": "Placeholder image for Pardus Voice Assistant",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Python + PySide6 + Whisper"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Privacy-aware desktop automation"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Desktop AI",
+      "title": "Pardus Voice Assistant",
+      "summary": "Нативний голосовий асистент для Ubuntu з розпізнаванням мовлення, інтерпретацією намірів, діями на робочому столі, диктуванням, керуванням браузером і підтвердженнями з урахуванням приватності.",
+      "imageAlt": "Зображення-заповнювач для Pardus Voice Assistant",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Python + PySide6 + Whisper"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Автоматизація робочого столу з урахуванням приватності"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Masaüstü AI",
+      "title": "Pardus Voice Assistant",
+      "summary": "Konuşma tanıma, niyet yorumlama, masaüstü eylemleri, dikte, tarayıcı kontrolü ve gizlilik odaklı onaylar sunan yerel Ubuntu sesli asistanı.",
+      "imageAlt": "Yer tutucu görsel: Pardus Voice Assistant",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Python + PySide6 + Whisper"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Gizlilik odaklı masaüstü otomasyonu"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Desktop AI",
+      "title": "Pardus Voice Assistant",
+      "summary": "Нативный голосовой ассистент для Ubuntu с распознаванием речи, интерпретацией намерений, действиями на рабочем столе, диктовкой, управлением браузером и подтверждениями с учетом приватности.",
+      "imageAlt": "Изображение-заполнитель для Pardus Voice Assistant",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Python + PySide6 + Whisper"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Автоматизация рабочего стола с учетом приватности"
+        }
+      }
+    }
+  }
+}

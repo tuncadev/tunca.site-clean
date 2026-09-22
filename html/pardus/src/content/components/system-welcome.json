@@ -1,0 +1,57 @@
+{
+  "id": "system-welcome",
+  "locales": {
+    "en": {
+      "eyebrow": "Pardus workspace",
+      "dialogTitle": "Choose your interface style",
+      "titleBefore": "I am a",
+      "titleAfter": "person.",
+      "description": "Choose the system that feels like home. Your workspace will open in that interface style.",
+      "settingsLabel": "Language and color",
+      "rememberNote": "This choice is saved on this device and can be changed later from the workspace toolbar.",
+      "chooseLabel": "Continue with the {system} interface style",
+      "unavailableLabel": "{system} interface style is coming soon",
+      "comingSoon": "Coming soon",
+      "systems": { "apple": "Apple", "ubuntu": "Ubuntu", "windows": "Windows" }
+    },
+    "uk": {
+      "eyebrow": "Робочий простір Pardus",
+      "dialogTitle": "Оберіть стиль інтерфейсу",
+      "titleBefore": "Я обираю",
+      "titleAfter": "як свій стиль.",
+      "description": "Оберіть систему, у якій почуваєтеся як удома. Робочий простір відкриється у відповідному стилі інтерфейсу.",
+      "settingsLabel": "Мова та колір",
+      "rememberNote": "Вибір збережеться на цьому пристрої. Його можна змінити пізніше на панелі робочого простору.",
+      "chooseLabel": "Продовжити зі стилем інтерфейсу {system}",
+      "unavailableLabel": "Стиль інтерфейсу {system} з’явиться незабаром",
+      "comingSoon": "Незабаром",
+      "systems": { "apple": "Apple", "ubuntu": "Ubuntu", "windows": "Windows" }
+    },
+    "tr": {
+      "eyebrow": "Pardus çalışma alanı",
+      "dialogTitle": "Arayüz stilinizi seçin",
+      "titleBefore": "Ben bir",
+      "titleAfter": "insanıyım.",
+      "description": "Kendinizi evinizde hissettiğiniz sistemi seçin. Çalışma alanınız o arayüz stiliyle açılacak.",
+      "settingsLabel": "Dil ve renk",
+      "rememberNote": "Bu seçim bu cihazda saklanır ve daha sonra çalışma alanı araç çubuğundan değiştirilebilir.",
+      "chooseLabel": "{system} arayüz stiliyle devam et",
+      "unavailableLabel": "{system} arayüz stili yakında geliyor",
+      "comingSoon": "Yakında",
+      "systems": { "apple": "Apple", "ubuntu": "Ubuntu", "windows": "Windows" }
+    },
+    "uk-ru": {
+      "eyebrow": "Рабочее пространство Pardus",
+      "dialogTitle": "Выберите стиль интерфейса",
+      "titleBefore": "Я выбираю",
+      "titleAfter": "как свой стиль.",
+      "description": "Выберите систему, в которой чувствуете себя как дома. Рабочее пространство откроется в соответствующем стиле интерфейса.",
+      "settingsLabel": "Язык и цвет",
+      "rememberNote": "Выбор сохранится на этом устройстве. Его можно изменить позже на панели рабочего пространства.",
+      "chooseLabel": "Продолжить со стилем интерфейса {system}",
+      "unavailableLabel": "Стиль интерфейса {system} скоро появится",
+      "comingSoon": "Скоро",
+      "systems": { "apple": "Apple", "ubuntu": "Ubuntu", "windows": "Windows" }
+    }
+  }
+}

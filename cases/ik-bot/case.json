@@ -1,0 +1,107 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "ik-bot",
+  "slug": "ik-bot",
+  "order": 120,
+  "published": true,
+  "categoryIds": [
+    "ai"
+  ],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": [
+    "primary",
+    "system",
+    "proof"
+  ],
+  "nonTranslatableFacts": [
+    "system"
+  ],
+  "locales": {
+    "en": {
+      "tag": "HR assistant",
+      "title": "IK Bot",
+      "summary": "An HR chatbot platform with authenticated administration, structured data services, and a separate web client for conversational employee workflows.",
+      "imageAlt": "Placeholder image for IK Bot",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "FastAPI + PostgreSQL + Next.js"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Conversational employee workflows"
+        }
+      }
+    },
+    "uk": {
+      "tag": "HR-асистент",
+      "title": "IK Bot",
+      "summary": "Платформа HR-чатбота з авторизованим адмініструванням, структурованими сервісами даних і окремим вебклієнтом для розмовних сценаріїв працівників.",
+      "imageAlt": "Зображення-заповнювач для IK Bot",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "FastAPI + PostgreSQL + Next.js"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Діалогові HR-процеси"
+        }
+      }
+    },
+    "tr": {
+      "tag": "İK asistanı",
+      "title": "IK Bot",
+      "summary": "Kimlik doğrulamalı yönetim, yapılandırılmış veri servisleri ve çalışanların konuşmalı iş akışları için ayrı web istemcisi sunan İK sohbet botu platformu.",
+      "imageAlt": "Yer tutucu görsel: IK Bot",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "FastAPI + PostgreSQL + Next.js"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Diyaloğa dayalı çalışan iş akışları"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "HR-ассистент",
+      "title": "IK Bot",
+      "summary": "Платформа HR-чатбота с авторизованным администрированием, структурированными сервисами данных и отдельным веб-клиентом для разговорных сценариев сотрудников.",
+      "imageAlt": "Изображение-заполнитель для IK Bot",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "FastAPI + PostgreSQL + Next.js"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Диалоговые HR-процессы"
+        }
+      }
+    }
+  },
+  "archived": true
+}

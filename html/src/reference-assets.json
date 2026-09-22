@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "description": "Explicit portable CSS allowlist; no automatic downstream sync or visual approval is implied.",
+  "styles": [
+    {
+      "source": "assets/styles/base/portfolio-foundation.css",
+      "target": "portfolio-foundation.css"
+    },
+    {
+      "source": "assets/styles/components/workspace.css",
+      "target": "workspace.css"
+    },
+    {
+      "source": "assets/styles/components/opening.css",
+      "target": "opening.css"
+    },
+    {
+      "source": "assets/styles/components/opening-variants.css",
+      "target": "opening-variants.css"
+    },
+    {
+      "source": "assets/styles/components/opening-themes.css",
+      "target": "opening-themes.css"
+    }
+  ]
+}

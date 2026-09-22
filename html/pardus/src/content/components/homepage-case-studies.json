@@ -1,0 +1,88 @@
+{
+  "id": "homepage-case-studies",
+  "data": {
+    "categories": [{ "id": "all" }, { "id": "web" }, { "id": "commerce" }, { "id": "ai" }]
+  },
+  "locales": {
+    "en": {
+      "windowTitle": "Selected Work",
+      "eyebrow": "Case-study index",
+      "title": "Selected systems and responsibilities",
+      "description": "Filtering changes the index by practice area without hiding the underlying role and stack.",
+      "tabsLabel": "Project categories",
+      "carouselLabel": "Selected case studies",
+      "previous": "Previous case study",
+      "next": "Next case study",
+      "slideStatus": "Case {current} / {total}",
+      "slideLabel": "Case study {current} of {total}",
+      "emptyTitle": "No case studies yet",
+      "emptyDescription": "Add a case folder with case.json and a screenshot to publish the first entry.",
+      "categories": {
+        "all": "All selected",
+        "web": "Web platforms",
+        "commerce": "Commerce",
+        "ai": "AI products"
+      }
+    },
+    "uk": {
+      "windowTitle": "Вибрані роботи",
+      "eyebrow": "Індекс кейсів",
+      "title": "Вибрані системи та зони відповідальності",
+      "description": "Фільтри змінюють індекс за напрямом практики, не приховуючи роль і технологічний стек.",
+      "tabsLabel": "Категорії проєктів",
+      "carouselLabel": "Вибрані кейси",
+      "previous": "Попередній кейс",
+      "next": "Наступний кейс",
+      "slideStatus": "Кейс {current} / {total}",
+      "slideLabel": "Кейс {current} із {total}",
+      "emptyTitle": "Кейсів поки немає",
+      "emptyDescription": "Додайте папку кейсу з case.json і знімком екрана, щоб опублікувати перший запис.",
+      "categories": {
+        "all": "Усі вибрані",
+        "web": "Вебплатформи",
+        "commerce": "Комерція",
+        "ai": "AI-продукти"
+      }
+    },
+    "tr": {
+      "windowTitle": "Seçilmiş çalışmalar",
+      "eyebrow": "Vaka çalışması dizini",
+      "title": "Seçili sistemler ve sorumluluklar",
+      "description": "Filtreler, temel rolü ve teknoloji yığınını gizlemeden dizini çalışma alanına göre değiştirir.",
+      "tabsLabel": "Proje kategorileri",
+      "carouselLabel": "Seçili vaka çalışmaları",
+      "previous": "Önceki vaka çalışması",
+      "next": "Sonraki vaka çalışması",
+      "slideStatus": "Vaka {current} / {total}",
+      "slideLabel": "{total} vaka çalışmasından {current}.",
+      "emptyTitle": "Henüz vaka çalışması yok",
+      "emptyDescription": "İlk kaydı yayımlamak için case.json ve ekran görüntüsü içeren bir vaka klasörü ekleyin.",
+      "categories": {
+        "all": "Tüm seçilenler",
+        "web": "Web platformları",
+        "commerce": "E-ticaret",
+        "ai": "AI ürünleri"
+      }
+    },
+    "uk-ru": {
+      "windowTitle": "Избранные работы",
+      "eyebrow": "Индекс кейсов",
+      "title": "Выбранные системы и зоны ответственности",
+      "description": "Фильтры меняют индекс по направлению практики, не скрывая роль и технологический стек.",
+      "tabsLabel": "Категории проектов",
+      "carouselLabel": "Выбранные кейсы",
+      "previous": "Предыдущий кейс",
+      "next": "Следующий кейс",
+      "slideStatus": "Кейс {current} / {total}",
+      "slideLabel": "Кейс {current} из {total}",
+      "emptyTitle": "Кейсов пока нет",
+      "emptyDescription": "Добавьте папку кейса с case.json и снимком экрана, чтобы опубликовать первую запись.",
+      "categories": {
+        "all": "Все выбранные",
+        "web": "Веб-платформы",
+        "commerce": "Коммерция",
+        "ai": "AI-продукты"
+      }
+    }
+  }
+}

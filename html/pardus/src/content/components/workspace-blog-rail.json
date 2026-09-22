@@ -1,0 +1,105 @@
+{
+  "id": "workspace-blog-rail",
+  "locales": {
+    "en": {
+      "eyebrow": "From the notebook",
+      "title": "Selected writing",
+      "description": "Selected draft topics from the Insights section.",
+      "posts": [
+        {
+          "label": "Architecture",
+          "title": "Designing connected web systems",
+          "excerpt": "Notes on keeping content, interfaces, integrations, and operations aligned.",
+          "status": "Draft"
+        },
+        {
+          "label": "AI workflows",
+          "title": "Agents as practical collaborators",
+          "excerpt": "A working draft about repeatable agent workflows, context, and verification.",
+          "status": "Draft"
+        },
+        {
+          "label": "Delivery",
+          "title": "What reliable handoff looks like",
+          "excerpt": "A future article about evidence, constraints, and maintainable implementation.",
+          "status": "Draft"
+        }
+      ]
+    },
+    "uk": {
+      "eyebrow": "Із записника",
+      "title": "Вибрані матеріали",
+      "description": "Вибрані теми-чернетки з розділу «Нотатки».",
+      "posts": [
+        {
+          "label": "Архітектура",
+          "title": "Проєктування пов’язаних вебсистем",
+          "excerpt": "Нотатки про узгодження контенту, інтерфейсів, інтеграцій та операцій.",
+          "status": "Чернетка"
+        },
+        {
+          "label": "AI-процеси",
+          "title": "Агенти як практичні партнери",
+          "excerpt": "Робоча чернетка про повторювані агентні процеси, контекст і перевірку.",
+          "status": "Чернетка"
+        },
+        {
+          "label": "Розробка",
+          "title": "Як виглядає надійна передача роботи",
+          "excerpt": "Майбутня стаття про докази, обмеження та підтримувану реалізацію.",
+          "status": "Чернетка"
+        }
+      ]
+    },
+    "tr": {
+      "eyebrow": "Not defterinden",
+      "title": "Seçili yazılar",
+      "description": "Insights bölümünden seçilmiş taslak konular.",
+      "posts": [
+        {
+          "label": "Mimari",
+          "title": "Bağlantılı web sistemleri tasarlamak",
+          "excerpt": "İçerik, arayüz, entegrasyon ve operasyonları uyumlu tutmaya dair notlar.",
+          "status": "Taslak"
+        },
+        {
+          "label": "AI iş akışları",
+          "title": "Pratik iş ortakları olarak ajanlar",
+          "excerpt": "Tekrarlanabilir ajan iş akışları, bağlam ve doğrulama üzerine çalışma taslağı.",
+          "status": "Taslak"
+        },
+        {
+          "label": "Teslimat",
+          "title": "Güvenilir teslim nasıl görünür",
+          "excerpt": "Kanıt, kısıtlar ve sürdürülebilir uygulama üzerine gelecekteki bir makale.",
+          "status": "Taslak"
+        }
+      ]
+    },
+    "uk-ru": {
+      "eyebrow": "Из записной книжки",
+      "title": "Избранные материалы",
+      "description": "Избранные черновые темы из раздела «Заметки».",
+      "posts": [
+        {
+          "label": "Архитектура",
+          "title": "Проектирование связанных веб-систем",
+          "excerpt": "Заметки о согласованной работе контента, интерфейсов, интеграций и операций.",
+          "status": "Черновик"
+        },
+        {
+          "label": "AI-процессы",
+          "title": "Агенты как практические партнёры",
+          "excerpt": "Рабочий черновик о повторяемых агентных процессах, контексте и проверке.",
+          "status": "Черновик"
+        },
+        {
+          "label": "Разработка",
+          "title": "Как выглядит надёжная передача работы",
+          "excerpt": "Будущая статья о доказательствах, ограничениях и поддерживаемой реализации.",
+          "status": "Черновик"
+        }
+      ]
+    }
+  }
+}

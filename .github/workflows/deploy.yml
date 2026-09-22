@@ -1,0 +1,99 @@
+name: Build and deploy Tunca
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tunca-${{ github.event_name == 'pull_request' && github.ref || 'production' }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+      - name: Install pinned pnpm
+        run: npm install --global pnpm@11.25.0
+      - name: Install locked dependencies
+        run: |
+          pnpm --dir html install --frozen-lockfile
+          pnpm --dir html/pardus install --frozen-lockfile
+          pnpm --dir html/simple install --frozen-lockfile
+          pnpm --dir deployment/runtime install --prod --frozen-lockfile
+      - name: Build all experiences
+        run: pnpm --dir html build
+      - name: Package production artifact
+        run: bash deployment/package-release.sh "$GITHUB_SHA"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tunca-release
+          path: |
+            deployment/${{ github.sha }}.tar.gz
+            deployment/${{ github.sha }}.sha256
+          retention-days: 14
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    env:
+      SSHPASS: ${{ secrets.SSH_PASSWORD }}
+      SSH_HOST: citymody.ftp.tools
+      SSH_USER: citymody
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v4
+        with:
+          name: tunca-release
+          path: deployment
+      - name: Configure verified SSH host keys
+        env:
+          SSH_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+        run: |
+          command -v sshpass >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y sshpass; }
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+          printf 'Host *\n  StrictHostKeyChecking yes\n  ConnectTimeout 15\n  NumberOfPasswordPrompts 1\n' > ~/.ssh/config
+      - name: Upload immutable artifact
+        run: |
+          target="$SSH_USER@$SSH_HOST:/home/citymody/tunca.site/deploy-incoming/"
+          sshpass -e scp "deployment/$GITHUB_SHA.tar.gz" "deployment/$GITHUB_SHA.sha256" "$target"
+      - name: Stage private backend configuration
+        env:
+          BACKEND_ENV: ${{ secrets.BACKEND_ENV }}
+        run: |
+          test -n "$BACKEND_ENV"
+          printf '%s\n' "$BACKEND_ENV" | sshpass -e ssh "$SSH_USER@$SSH_HOST" "set -eu; umask 077; directory=/home/citymody/tunca.site/deploy-incoming; temporary=\$(mktemp \"\$directory/backend.env.XXXXXX\"); cat > \"\$temporary\"; chmod 600 \"\$temporary\"; mv \"\$temporary\" \"\$directory/$GITHUB_SHA.backend.env\""
+      - name: Activate release
+        id: activate
+        run: sshpass -e ssh "$SSH_USER@$SSH_HOST" "bash -s -- activate '$GITHUB_SHA'" < deployment/activate-release.sh
+      - name: Reload managed Node application
+        id: reload
+        env:
+          HOSTING_API_TOKEN: ${{ secrets.HOSTING_API_TOKEN }}
+        run: python3 deployment/reload-hosting.py
+      - name: Confirm deployed artifact
+        run: |
+          deployed="$(sshpass -e ssh "$SSH_USER@$SSH_HOST" 'cat /home/citymody/tunca.site/www/current/REVISION')"
+          test "$deployed" = "$GITHUB_SHA"
+      - name: Restore previous release after deployment failure
+        if: failure() && steps.activate.outcome == 'success'
+        env:
+          HOSTING_API_TOKEN: ${{ secrets.HOSTING_API_TOKEN }}
+        run: |
+          result="$(sshpass -e ssh "$SSH_USER@$SSH_HOST" "bash -s -- rollback '$GITHUB_SHA'" < deployment/activate-release.sh)"
+          if [ "$result" = rollback-completed ]; then
+            python3 deployment/reload-hosting.py
+          elif [ "$result" != nothing-to-rollback ]; then
+            echo 'Unexpected rollback result; inspect deployment state.' >&2
+            exit 1
+          fi

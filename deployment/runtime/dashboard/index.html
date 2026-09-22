@@ -1,0 +1,652 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>Overview · Tunca workspace</title>
+    <link rel="stylesheet" href="__DASHBOARD_PATH__/dashboard.css" />
+    <script src="__DASHBOARD_PATH__/workspace.js"></script>
+    <script src="__DASHBOARD_PATH__/analytics-explorer.js" defer></script>
+    <script src="__DASHBOARD_PATH__/analytics.js" defer></script>
+    <script src="__DASHBOARD_PATH__/dashboard.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="workspace">
+      <aside
+        class="sidebar"
+        id="workspace-nav"
+        aria-label="Workspace navigation"
+      >
+        <a class="brand" href="__DASHBOARD_PATH__/#overview"
+          ><strong>Tunca<span>.</span></strong
+          ><small>OWNER WORKSPACE</small></a
+        >
+        <div class="site-pill">
+          <span class="status-dot"></span
+          ><span id="workspace-host">Your site</span
+          ><a href="/" aria-label="Open portfolio">↗</a>
+        </div>
+        <p class="nav-label">Workspace</p>
+        <nav aria-label="Main">
+          <a href="__DASHBOARD_PATH__/#overview" data-nav="overview"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"
+              /></svg
+            ><span>Overview</span></a
+          ><a href="__DASHBOARD_PATH__/#email" data-nav="email"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 5h18v14H3z M3 6l9 7 9-7" /></svg
+            ><span>Email</span></a
+          ><a href="__DASHBOARD_PATH__/#forms" data-nav="forms"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 3h12v18H6z M9 7h6 M9 11h6 M9 15h3" /></svg
+            ><span>Forms</span></a
+          ><a href="__DASHBOARD_PATH__/#submissions" data-nav="submissions"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 4h16v16H4z M4 13h5l2 3h2l2-3h5" /></svg
+            ><span>Submissions</span></a
+          ><a href="__DASHBOARD_PATH__/analytics" data-nav="analytics"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 3v17h17 M8 15v-4 M13 15V7 M18 15V4" /></svg
+            ><span>Analytics</span></a
+          >
+        </nav>
+        <p class="nav-label">Opportunities</p>
+        <nav aria-label="Opportunities">
+          <a href="__DASHBOARD_PATH__/#upwork" data-nav="upwork"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 7h18v13H3z M8 7V3h8v4 M3 12h18 M10 11v3h4v-3" /></svg
+            ><span>Upwork</span></a
+          >
+        </nav>
+        <nav class="bottom-nav" aria-label="Preferences">
+          <a href="__DASHBOARD_PATH__/#settings" data-nav="settings"
+            ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M4 7h16 M4 17h16 M8 4v6 M16 14v6" /></svg
+            ><span>Settings</span></a
+          >
+        </nav>
+        <div class="owner">
+          <span class="avatar">OT</span>
+          <div><strong>Ozgur Murat Tunca</strong><small>Site owner</small></div>
+          <span class="owner-dot" aria-label="Private workspace"></span>
+        </div>
+      </aside>
+      <div class="main-shell">
+        <header class="topbar">
+          <div class="breadcrumb">
+            <button
+              id="nav-toggle"
+              class="icon-button mobile-only"
+              aria-label="Toggle navigation"
+              aria-expanded="false"
+              aria-controls="workspace-nav"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 6h16 M4 12h16 M4 18h16" />
+              </svg></button
+            ><span>Workspace</span><span class="crumb-separator">/</span
+            ><strong id="breadcrumb-current">Overview</strong>
+          </div>
+          <div class="topbar-actions">
+            <a href="/" class="view-site">View site ↗</a
+            ><button
+              id="theme-toggle"
+              class="theme-switch"
+              type="button"
+              role="switch"
+              aria-checked="false"
+              aria-label="Dark mode"
+            >
+              <span data-theme-icon
+                ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                  <path
+                    d="M12 3v2 M12 19v2 M3 12h2 M19 12h2 M5 5l2 2 M17 17l2 2 M5 19l2-2 M17 7l2-2 M16 12a4 4 0 11-8 0 4 4 0 018 0"
+                  /></svg></span
+              ><span data-theme-label>Light</span
+              ><span class="switch-track"><span></span></span>
+            </button>
+          </div>
+        </header>
+        <main id="main" tabindex="-1">
+          <div class="page-heading">
+            <div>
+              <p class="eyebrow">Your workspace, at a glance</p>
+              <h1 id="page-title">Overview</h1>
+              <p id="page-description">
+                A clearer view of your site, connections, and opportunities.
+              </p>
+            </div>
+            <button id="refresh" class="secondary">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20 7v5h-5 M4 17v-5h5 M5 8a8 8 0 0113-3l2 3 M19 16a8 8 0 01-13 3l-2-3"
+                /></svg
+              >Refresh
+            </button>
+          </div>
+          <p id="feedback" role="status" aria-live="polite"></p>
+          <div data-page="overview">
+            <div class="metrics">
+              <div class="metric">
+                <span class="metric-icon mint"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3 7h18v13H3z M8 7V3h8v4 M3 12h18 M10 11v3h4v-3"
+                    /></svg
+                ></span>
+                <p>Active searches</p>
+                <strong id="metric-searches">—</strong
+                ><small>Enabled Upwork searches</small>
+              </div>
+              <div class="metric">
+                <span class="metric-icon lilac"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path
+                      d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"
+                    /></svg
+                ></span>
+                <p>Recent matches</p>
+                <strong id="metric-jobs">—</strong
+                ><small>Latest saved job matches</small>
+              </div>
+              <div class="metric">
+                <span class="metric-icon pink"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 4h16v16H4z M4 13h5l2 3h2l2-3h5" /></svg
+                ></span>
+                <p>Unread notifications</p>
+                <strong id="metric-notifications">—</strong
+                ><small>Within the latest 100 alerts</small>
+              </div>
+              <div class="metric">
+                <span class="metric-icon aqua"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 3h12v18H6z M9 7h6 M9 11h6 M9 15h3" /></svg
+                ></span>
+                <p>Portfolio projects</p>
+                <strong id="metric-cases">—</strong
+                ><small>Available for draft preparation</small>
+              </div>
+            </div>
+            <div class="overview-grid">
+              <section class="panel traffic-panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Website activity</h2>
+                    <p>Understand how people find and use your site.</p>
+                  </div>
+                  <span class="badge" id="overview-analytics-status">Loading</span>
+                </div>
+                <div class="chart-placeholder" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span
+                  ><span></span>
+                  <div class="chart-caption">
+                    <span id="overview-analytics-summary">Loading activity totals…</span>
+                  </div>
+                </div>
+                <div class="panel-bottom">
+                  <span>Page views, clicks, and form activity</span
+                  ><a href="__DASHBOARD_PATH__/analytics"
+                    >Explore analytics
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M5 12h14 M13 6l6 6-6 6" /></svg
+                  ></a>
+                </div>
+              </section>
+              <section class="panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Connections</h2>
+                    <p>The essentials behind your workspace.</p>
+                  </div>
+                </div>
+                <a href="__DASHBOARD_PATH__/#upwork" class="connection-row"
+                  ><span class="connection-icon mint"
+                    ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M3 7h18v13H3z M8 7V3h8v4 M3 12h18 M10 11v3h4v-3"
+                      /></svg></span
+                  ><span
+                    ><strong>Upwork</strong
+                    ><small>Searches &amp; opportunities</small></span
+                  ><span class="badge" id="overview-upwork">Loading</span></a
+                >
+                <a href="__DASHBOARD_PATH__/#email" class="connection-row"
+                  ><span class="connection-icon lilac"
+                    ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path d="M3 5h18v14H3z M3 6l9 7 9-7" /></svg></span
+                  ><span
+                    ><strong>Outgoing email</strong
+                    ><small>SMTP notifications</small></span
+                  ><span class="badge" id="overview-email">Loading</span></a
+                >
+                <a href="__DASHBOARD_PATH__/#forms" class="connection-row"
+                  ><span class="connection-icon pink"
+                    ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M6 3h12v18H6z M9 7h6 M9 11h6 M9 15h3"
+                      /></svg></span
+                  ><span
+                    ><strong>Forms</strong
+                    ><small>Capture &amp; follow up</small></span
+                  ><span class="badge">Planned</span></a
+                >
+                <a href="__DASHBOARD_PATH__/analytics" class="connection-row"
+                  ><span class="connection-icon aqua"
+                    ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M4 3v17h17 M8 15v-4 M13 15V7 M18 15V4"
+                      /></svg></span
+                  ><span
+                    ><strong>Page tracking</strong
+                    ><small>Aggregate page &amp; action counts</small></span
+                  ><span class="badge" id="overview-tracking-status">Loading</span></a
+                >
+              </section>
+            </div>
+            <div class="overview-grid lower-grid">
+              <section class="panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Recent submissions</h2>
+                    <p>Every conversation starts somewhere.</p>
+                  </div>
+                  <a href="__DASHBOARD_PATH__/#submissions">View all →</a>
+                </div>
+                <div class="table-scroll">
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Contact</th>
+                        <th>Form</th>
+                        <th>Received</th>
+                        <th>Status</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td colspan="4" class="table-empty">
+                          Form collection is not connected yet.<br /><small
+                            >Submissions will appear here once tracking is
+                            available.</small
+                          >
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+              <section class="panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Latest notifications</h2>
+                    <p>Updates from your connected tools.</p>
+                  </div>
+                  <a href="__DASHBOARD_PATH__/#upwork">Open →</a>
+                </div>
+                <div id="overview-notifications" class="compact-list">
+                  <p>Loading notifications…</p>
+                </div>
+              </section>
+            </div>
+          </div>
+          <div data-page="email" hidden>
+            <div class="notice">
+              Mailbox connections are coming soon. The fields below show the
+              planned settings; they do not save credentials or connect to a
+              mailbox.
+            </div>
+            <div class="settings-grid">
+              <section class="panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Incoming email</h2>
+                    <p>Bring messages into your workspace.</p>
+                  </div>
+                  <span class="badge">Coming soon</span>
+                </div>
+                <fieldset disabled class="settings-fields">
+                  <legend class="sr-only">
+                    Incoming mailbox settings (coming soon)
+                  </legend>
+                  <label
+                    >Protocol<select id="incoming-protocol">
+                      <option>IMAP</option>
+                      <option>POP3</option>
+                    </select></label
+                  >
+                  <div class="field-pair">
+                    <label
+                      >Mail server<input
+                        placeholder="imap.example.com" /></label
+                    ><label
+                      >Port<input type="number" placeholder="993"
+                    /></label>
+                  </div>
+                  <label
+                    >Encryption<select>
+                      <option>SSL / TLS</option>
+                      <option>STARTTLS</option>
+                    </select></label
+                  ><label
+                    >Username<input
+                      autocomplete="off"
+                      placeholder="you@example.com" /></label
+                  ><label
+                    >App password<input
+                      type="password"
+                      autocomplete="new-password"
+                      placeholder="Your mailbox app password" /></label
+                  ><button type="button">Connect mailbox</button>
+                </fieldset>
+              </section>
+              <section class="panel">
+                <div class="panel-heading">
+                  <div>
+                    <h2>Outgoing email</h2>
+                    <p>Send notifications through SMTP.</p>
+                  </div>
+                  <span class="badge" id="settings-email-status">Loading</span>
+                </div>
+                <p class="settings-note" id="settings-email-description">
+                  Checking notification configuration…
+                </p>
+                <fieldset disabled class="settings-fields">
+                  <legend class="sr-only">
+                    SMTP settings editor (coming soon)
+                  </legend>
+                  <div class="field-pair">
+                    <label
+                      >SMTP server<input
+                        placeholder="smtp.example.com" /></label
+                    ><label
+                      >Port<input type="number" placeholder="465"
+                    /></label>
+                  </div>
+                  <label
+                    >Encryption<select>
+                      <option>SSL / TLS</option>
+                      <option>STARTTLS</option>
+                    </select></label
+                  ><label
+                    >Username<input
+                      autocomplete="off"
+                      placeholder="you@example.com" /></label
+                  ><label
+                    >App password<input
+                      type="password"
+                      autocomplete="new-password"
+                      placeholder="Your SMTP app password" /></label
+                  ><label
+                    >From address<input
+                      type="email"
+                      placeholder="notifications@example.com" /></label
+                  ><button type="button">Save connection</button>
+                </fieldset>
+              </section>
+            </div>
+          </div>
+          <div data-page="forms" hidden>
+            <section class="panel">
+              <div class="empty-state">
+                <span class="empty-icon"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M6 3h12v18H6z M9 7h6 M9 11h6 M9 15h3" /></svg
+                ></span>
+                <h2>Build better conversations</h2>
+                <p>
+                  Manage your forms, track completions, and choose where
+                  notifications go. Form registration and tracking are planned;
+                  no form data is being collected.
+                </p>
+                <span class="badge">Coming soon</span>
+              </div>
+              <div class="feature-strip">
+                <span>Form inventory</span><span>Completion tracking</span
+                ><span>Email notifications</span>
+              </div>
+            </section>
+          </div>
+          <div data-page="submissions" hidden>
+            <section class="panel">
+              <div class="empty-state">
+                <span class="empty-icon"
+                  ><svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 4h16v16H4z M4 13h5l2 3h2l2-3h5" /></svg
+                ></span>
+                <h2>A home for every submission</h2>
+                <p>
+                  Review messages, filter by form, and keep track of follow-ups.
+                  This inbox will become available when form collection is
+                  connected.
+                </p>
+                <span class="badge">Coming soon</span>
+              </div>
+            </section>
+          </div>
+          <div data-page="analytics" hidden>
+            <section class="panel analytics-panel">
+              <div class="section-heading"><h2>Site activity</h2>
+                <div class="actions"><label>Period <select id="analytics-period"><option value="7">7 days</option><option value="30" selected>30 days</option><option value="90">90 days</option></select></label><button id="analytics-refresh" type="button">Refresh</button></div>
+              </div>
+              <p>Aggregate page and action counts, without visitor profiles. Dates use UTC; totals are retained for 90 days.</p>
+              <p id="analytics-status" role="status">Loading analytics…</p>
+              <div id="analytics-totals" class="analytics-totals"></div>
+            </section>
+            <section class="panel analytics-panel"><h2>Daily activity</h2><div id="analytics-daily" class="analytics-table"></div></section>
+            <section class="panel analytics-panel" id="analytics-explorer" aria-labelledby="analytics-detail-title">
+              <div class="analytics-tabs" aria-label="Analytics breakdowns">
+                <button type="button" data-analytics-kind="pages" aria-pressed="true">Pages</button>
+                <button type="button" data-analytics-kind="clicks" aria-pressed="false">Clicks</button>
+                <button type="button" data-analytics-kind="navigation" aria-pressed="false">Navigation</button>
+                <button type="button" data-analytics-kind="forms" aria-pressed="false">Forms &amp; controls</button>
+              </div>
+              <div class="section-heading"><h2 id="analytics-detail-title" tabindex="-1">Pages</h2><button id="analytics-detail-back" type="button" class="secondary" hidden>Back to breakdown</button></div>
+              <p id="analytics-detail-description">Select a page or control to see its daily counts.</p>
+              <div class="analytics-detail-filters">
+                <label>Page <select id="analytics-detail-page"><option value="">All pages</option></select></label>
+                <label>Date (UTC) <input type="date" id="analytics-detail-date"></label>
+                <label><input type="checkbox" id="analytics-detail-daily"> Group by day</label>
+                <button type="button" id="analytics-detail-clear" class="secondary">Clear filters</button>
+              </div>
+              <p id="analytics-detail-status" role="status" aria-live="polite"></p>
+              <div id="analytics-detail-table" class="analytics-table"></div>
+              <div class="analytics-pagination"><button id="analytics-detail-previous" type="button" class="secondary" disabled>Previous</button><span id="analytics-detail-range"></span><button id="analytics-detail-next" type="button" class="secondary" disabled>Next</button></div>
+              <p class="analytics-detail-note">Dates are daily UTC totals, not individual visit times. Repeated controls share a count unless their recorded destination differs. Form submissions are attempts; confirmed deliveries require a form handler to report success.</p>
+            </section>
+            <section class="panel analytics-panel"><h2>Exclusions</h2>
+              <p>Localhost, loopback addresses and .local hostnames are always excluded. IP rules store keyed hashes, not full addresses. Excluding an IP stops analytics collection; it does not block access to the site.</p>
+              <div id="analytics-exclusions"></div>
+              <form id="analytics-exclusion-form" class="analytics-exclusion-form" autocomplete="off">
+                <label>Label <input name="label" required maxlength="60" placeholder="Home office"></label>
+                <label>IP address <input name="ip" required maxlength="45" placeholder="IPv4 or IPv6" autocomplete="off" spellcheck="false"></label>
+                <button type="submit">Exclude IP</button>
+              </form>
+              <label><input id="analytics-browser-exclusion" type="checkbox"> Exclude this browser on this site</label>
+              <p>This preference is saved only in this browser. Do Not Track and Global Privacy Control are also respected.</p>
+            </section>
+          </div>
+          <div data-page="upwork" hidden class="upwork-page">
+            <section aria-labelledby="connection-title">
+              <div class="section-heading">
+                <h2 id="connection-title">Connections</h2>
+                <span id="connection-status">Loading…</span>
+              </div>
+              <div class="columns">
+                <div>
+                  <h3>Upwork</h3>
+                  <p id="upwork-status">Checking connection…</p>
+                  <p>Register this callback URL:</p>
+                  <code id="callback"
+                    >https://www.tunca.site/api/upwork/callback</code
+                  >
+                  <div class="actions">
+                    <button id="connect" type="button" disabled>
+                      Connect Upwork</button
+                    ><button
+                      id="disconnect"
+                      type="button"
+                      class="secondary"
+                      hidden
+                    >
+                      Disconnect
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <h3>Email alerts</h3>
+                  <p id="email-status">Checking email configuration…</p>
+                  <p>
+                    New matches also appear below. The first successful check
+                    establishes a baseline; later matches generate alerts.
+                  </p>
+                </div>
+              </div>
+            </section>
+            <section aria-labelledby="search-title">
+              <div class="section-heading">
+                <h2 id="search-title">Saved searches</h2>
+                <button id="check" class="secondary" type="button" disabled>
+                  Check due searches
+                </button>
+              </div>
+              <p>
+                Searches start paused. Enable them when ready. Checks read
+                Upwork’s latest returned results; they are not an exhaustive job
+                archive.
+              </p>
+              <form id="search-form" class="search-form">
+                <label
+                  >Name<input
+                    name="label"
+                    required
+                    maxlength="80"
+                    placeholder="Python and AI projects"
+                /></label>
+                <label
+                  >Search expression<input
+                    name="expression"
+                    required
+                    maxlength="500"
+                    placeholder="Python AND automation"
+                /></label>
+                <label
+                  >Check every<select name="interval">
+                    <option value="30">30 minutes</option>
+                    <option value="60" selected>1 hour</option>
+                    <option value="180">3 hours</option>
+                    <option value="1440">24 hours</option>
+                  </select></label
+                >
+                <button type="submit">Save search</button>
+              </form>
+              <div id="searches" class="list">
+                <p>No saved searches yet.</p>
+              </div>
+            </section>
+            <div class="columns content-columns">
+              <section aria-labelledby="alerts-title">
+                <div class="section-heading">
+                  <h2 id="alerts-title">
+                    Notifications <span id="unread"></span>
+                  </h2>
+                  <button id="read" type="button" class="secondary">
+                    Mark all read
+                  </button>
+                </div>
+                <div id="notifications" class="list">
+                  <p>No notifications yet.</p>
+                </div>
+              </section>
+              <section aria-labelledby="jobs-title">
+                <div class="section-heading">
+                  <h2 id="jobs-title">Recent matches</h2>
+                </div>
+                <div id="jobs" class="list">
+                  <p>
+                    Connect Upwork and enable a search to see matching jobs.
+                  </p>
+                </div>
+              </section>
+            </div>
+            <section aria-labelledby="portfolio-title">
+              <div class="section-heading">
+                <h2 id="portfolio-title">Portfolio drafts</h2>
+                <span>From your existing cases</span>
+              </div>
+              <p>
+                Prepare and save copy here. Publishing to Upwork and profile
+                editing are not enabled; API support and permissions still need
+                verification.
+              </p>
+              <form id="draft-form">
+                <label
+                  >Project<select id="case-select" name="slug">
+                    <option value="">Choose a project</option>
+                  </select></label
+                >
+                <label
+                  >Portfolio copy<textarea
+                    id="draft"
+                    name="text"
+                    rows="10"
+                    maxlength="8000"
+                    placeholder="Choose a project to prepare its draft."
+                  ></textarea>
+                </label>
+                <div class="actions">
+                  <button type="submit">Save draft</button
+                  ><button id="copy" type="button" class="secondary">
+                    Copy draft</button
+                  ><a id="case-link" hidden>Open case study</a>
+                </div>
+              </form>
+            </section>
+          </div>
+          <div data-page="settings" hidden>
+            <section class="panel">
+              <div class="panel-heading">
+                <div>
+                  <h2>Workspace preferences</h2>
+                  <p>A workspace that feels like yours.</p>
+                </div>
+              </div>
+              <div class="preference-row">
+                <div>
+                  <h3>Appearance</h3>
+                  <p>Choose a theme or follow your system preference.</p>
+                </div>
+                <div class="segmented" role="group" aria-label="Appearance">
+                  <button data-theme-choice="system" aria-pressed="true">
+                    System</button
+                  ><button data-theme-choice="light" aria-pressed="false">
+                    Light</button
+                  ><button data-theme-choice="dark" aria-pressed="false">
+                    Dark
+                  </button>
+                </div>
+              </div>
+              <div class="preference-row">
+                <div>
+                  <h3>Private access</h3>
+                  <p>
+                    Your workspace address and admin credentials are managed
+                    through the environment settings.
+                  </p>
+                </div>
+                <span class="badge">Protected</span>
+              </div>
+            </section>
+          </div>
+          <footer class="workspace-footer">
+            <span>Tunca workspace</span><span>Made for a clearer day.</span>
+          </footer>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

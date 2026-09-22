@@ -1,0 +1,30 @@
+{
+  "name": "tunca-html",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "dev": "node scripts/prepare-tracking.mjs && vite",
+    "build": "pnpm pardus:build && pnpm simple:build && node scripts/validate-reference-assets.mjs && node scripts/prepare-tracking.mjs && vite build",
+    "preview": "vite preview",
+    "reference:validate": "node scripts/validate-reference-assets.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "pardus:build": "pnpm --dir pardus build && node scripts/export-pardus.mjs",
+    "simple:build": "pnpm --dir simple build && node scripts/export-pardus.mjs simple"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2",
+    "sirv": "^3.0.2",
+    "vite": "^8.0.8",
+    "vite-plugin-ejs": "^1.7.0"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  }
+}

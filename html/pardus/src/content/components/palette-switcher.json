@@ -1,0 +1,53 @@
+{
+  "id": "palette-switcher",
+  "locales": {
+    "en": {
+      "legend": "Color theme",
+      "usePalette": "Use {palette} palette",
+      "activePalette": "{palette} palette active",
+      "palettes": {
+        "night": "Night",
+        "atelier": "Atelier",
+        "paper": "Paper",
+        "amber": "Amber",
+        "slate": "Slate"
+      }
+    },
+    "uk": {
+      "legend": "Колірна тема",
+      "usePalette": "Увімкнути палітру «{palette}»",
+      "activePalette": "Активна палітра: {palette}",
+      "palettes": {
+        "night": "Ніч",
+        "atelier": "Ательє",
+        "paper": "Папір",
+        "amber": "Бурштин",
+        "slate": "Сланець"
+      }
+    },
+    "tr": {
+      "legend": "Renk teması",
+      "usePalette": "{palette} paletini kullan",
+      "activePalette": "Etkin palet: {palette}",
+      "palettes": {
+        "night": "Gece",
+        "atelier": "Atölye",
+        "paper": "Kâğıt",
+        "amber": "Kehribar",
+        "slate": "Arduvaz"
+      }
+    },
+    "uk-ru": {
+      "legend": "Цветовая тема",
+      "usePalette": "Включить палитру «{palette}»",
+      "activePalette": "Активная палитра: {palette}",
+      "palettes": {
+        "night": "Ночь",
+        "atelier": "Ателье",
+        "paper": "Бумага",
+        "amber": "Янтарь",
+        "slate": "Сланец"
+      }
+    }
+  }
+}

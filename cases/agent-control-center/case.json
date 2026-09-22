@@ -1,0 +1,107 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "agent-control-center",
+  "slug": "agent-control-center",
+  "order": 180,
+  "published": true,
+  "categoryIds": [
+    "ai"
+  ],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": [
+    "primary",
+    "system",
+    "proof"
+  ],
+  "nonTranslatableFacts": [
+    "system"
+  ],
+  "locales": {
+    "en": {
+      "tag": "AI operations",
+      "title": "Agent Control Center",
+      "summary": "A local administration dashboard for agent activity logs, project settings, and global LLM CLI configuration across development workspaces.",
+      "imageAlt": "Placeholder image for Agent Control Center",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Next.js + TypeScript + Local APIs"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Centralized agent operations"
+        }
+      }
+    },
+    "uk": {
+      "tag": "AI-операції",
+      "title": "Agent Control Center",
+      "summary": "Локальна адміністративна панель для журналів активності агентів, налаштувань проєктів і глобальної конфігурації LLM CLI у робочих середовищах розробки.",
+      "imageAlt": "Зображення-заповнювач для Agent Control Center",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Next.js + TypeScript + Local APIs"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Централізоване керування агентами"
+        }
+      }
+    },
+    "tr": {
+      "tag": "AI operasyonları",
+      "title": "Agent Control Center",
+      "summary": "Geliştirme çalışma alanlarındaki ajan etkinlik günlükleri, proje ayarları ve global LLM CLI yapılandırması için yerel yönetim paneli.",
+      "imageAlt": "Yer tutucu görsel: Agent Control Center",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Next.js + TypeScript + Local APIs"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Merkezi yapay zekâ ajan operasyonları"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "AI-операции",
+      "title": "Agent Control Center",
+      "summary": "Локальная административная панель для журналов активности агентов, настроек проектов и глобальной конфигурации LLM CLI в рабочих средах разработки.",
+      "imageAlt": "Изображение-заполнитель для Agent Control Center",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Next.js + TypeScript + Local APIs"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Централизованное управление агентами"
+        }
+      }
+    }
+  },
+  "archived": true
+}

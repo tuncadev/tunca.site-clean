@@ -1,0 +1,69 @@
+<div class="sky-scene" aria-hidden="true">
+  <div class="sky-light"></div><div class="sky-arc sky-arc--one"></div><div class="sky-arc sky-arc--two"></div>
+  <% if (variant !== 'atmosphere') { %>
+    <img class="pardus-watermark" src="./assets/images/pardus-logo.webp" alt="" width="500" height="500" />
+  <% } %>
+</div>
+<header class="opening-header">
+  <% if (variant === 'atmosphere') { %>
+    <a data-track="selector.opening-scene.link-1" class="identity identity--logo" href="./index.html" aria-label="Ozgur Murat Tunca — opening page">
+      <img class="identity-logo identity-logo--light" src="./assets/images/tunca-tech-logo.webp" alt="Tunca Tech — Technology Solutions" width="1774" height="887" />
+      <img class="identity-logo identity-logo--dark" src="./assets/images/tunca-tech-light-logo.webp" alt="Tunca Tech — Technology Solutions" width="1774" height="887" />
+    </a>
+  <% } else { %>
+  <a data-track="selector.opening-scene.link-2" class="identity" href="./index.html" aria-label="Ozgur Murat Tunca — opening page"><span class="identity-name">Ozgur Murat Tunca<span class="identity-dot">.</span></span><span class="identity-caption">DEVELOPER & SYSTEMS BUILDER</span></a>
+  <% } %>
+  <span class="header-note">A little curiosity goes a long way.</span>
+</header>
+<main class="opening-main">
+  <% if (variant === 'horizon') { %>
+    <div class="horizon-note" aria-hidden="true"><span class="scene-eyebrow">A MIND FOR SYSTEMS.</span><p>A little different.<br />By design.</p><span>Human curiosity. Thoughtful engineering.</span></div>
+  <% } %>
+  <section class="arrival" aria-labelledby="arrival-title" data-arrival hidden>
+    <p class="scene-eyebrow">GOOD TO HAVE YOU HERE</p><h1 id="arrival-title" tabindex="-1">Hello. I’m Ozgur Murat Tunca.</h1>
+    <p class="arrival-description" data-selection-message></p>
+    <p class="arrival-note">This is the opening-page preview.</p>
+    <button data-track="selector.opening-scene.button-1" class="reopen-choice" type="button" data-reopen>Choose your experience <span aria-hidden="true">↗</span></button>
+  </section>
+  <dialog class="welcome-dialog" aria-labelledby="welcome-title" aria-describedby="welcome-description" data-welcome>
+    <div class="welcome-panel">
+      <% if (variant === 'atmosphere') { %>
+        <img class="welcome-watermark" src="./assets/images/pardus-logo.webp" alt="" aria-hidden="true" width="500" height="500" />
+      <% } %>
+      <div class="welcome-topline">
+        <span class="welcome-kicker"><span class="welcome-dot" aria-hidden="true"></span> WELCOME TO MY CORNER OF THE WEB</span>
+        <% if (variant === 'atmosphere') { %>
+          <div class="opening-theme-controls" role="group" aria-label="Page theme">
+            <button data-track="selector.opening-scene.button-2" class="opening-theme-button" type="button" data-opening-theme="light" aria-label="Light theme" aria-pressed="true" title="Light theme">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+            </button>
+            <button data-track="selector.opening-scene.button-3" class="opening-theme-button" type="button" data-opening-theme="dark" aria-label="Dark theme" aria-pressed="false" title="Dark theme">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13Z"/></svg>
+            </button>
+          </div>
+        <% } else { %>
+          <span class="welcome-coordinate" aria-hidden="true">OT / <%= number %></span>
+        <% } %>
+      </div>
+      <div class="welcome-content">
+        <div class="welcome-copy"><p class="welcome-eyebrow"><%= variant === 'afterglow' ? 'SAME PERSON. TWO PERSPECTIVES.' : 'BEFORE WE BEGIN' %></p>
+          <h1 id="welcome-title"><% if (variant === 'horizon') { %>Your visit.<br /><em>Your rules.</em><% } else if (variant === 'afterglow') { %>How curious<br />are you?<% } else { %>Make yourself<br /><em>at home.</em><% } %></h1>
+          <p id="welcome-description">A straight path to the work, or a little room for discovery. How would you like to explore?</p>
+        </div>
+        <div class="experience-options">
+          <button data-track="selector.opening-scene.button-4" data-track-target="/simple/" class="experience-option experience-option--simple" type="button" data-experience="simple">
+            <span class="option-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M6 9h20M6 16h14M6 23h18" stroke="currentColor" stroke-width="1.5" /></svg></span>
+            <span class="option-copy"><strong>Let’s keep things simple</strong><span>The work. The essentials. No detours.</span></span><span class="option-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button data-track="selector.opening-scene.button-5" data-track-target="/pardus/en/" class="experience-option experience-option--surprise" type="button" data-experience="surprise">
+            <span class="option-symbol" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="m16 3 3.5 9.5L29 16l-9.5 3.5L16 29l-3.5-9.5L3 16l9.5-3.5L16 3Z" stroke="currentColor" stroke-width="1.5"/><path d="m26 3 .8 2.2L29 6l-2.2.8L26 9l-.8-2.2L23 6l2.2-.8L26 3Z" fill="currentColor"/></svg></span>
+            <span class="option-copy"><strong>Surprise me</strong><span>A different way to get to know me.</span></span><span class="option-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </div>
+      <footer class="welcome-footer"><span>Two ways in. Same curious mind.</span><% if (variant !== 'atmosphere') { %><%- include('opening-variants.html', { variant }) %><% } %></footer>
+    </div>
+  </dialog>
+  <noscript><section class="no-script-message"><h1>Choose your experience</h1><p>Enable JavaScript to try the two opening-page options.</p><% if (variant !== 'atmosphere') { %><%- include('opening-variants.html', { variant }) %><% } %></section></noscript>
+</main>
+<footer class="opening-footer"><span>INDEPENDENT THINKING. CONNECTED SYSTEMS.</span><span>ODESA, UKRAINE <span class="footer-plus" aria-hidden="true">+</span> WORKING WORLDWIDE</span></footer>

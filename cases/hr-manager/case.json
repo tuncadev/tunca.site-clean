@@ -1,0 +1,98 @@
+{
+  "featured": 0,
+  "featured-secondary": 1,
+  "id": "hr-manager",
+  "slug": "hr-manager",
+  "order": 110,
+  "published": true,
+  "categoryIds": ["ai"],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "AI recruitment",
+      "title": "HR Manager",
+      "summary": "An AI-assisted CV analysis application that compares applicant documents with job vacancies and produces role-specific suitability feedback.",
+      "imageAlt": "Placeholder image for HR Manager",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Python + Streamlit + CrewAI"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "AI-assisted candidate evaluation"
+        }
+      }
+    },
+    "uk": {
+      "tag": "AI-рекрутинг",
+      "title": "HR Manager",
+      "summary": "Застосунок для AI-аналізу резюме, що порівнює документи кандидатів із вакансіями та формує релевантний відгук щодо відповідності ролі.",
+      "imageAlt": "Зображення-заповнювач для HR Manager",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Python + Streamlit + CrewAI"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Оцінювання кандидатів за допомогою ШІ"
+        }
+      }
+    },
+    "tr": {
+      "tag": "AI işe alım",
+      "title": "HR Manager",
+      "summary": "Aday belgelerini iş ilanlarıyla karşılaştıran ve role özel uygunluk geri bildirimi üreten AI destekli CV analiz uygulaması.",
+      "imageAlt": "Yer tutucu görsel: HR Manager",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Python + Streamlit + CrewAI"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Yapay zekâ destekli aday değerlendirme"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "AI-рекрутинг",
+      "title": "HR Manager",
+      "summary": "Приложение для AI-анализа резюме, сравнивающее документы кандидатов с вакансиями и формирующее релевантную обратную связь о соответствии роли.",
+      "imageAlt": "Изображение-заполнитель для HR Manager",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Python + Streamlit + CrewAI"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Оценка кандидатов с помощью ИИ"
+        }
+      }
+    }
+  }
+}

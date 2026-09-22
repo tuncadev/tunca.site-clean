@@ -1,0 +1,107 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "sitepeeker",
+  "slug": "sitepeeker",
+  "order": 330,
+  "published": true,
+  "categoryIds": [
+    "web"
+  ],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": [
+    "primary",
+    "system",
+    "proof"
+  ],
+  "nonTranslatableFacts": [
+    "system"
+  ],
+  "locales": {
+    "en": {
+      "tag": "Site research tool",
+      "title": "SitePeeker",
+      "summary": "A WordPress REST inspection utility that exports site metadata, post types, taxonomies, terms, content, media, and endpoint schemas into Markdown research files.",
+      "imageAlt": "Placeholder image for SitePeeker",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Python + WordPress REST API"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Automated WordPress content discovery"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Інструмент дослідження",
+      "title": "SitePeeker",
+      "summary": "Утиліта інспекції WordPress REST, що експортує метадані сайту, типи записів, таксономії, терміни, контент, медіа та схеми endpoint-ів у Markdown-файли.",
+      "imageAlt": "Зображення-заповнювач для SitePeeker",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Python + WordPress REST API"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Автоматизоване дослідження WordPress-контенту"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Site araştırma aracı",
+      "title": "SitePeeker",
+      "summary": "Site meta verileri, yazı türleri, taksonomiler, terimler, içerik, medya ve endpoint şemalarını Markdown araştırma dosyalarına aktaran WordPress REST inceleme aracı.",
+      "imageAlt": "Yer tutucu görsel: SitePeeker",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Python + WordPress REST API"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Otomatik WordPress içerik keşfi"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Инструмент исследования",
+      "title": "SitePeeker",
+      "summary": "Утилита инспекции WordPress REST, экспортирующая метаданные сайта, типы записей, таксономии, термины, контент, медиа и схемы endpoint-ов в Markdown-файлы.",
+      "imageAlt": "Изображение-заполнитель для SitePeeker",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Dev Lead"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Python + WordPress REST API"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Автоматизированное исследование WordPress-контента"
+        }
+      }
+    }
+  },
+  "archived": true
+}

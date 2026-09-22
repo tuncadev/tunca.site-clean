@@ -1,0 +1,50 @@
+{
+  "id": "approach",
+  "route": "/approach",
+  "locales": {
+    "en": {
+      "metadata": {
+        "title": "Approach",
+        "description": "A transparent delivery process from problem framing and architecture through implementation, quality assurance, and handover."
+      },
+      "content": {
+        "kicker": "How the work moves",
+        "title": "Approach",
+        "description": "A clear process for reducing uncertainty, making sound technical decisions, and leaving systems easier to operate."
+      }
+    },
+    "uk": {
+      "metadata": {
+        "title": "Підхід",
+        "description": "Прозорий процес реалізації: від формулювання задачі й архітектури до розробки, перевірки якості та передачі системи."
+      },
+      "content": {
+        "kicker": "Як рухається робота",
+        "title": "Підхід",
+        "description": "Зрозумілий процес, що зменшує невизначеність, підтримує обґрунтовані технічні рішення та залишає системи простішими в експлуатації."
+      }
+    },
+    "tr": {
+      "metadata": {
+        "title": "Yaklaşım",
+        "description": "Problemin çerçevelenmesi ve mimariden uygulama, kalite güvencesi ve devre kadar uzanan şeffaf teslimat süreci."
+      },
+      "content": {
+        "kicker": "Çalışma nasıl ilerler",
+        "title": "Yaklaşım",
+        "description": "Belirsizliği azaltan, sağlam teknik kararları destekleyen ve işletmesi daha kolay sistemler bırakan açık bir süreç."
+      }
+    },
+    "uk-ru": {
+      "metadata": {
+        "title": "Подход",
+        "description": "Прозрачный процесс реализации: от формулировки задачи и архитектуры до разработки, проверки качества и передачи системы."
+      },
+      "content": {
+        "kicker": "Как движется работа",
+        "title": "Подход",
+        "description": "Понятный процесс, который снижает неопределённость, поддерживает обоснованные технические решения и оставляет системы более простыми в эксплуатации."
+      }
+    }
+  }
+}

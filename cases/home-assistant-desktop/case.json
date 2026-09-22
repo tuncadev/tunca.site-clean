@@ -1,0 +1,98 @@
+{
+  "featured": 0,
+  "featured-secondary": 0,
+  "id": "home-assistant-desktop",
+  "slug": "home-assistant-desktop",
+  "order": 320,
+  "published": true,
+  "categoryIds": ["web"],
+  "image": {
+    "file": "placeholder.png",
+    "width": 1440,
+    "height": 900
+  },
+  "factOrder": ["primary", "system", "proof"],
+  "nonTranslatableFacts": ["system"],
+  "locales": {
+    "en": {
+      "tag": "Desktop integration",
+      "title": "Home Assistant Desktop",
+      "summary": "A Linux desktop wrapper for a local Home Assistant instance with system-tray controls for show, hide, reload, browser access, and quit.",
+      "imageAlt": "Placeholder image for Home Assistant Desktop",
+      "facts": {
+        "primary": {
+          "label": "Role",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Stack",
+          "value": "Electron + Node.js + Linux"
+        },
+        "proof": {
+          "label": "Focus",
+          "value": "Native Linux desktop integration"
+        }
+      }
+    },
+    "uk": {
+      "tag": "Desktop-інтеграція",
+      "title": "Home Assistant Desktop",
+      "summary": "Linux desktop wrapper для локального Home Assistant із керуванням через системний трей: показати, приховати, перезавантажити, відкрити у браузері та вийти.",
+      "imageAlt": "Зображення-заповнювач для Home Assistant Desktop",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Electron + Node.js + Linux"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Нативна інтеграція з Linux"
+        }
+      }
+    },
+    "tr": {
+      "tag": "Masaüstü entegrasyonu",
+      "title": "Home Assistant Desktop",
+      "summary": "Yerel Home Assistant örneği için gösterme, gizleme, yenileme, tarayıcıda açma ve çıkış sistem tepsisi kontrolleri sunan Linux masaüstü sarmalayıcısı.",
+      "imageAlt": "Yer tutucu görsel: Home Assistant Desktop",
+      "facts": {
+        "primary": {
+          "label": "Rol",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Teknoloji",
+          "value": "Electron + Node.js + Linux"
+        },
+        "proof": {
+          "label": "Odak",
+          "value": "Yerel Linux masaüstü entegrasyonu"
+        }
+      }
+    },
+    "uk-ru": {
+      "tag": "Desktop-интеграция",
+      "title": "Home Assistant Desktop",
+      "summary": "Linux desktop wrapper для локального Home Assistant с управлением через системный трей: показать, скрыть, перезагрузить, открыть в браузере и выйти.",
+      "imageAlt": "Изображение-заполнитель для Home Assistant Desktop",
+      "facts": {
+        "primary": {
+          "label": "Роль",
+          "value": "Full-stack Developer"
+        },
+        "system": {
+          "label": "Стек",
+          "value": "Electron + Node.js + Linux"
+        },
+        "proof": {
+          "label": "Фокус",
+          "value": "Нативная интеграция с Linux"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,109 @@
+/* 02 — Horizon: an asymmetrical invitation, with an open field to its left. */
+.opening--horizon .sky-scene { background: radial-gradient(ellipse at 6% 110%, var(--sky-100) 0%, #a8d8eb 27%, transparent 65%), linear-gradient(120deg, #70b2d2, var(--sky-700) 84%); }
+.opening--horizon .pardus-watermark { width: min(64vw, 850px); left: 26%; top: 42%; opacity: .12; transform: translate(-50%, -50%) rotate(-9deg); }
+.opening--horizon .welcome-dialog { width: 490px; margin-left: auto; margin-right: max(5.5vw, calc((100vw - 1380px) / 2)); border-radius: 3px; box-shadow: 18px 22px 0 #d6edf524, 0 35px 100px #00365330; }
+.opening--horizon .welcome-panel { background: #f4f7f4; }
+.opening--horizon .welcome-topline { padding: 24px 34px; }
+.opening--horizon .welcome-content { padding: 38px 36px 30px; }
+.opening--horizon .welcome-copy { text-align: left; }
+.opening--horizon .welcome-copy h1 { font-size: 59px; }
+.opening--horizon .welcome-copy > p:last-child { margin-left: 0; max-width: 320px; }
+.opening--horizon .experience-options { grid-template-columns: 1fr; gap: 0; margin-top: 28px; }
+.opening--horizon .experience-option { display: grid; grid-template-columns: 30px 1fr; gap: 20px; align-items: center; padding: 24px 35px 24px 0; border-radius: 0; border: 0; border-top: 1px solid #193d5128; background: transparent; color: var(--opening-ink); }
+.opening--horizon .experience-option:last-child { border-bottom: 1px solid #193d5128; }
+.opening--horizon .experience-option:hover { transform: translateX(4px); background: transparent; }
+.opening--horizon .option-symbol { margin: 0; }
+.opening--horizon .option-arrow { right: 6px; top: 26px; }
+.opening--horizon .option-copy strong { font-size: 15px; }
+.opening--horizon .welcome-footer { padding-inline: 34px; }
+.horizon-note { position: absolute; left: 7vw; bottom: 19vh; color: #123c54; }
+.horizon-note > p { font-size: clamp(34px, 4.4vw, 65px); line-height: 1.12; letter-spacing: -2px; font-weight: 400; margin: 24px 0; }
+.horizon-note > span:last-child { font-size: 12px; }
+.opening--horizon .header-note { color: #e0f2fe; }
+.opening--horizon .opening-footer { color: #173e54; }
+.opening--horizon .opening-footer > span:last-child { color: #e0f2fe; }
+.opening--horizon:has([data-arrival]:not([hidden])) .horizon-note { display: none; }
+/* 03 — Afterglow: a dark, wide popup floating over a bright blue horizon. */
+.opening--afterglow .sky-scene { background: radial-gradient(ellipse at 50% 105%, var(--sky-100) 0%, #b3def0 28%, transparent 62%), linear-gradient(180deg, var(--sky-700), #459abd 65%, #cce8f7); }
+.opening--afterglow .pardus-watermark { width: min(68vw, 830px); top: 46%; opacity: .13; }
+.opening--afterglow .sky-arc { display: block; position: absolute; width: 130vw; height: 130vw; min-width: 1100px; min-height: 1100px; border: 1px solid #e0f2fe38; left: 50%; top: 72%; transform: translate(-50%, -50%); border-radius: 50%; }
+.opening--afterglow .sky-arc--two { width: 108vw; height: 108vw; min-width: 900px; min-height: 900px; }
+.opening--afterglow .welcome-dialog { width: min(960px, calc(100% - 64px)); border-radius: 14px; color: #eff8fc; box-shadow: 0 35px 95px #002b4940; }
+.opening--afterglow .welcome-panel { background: #0c3248; }
+.opening--afterglow .welcome-topline { border-color: #d0edff15; padding: 25px 38px; }
+.opening--afterglow .welcome-coordinate { color: #b1cad6; }
+.opening--afterglow .welcome-dot { background: #9bdaf2; }
+.opening--afterglow .welcome-content { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: center; padding: 48px 44px; }
+.opening--afterglow .welcome-copy { text-align: left; }
+.opening--afterglow .welcome-copy h1 { font-size: clamp(40px, 4.8vw, 59px); letter-spacing: -2px; }
+.opening--afterglow .welcome-eyebrow { color: #a3c9dd; font-size: 8px; }
+.opening--afterglow .welcome-copy > p:last-child { color: #b3cbd8; font-size: 12px; max-width: 275px; margin-left: 0; }
+.opening--afterglow .experience-options { grid-template-columns: 1fr; margin: 0; gap: 14px; }
+.opening--afterglow .experience-option { display: grid; grid-template-columns: 28px 1fr; gap: 17px; align-items: center; padding: 29px 36px 29px 23px; color: #e0f2fe; background: #ffffff06; border-color: #bfdeef33; border-radius: 6px; }
+.opening--afterglow .option-symbol { margin: 0; }
+.opening--afterglow .option-arrow { right: 17px; top: 26px; }
+.opening--afterglow .experience-option--surprise { background: #d9eef8; border-color: #d9eef8; color: #173e54; }
+.opening--afterglow .experience-option:hover { background: #ffffff12; }
+.opening--afterglow .experience-option--surprise:hover { background: #f0f9ff; }
+.opening--afterglow .welcome-footer { border-color: #d0edff15; padding-inline: 38px; }
+.opening--afterglow .welcome-footer > span { color: #a3bccb; }
+.opening--afterglow .variant-nav a[aria-current] { background: #d9eef8; color: #123a50; }
+@media (max-width: 1024px) {
+  .opening--horizon .welcome-dialog { width: 440px; margin-right: 4vw; }
+  .horizon-note { left: 5vw; }
+  .horizon-note > p { font-size: 40px; }
+  .opening--afterglow .welcome-content { gap: 28px; padding: 38px 32px; }
+}
+@media (max-width: 768px) {
+  .opening--horizon .welcome-dialog { width: min(490px, calc(100% - 40px)); margin: auto; }
+  .horizon-note { display: none; }
+  .opening--horizon .pardus-watermark { width: 120vw; left: 25%; }
+  .opening--horizon .welcome-copy h1 { font-size: 49px; }
+  .opening--afterglow .welcome-dialog { width: min(530px, calc(100% - 32px)); }
+  .opening--afterglow .welcome-content { grid-template-columns: 1fr; gap: 28px; }
+  .opening--afterglow .welcome-copy { text-align: center; }
+  .opening--afterglow .welcome-copy > p:last-child { margin-inline: auto; }
+  .opening--afterglow .welcome-copy h1 { font-size: 43px; }
+}
+@media (max-width: 480px) {
+  .opening--horizon .welcome-topline, .opening--horizon .welcome-footer { padding-inline: 24px; }
+  .opening--horizon .welcome-content { padding: 27px 24px 22px; }
+  .opening--horizon .welcome-copy h1 { font-size: 45px; }
+  .opening--horizon .experience-option { padding-block: 19px; gap: 12px; }
+  .opening--horizon .option-copy strong { font-size: 13px; }
+  .opening--afterglow .welcome-topline { padding: 21px; }
+  .opening--afterglow .welcome-content { padding: 28px 21px; gap: 24px; }
+  .opening--afterglow .welcome-eyebrow { font-size: 7px; }
+  .opening--afterglow .experience-option { padding: 22px 29px 22px 17px; gap: 13px; }
+  .opening--afterglow .welcome-footer { padding-inline: 21px; }
+  .opening--afterglow .pardus-watermark { width: 145vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .opening--horizon .experience-option:hover { transform: none; }
+}
+
+/* Optional silver background. Remove opening--silver to restore the original sky. */
+.opening--silver .sky-scene {
+  background:
+    radial-gradient(
+      circle at 50% 10%,
+      rgba(255,255,255,0.95) 0%,
+      rgba(255,255,255,0) 55%
+    ),
+    linear-gradient(
+      180deg,
+      #e3e6eb 0%,
+      #d6d9de 55%,
+      #c1c6cc 100%
+    );
+}
+.opening--silver .sky-light { display: none; }
+.opening--silver .opening-header { color: var(--opening-ink); }
+.opening--silver .identity-dot { color: var(--sky-700); }
+
+/* Keep the transparent logo centered within the header slot. */
+.opening--silver .identity--logo { position: relative; width: 220px; height: 76px; overflow: hidden; flex-shrink: 0; }
+.opening--silver .identity-logo { position: absolute; width: 100%; max-width: none; height: auto; left: 0; top: 50%; transform: translateY(-50%); }
+@media (max-width: 480px) {
+  .opening--silver .identity--logo { width: 180px; height: 64px; }
+}

@@ -1,0 +1,10 @@
+import { cp, mkdir, rm } from 'node:fs/promises';
+import { resolve } from 'node:path';
+const root = resolve(import.meta.dirname, '..');
+const name = process.argv[2] || 'pardus';
+if (!['pardus', 'simple'].includes(name)) throw new Error('Unknown static experience');
+const destination = resolve(root, 'static', name);
+await mkdir(resolve(root, 'static'), { recursive: true });
+await rm(destination, { recursive: true, force: true });
+await cp(resolve(root, name, 'out'), destination, { recursive: true });
+console.log(`${name} exported to static/${name}.`);

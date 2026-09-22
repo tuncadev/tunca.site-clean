@@ -1,0 +1,65 @@
+{
+  "id": "workspace-navigation",
+  "data": {
+    "items": [
+      { "pageId": "home", "icon": "⌂" },
+      { "pageId": "work", "icon": "▣" },
+      { "pageId": "capabilities", "icon": "⌘" },
+      { "pageId": "approach", "icon": "↳" },
+      { "pageId": "independent-work", "icon": "◇" },
+      { "pageId": "insights", "icon": "¶" },
+      { "pageId": "about", "icon": "ⓘ" },
+      { "pageId": "contact", "icon": "@" }
+    ]
+  },
+  "locales": {
+    "en": {
+      "labels": {
+        "home": "Who am I?",
+        "work": "Projects",
+        "capabilities": "Capabilities",
+        "approach": "Approach",
+        "independent-work": "Independent Work",
+        "insights": "Insights",
+        "about": "About",
+        "contact": "Contact"
+      }
+    },
+    "uk": {
+      "labels": {
+        "home": "Про мене",
+        "work": "Проєкти",
+        "capabilities": "Компетенції",
+        "approach": "Підхід",
+        "independent-work": "Незалежні проєкти",
+        "insights": "Матеріали",
+        "about": "Докладніше",
+        "contact": "Контакти"
+      }
+    },
+    "tr": {
+      "labels": {
+        "home": "Ben Kimim?",
+        "work": "Projeler",
+        "capabilities": "Yetkinlikler",
+        "approach": "Yaklaşım",
+        "independent-work": "Bağımsız Çalışmalar",
+        "insights": "İçgörüler",
+        "about": "Hakkımda",
+        "contact": "İletişim"
+      }
+    },
+    "uk-ru": {
+      "labels": {
+        "home": "Обо мне",
+        "work": "Проекты",
+        "capabilities": "Компетенции",
+        "approach": "Подход",
+        "independent-work": "Независимые проекты",
+        "insights": "Материалы",
+        "about": "Подробнее",
+        "contact": "Контакты"
+      }
+    }
+  }
+}
