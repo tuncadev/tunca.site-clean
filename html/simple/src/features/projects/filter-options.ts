@@ -1,10 +1,11 @@
-import { capabilities, contexts } from "../../data/project-taxonomy.ts";
+import { contexts } from "../../data/project-taxonomy.ts";
+import { primaryFilters } from "./presentation.ts";
 import type { Project } from "./types.ts";
 export interface FilterOption { value: string; label: string }
 export function filterOptions(projects: Project[]) {
-  const capabilityIds = new Set(projects.flatMap((project) => project.capabilityIds));
+  const categoryIds = new Set(projects.flatMap((project) => project.categories));
   return {
-    capabilities: [...capabilityIds].map((id) => ({ value: id, label: capabilities[id] ?? id })).sort((a, b) => a.label.localeCompare(b.label)),
+    capabilities: primaryFilters.filter((item) => categoryIds.has(item.value)),
     contexts: [...new Set(projects.flatMap((project) => project.context ? [project.context] : []))].map((id) => ({ value: id, label: contexts[id] })) as FilterOption[],
   };
 }

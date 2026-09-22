@@ -40,7 +40,7 @@ export function ProjectFilters({ query, options, active }: { query: ProjectQuery
       <details className="more-filters" open={!!query.context || query.lang !== "en" || (!!query.capability && !primaryFilters.some((item) => item.value === query.capability))}>
         <summary data-track="simple.project-filters.summary-1">Refine <span>Work type, context & language</span><b aria-hidden="true">+</b></summary>
         <div className="additional-filters">
-          <SelectFilter name="capability" label="Capabilities" value={query.capability} options={[...primaryFilters.filter((item) => item.value && !options.capabilities.some((option) => option.value === item.value)), ...options.capabilities]} />
+          <SelectFilter name="capability" label="Work types" value={query.capability} options={options.capabilities} />
           <SelectFilter name="context" label="Contexts" value={query.context} options={[...options.contexts, { value: "unspecified", label: "Not yet specified" }]} />
           <SelectFilter name="lang" label="Content language" value={query.lang} options={[{ value: "en", label: "English" }, { value: "uk", label: "Українська" }, { value: "tr", label: "Türkçe" }, { value: "uk-ru", label: "Русский" }]} />
         </div>
