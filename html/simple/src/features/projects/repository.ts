@@ -60,7 +60,7 @@ export const getProjects = cache(async (requestedLocale: Locale = "en"): Promise
     return { id: source.id, slug: source.slug, order: source.order, locale, requestedLocale,
       availableLocales: locales.filter((locale) => !!source.locales[locale]), title: content.title, summary: content.summary, tag: content.tag,
       role, focus: content.tag, facts: Object.values(facts),
-      categories: source.categoryIds, capabilityIds: source.capabilityIds ?? overlay.capabilityIds,
+      categories: source.categoryIds, capabilityIds: source.capabilityIds ?? [],
       context: source.engagement?.context ?? overlay.context,
       flagshipOrder: source.selection?.flagshipOrder ?? overlay.flagshipOrder, featured: source.featured ?? false,
       featuredSecondary: source.featuredSecondary ?? false, cover: media[0], media, relatedCaseIds: source.relatedCaseIds ?? [], searchSummary: `${source.locales.en.title} ${source.locales.en.summary}` };

@@ -66,5 +66,9 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "web-platforms",
+    "cms"
+  ]
 }

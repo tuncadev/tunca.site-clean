@@ -1,6 +1,6 @@
 import type { AppLocale } from "@/i18n/routing";
 
-export const caseCategoryIds = ["web", "commerce", "ai"] as const;
+export const caseCategoryIds = ["web", "commerce", "ai", "automation", "applications", "desktop"] as const;
 
 export type CaseCategoryId = (typeof caseCategoryIds)[number];
 export type CaseStudyCategoryId = "all" | CaseCategoryId;

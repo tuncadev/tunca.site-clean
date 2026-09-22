@@ -67,5 +67,8 @@
       }
     }
   },
-  "archived": true
+  "archived": true,
+  "capabilityIds": [
+    "web-platforms"
+  ]
 }

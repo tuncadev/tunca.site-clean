@@ -6,6 +6,7 @@
   "order": 170,
   "published": true,
   "categoryIds": [
+    "web",
     "ai"
   ],
   "image": {
@@ -67,5 +68,9 @@
       }
     }
   },
-  "archived": true
+  "archived": true,
+  "capabilityIds": [
+    "ai-applications",
+    "web-platforms"
+  ]
 }

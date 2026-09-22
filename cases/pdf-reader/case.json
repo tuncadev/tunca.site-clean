@@ -6,7 +6,7 @@
   "order": 340,
   "published": true,
   "categoryIds": [
-    "ai"
+    "automation"
   ],
   "image": {
     "file": "placeholder.png",
@@ -66,5 +66,8 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "automation"
+  ]
 }

@@ -6,7 +6,9 @@
   "order": 80,
   "published": true,
   "categoryIds": [
-    "ai"
+    "ai",
+    "automation",
+    "desktop"
   ],
   "image": {
     "file": "placeholder.png",
@@ -66,5 +68,10 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "ai-applications",
+    "automation",
+    "desktop"
+  ]
 }

@@ -66,5 +66,10 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "web-platforms",
+    "cms",
+    "integrations"
+  ]
 }

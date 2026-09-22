@@ -6,7 +6,7 @@
   "order": 180,
   "published": true,
   "categoryIds": [
-    "ai"
+    "applications"
   ],
   "image": {
     "file": "placeholder.png",
@@ -67,5 +67,9 @@
       }
     }
   },
-  "archived": true
+  "archived": true,
+  "capabilityIds": [
+    "internal-tools",
+    "full-stack"
+  ]
 }

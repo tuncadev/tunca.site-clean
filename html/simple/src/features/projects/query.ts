@@ -21,7 +21,9 @@ export function filterProjects(projects: Project[], query: ProjectQuery): Projec
   return projects.filter((project) => {
     const capabilityMatch = query.capability === "ai-automation"
       ? project.capabilityIds.some((id) => id === "ai-applications" || id === "automation")
-      : project.capabilityIds.includes(query.capability);
+      : ["web", "commerce", "ai", "automation", "applications", "desktop"].includes(query.capability)
+        ? project.categories.includes(query.capability)
+        : project.capabilityIds.includes(query.capability);
     if (query.capability && !capabilityMatch) return false;
     if (query.context && (query.context === "unspecified" ? !!project.context : project.context !== query.context)) return false;
     const content = searchable([project.title, project.summary, project.role, project.focus, project.searchSummary,

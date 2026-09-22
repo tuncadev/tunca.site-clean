@@ -66,5 +66,9 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "ai-applications",
+    "internal-tools"
+  ]
 }

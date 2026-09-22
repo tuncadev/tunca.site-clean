@@ -1,14 +1,36 @@
 {
   "id": "homepage-case-studies",
   "data": {
-    "categories": [{ "id": "all" }, { "id": "web" }, { "id": "commerce" }, { "id": "ai" }]
+    "categories": [
+      {
+        "id": "all"
+      },
+      {
+        "id": "web"
+      },
+      {
+        "id": "commerce"
+      },
+      {
+        "id": "ai"
+      },
+      {
+        "id": "automation"
+      },
+      {
+        "id": "applications"
+      },
+      {
+        "id": "desktop"
+      }
+    ]
   },
   "locales": {
     "en": {
       "windowTitle": "Selected Work",
       "eyebrow": "Case-study index",
-      "title": "Selected systems and responsibilities",
-      "description": "Filtering changes the index by practice area without hiding the underlying role and stack.",
+      "title": "Selected projects and roles",
+      "description": "Browse by the type of work I performed. Each case introduces the company or product and my role.",
       "tabsLabel": "Project categories",
       "carouselLabel": "Selected case studies",
       "previous": "Previous case study",
@@ -21,14 +43,17 @@
         "all": "All selected",
         "web": "Web platforms",
         "commerce": "Commerce",
-        "ai": "AI products"
+        "ai": "AI applications",
+        "automation": "Automation",
+        "applications": "Applications",
+        "desktop": "Desktop applications"
       }
     },
     "uk": {
       "windowTitle": "Вибрані роботи",
       "eyebrow": "Індекс кейсів",
-      "title": "Вибрані системи та зони відповідальності",
-      "description": "Фільтри змінюють індекс за напрямом практики, не приховуючи роль і технологічний стек.",
+      "title": "Вибрані проєкти та ролі",
+      "description": "Переглядайте за типом виконаної мною роботи. Кожен кейс представляє компанію або продукт і мою роль.",
       "tabsLabel": "Категорії проєктів",
       "carouselLabel": "Вибрані кейси",
       "previous": "Попередній кейс",
@@ -41,14 +66,17 @@
         "all": "Усі вибрані",
         "web": "Вебплатформи",
         "commerce": "Комерція",
-        "ai": "AI-продукти"
+        "ai": "AI-застосунки",
+        "automation": "Автоматизація",
+        "applications": "Застосунки",
+        "desktop": "Настільні застосунки"
       }
     },
     "tr": {
       "windowTitle": "Seçilmiş çalışmalar",
       "eyebrow": "Vaka çalışması dizini",
-      "title": "Seçili sistemler ve sorumluluklar",
-      "description": "Filtreler, temel rolü ve teknoloji yığınını gizlemeden dizini çalışma alanına göre değiştirir.",
+      "title": "Seçilmiş projeler ve roller",
+      "description": "Yaptığım işin türüne göre göz atın. Her çalışma şirketi veya ürünü ve rolümü tanıtır.",
       "tabsLabel": "Proje kategorileri",
       "carouselLabel": "Seçili vaka çalışmaları",
       "previous": "Önceki vaka çalışması",
@@ -61,14 +89,17 @@
         "all": "Tüm seçilenler",
         "web": "Web platformları",
         "commerce": "E-ticaret",
-        "ai": "AI ürünleri"
+        "ai": "AI uygulamaları",
+        "automation": "Otomasyon",
+        "applications": "Uygulamalar",
+        "desktop": "Masaüstü uygulamaları"
       }
     },
     "uk-ru": {
       "windowTitle": "Избранные работы",
       "eyebrow": "Индекс кейсов",
-      "title": "Выбранные системы и зоны ответственности",
-      "description": "Фильтры меняют индекс по направлению практики, не скрывая роль и технологический стек.",
+      "title": "Избранные проекты и роли",
+      "description": "Просматривайте по типу выполненной мной работы. Каждый кейс представляет компанию или продукт и мою роль.",
       "tabsLabel": "Категории проектов",
       "carouselLabel": "Выбранные кейсы",
       "previous": "Предыдущий кейс",
@@ -81,7 +112,10 @@
         "all": "Все выбранные",
         "web": "Веб-платформы",
         "commerce": "Коммерция",
-        "ai": "AI-продукты"
+        "ai": "AI-приложения",
+        "automation": "Автоматизация",
+        "applications": "Приложения",
+        "desktop": "Настольные приложения"
       }
     }
   }

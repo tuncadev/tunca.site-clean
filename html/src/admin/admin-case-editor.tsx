@@ -15,7 +15,7 @@ const LOCALES: { key: string; label: string }[] = [
 const FACT_KEYS = ["primary"] as const;
 type FactKey = (typeof FACT_KEYS)[number];
 
-const ALL_CATEGORIES = ["ai", "web", "commerce"];
+const ALL_CATEGORIES = ["web", "commerce", "ai", "automation", "applications", "desktop"];
 
 type LoadState = "idle" | "loading" | "ready" | "error";
 

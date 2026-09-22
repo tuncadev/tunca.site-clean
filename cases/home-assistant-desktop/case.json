@@ -6,7 +6,7 @@
   "order": 320,
   "published": true,
   "categoryIds": [
-    "web"
+    "desktop"
   ],
   "image": {
     "file": "placeholder.png",
@@ -66,5 +66,9 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "desktop",
+    "integrations"
+  ]
 }

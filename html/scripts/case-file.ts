@@ -142,7 +142,7 @@ export function isCaseFile(value: unknown, expectedSlug: string): value is CaseF
   if (record.id !== expectedSlug) return false;
   if (![0, 1].includes(record.featured as number) || ![0, 1].includes(record["featured-secondary"] as number)) return false;
   if (Number(record.order) <= 0 || !Number.isInteger(record.order)) return false;
-  if (!record.categoryIds.length || record.categoryIds.some(id => !["web", "commerce", "ai"].includes(id))) return false;
+  if (!record.categoryIds.length || record.categoryIds.some(id => !["web", "commerce", "ai", "automation", "applications", "desktop"].includes(id))) return false;
   try { parseCase(value, `cases/${expectedSlug}/case.json`); } catch { return false; }
   return true;
 }

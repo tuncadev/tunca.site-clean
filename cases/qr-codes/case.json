@@ -6,7 +6,7 @@
   "order": 290,
   "published": true,
   "categoryIds": [
-    "web"
+    "applications"
   ],
   "image": {
     "file": "placeholder.png",
@@ -67,5 +67,8 @@
       }
     }
   },
-  "archived": true
+  "archived": true,
+  "capabilityIds": [
+    "full-stack"
+  ]
 }

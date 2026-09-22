@@ -50,6 +50,9 @@ const initialSlideIndexes: Record<HomepageCaseStudyCategoryId, number> = {
   web: 0,
   commerce: 0,
   ai: 0,
+  automation: 0,
+  applications: 0,
+  desktop: 0,
 };
 
 function subscribeToVisibleCards(onStoreChange: () => void) {

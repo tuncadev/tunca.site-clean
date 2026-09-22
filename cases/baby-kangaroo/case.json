@@ -6,8 +6,8 @@
   "order": 70,
   "published": true,
   "categoryIds": [
-    "web",
-    "commerce"
+    "commerce",
+    "applications"
   ],
   "image": {
     "file": "baby-kangaroo.webp",
@@ -67,5 +67,10 @@
         }
       }
     }
-  }
+  },
+  "capabilityIds": [
+    "full-stack",
+    "commerce",
+    "integrations"
+  ]
 }

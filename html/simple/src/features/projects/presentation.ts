@@ -11,9 +11,10 @@ export function displayTitle(project: Pick<Project, "slug" | "title">) {
   return ({ nice: "NiCE", payem: "PayEm" } as Record<string, string>)[project.slug] ?? project.title;
 }
 export const primaryFilters = [
-  { value: "", label: "All" }, { value: "ai-automation", label: "AI + Automation" },
-  { value: "full-stack", label: "Applications" }, { value: "web-platforms", label: "Web platforms" },
-  { value: "cms", label: "Content systems" }, { value: "commerce", label: "Commerce" },
+  { value: "", label: "All" }, { value: "web", label: "Web platforms" },
+  { value: "commerce", label: "Commerce" }, { value: "ai", label: "AI applications" },
+  { value: "automation", label: "Automation" }, { value: "applications", label: "Applications" },
+  { value: "desktop", label: "Desktop applications" },
 ];
 export function capabilityLabel(id: string) {
   return primaryFilters.find((item) => item.value === id)?.label ?? capabilities[id] ?? id;

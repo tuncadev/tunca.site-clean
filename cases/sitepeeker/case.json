@@ -6,7 +6,7 @@
   "order": 330,
   "published": true,
   "categoryIds": [
-    "web"
+    "automation"
   ],
   "image": {
     "file": "placeholder.png",
@@ -67,5 +67,9 @@
       }
     }
   },
-  "archived": true
+  "archived": true,
+  "capabilityIds": [
+    "automation",
+    "integrations"
+  ]
 }
