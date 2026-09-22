@@ -21,7 +21,6 @@ tmp/
 AGENTS.md
 CLAUDE.md
 
-
 # Private runtime data and local agent state
 .agents/
 .codex/
