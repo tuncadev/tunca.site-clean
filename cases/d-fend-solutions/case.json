@@ -5,92 +5,64 @@
   "slug": "d-fend-solutions",
   "order": 250,
   "published": true,
-  "categoryIds": ["web"],
+  "categoryIds": [
+    "web"
+  ],
   "image": {
     "file": "d-fend-solutions.webp",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Counter-drone security",
       "title": "D-Fend Solutions",
-      "summary": "A multilingual corporate website for counter-drone cybersecurity products and resources, with complex navigation, content controls, lead tracking, reporting, and performance operations.",
+      "summary": "Provides counter-drone solutions to help organizations protect sensitive sites and airspace.",
       "imageAlt": "D-Fend Solutions counter-drone technology homepage",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "WordPress + ACF + WPML"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Multilingual lead-generation platform"
         }
       }
     },
     "uk": {
       "tag": "Захист від дронів",
       "title": "D-Fend Solutions",
-      "summary": "Багатомовний корпоративний сайт продуктів і ресурсів із кібербезпеки протидії дронам зі складною навігацією, контролем контенту, відстеженням лідів, звітністю та оптимізацією.",
+      "summary": "Пропонує рішення протидії дронам для захисту важливих об’єктів і повітряного простору.",
       "imageAlt": "Головна сторінка протидронної технології D-Fend Solutions",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "WordPress + ACF + WPML"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Багатомовна платформа залучення лідів"
         }
       }
     },
     "tr": {
       "tag": "Drone karşıtı güvenlik",
       "title": "D-Fend Solutions",
-      "summary": "Karmaşık navigasyon, içerik kontrolleri, potansiyel müşteri takibi, raporlama ve performans operasyonları sunan drone karşıtı siber güvenlik ürünleri ve kaynakları için çok dilli kurumsal site.",
+      "summary": "Kuruluşların hassas alanları ve hava sahasını korumasına yardımcı olan dron karşıtı çözümler sunar.",
       "imageAlt": "D-Fend Solutions karşı drone teknolojisi ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "WordPress + ACF + WPML"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Çok dilli müşteri adayı platformu"
         }
       }
     },
     "uk-ru": {
       "tag": "Защита от дронов",
       "title": "D-Fend Solutions",
-      "summary": "Многоязычный корпоративный сайт продуктов и ресурсов по кибербезопасности противодействия дронам со сложной навигацией, контролем контента, отслеживанием лидов, отчетностью и оптимизацией.",
+      "summary": "Предлагает решения противодействия дронам для защиты важных объектов и воздушного пространства.",
       "imageAlt": "Главная страница противодронной технологии D-Fend Solutions",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "WordPress + ACF + WPML"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Многоязычная платформа привлечения лидов"
         }
       }
     }

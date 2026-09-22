@@ -14,91 +14,55 @@
     "height": 900
   },
   "factOrder": [
-    "primary",
-    "system",
-    "proof"
+    "primary"
   ],
-  "nonTranslatableFacts": [
-    "system"
-  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "AI simulation",
       "title": "Sailing Passage Simulator",
-      "summary": "An interactive sailing simulator for navigation, weather, boat motion, systems, controls, and passage timing, with AI-generated scenarios validated against user decisions.",
+      "summary": "An interactive sailing simulator for practicing navigation and decisions during a passage.",
       "imageAlt": "Placeholder image for Sailing Passage Simulator",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "React + TypeScript + Simulation API"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Decision-driven passage simulation"
         }
       }
     },
     "uk": {
       "tag": "AI-симуляція",
       "title": "Sailing Passage Simulator",
-      "summary": "Інтерактивний симулятор вітрильного переходу для навігації, погоди, руху човна, систем, керування та часу маршруту з AI-сценаріями, що перевіряються за рішеннями користувача.",
+      "summary": "Інтерактивний вітрильний симулятор для практики навігації та прийняття рішень під час переходу.",
       "imageAlt": "Зображення-заповнювач для Sailing Passage Simulator",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "React + TypeScript + Simulation API"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Симуляція переходу на основі рішень"
         }
       }
     },
     "tr": {
       "tag": "AI simülasyonu",
       "title": "Sailing Passage Simulator",
-      "summary": "Navigasyon, hava, tekne hareketi, sistemler, kontroller ve seyir zamanlaması için kullanıcı kararlarına göre doğrulanan AI üretimli senaryolara sahip etkileşimli yelken simülatörü.",
+      "summary": "Seyir sırasında navigasyon ve karar verme pratiği için etkileşimli bir yelken simülatörü.",
       "imageAlt": "Yer tutucu görsel: Sailing Passage Simulator",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "React + TypeScript + Simulation API"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Karar odaklı seyir simülasyonu"
         }
       }
     },
     "uk-ru": {
       "tag": "AI-симуляция",
       "title": "Sailing Passage Simulator",
-      "summary": "Интерактивный симулятор парусного перехода для навигации, погоды, движения лодки, систем, управления и времени маршрута с AI-сценариями, проверяемыми по решениям пользователя.",
+      "summary": "Интерактивный парусный симулятор для практики навигации и принятия решений во время перехода.",
       "imageAlt": "Изображение-заполнитель для Sailing Passage Simulator",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "React + TypeScript + Simulation API"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Симуляция перехода на основе решений"
         }
       }
     }

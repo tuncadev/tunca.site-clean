@@ -14,91 +14,55 @@
     "height": 900
   },
   "factOrder": [
-    "primary",
-    "system",
-    "proof"
+    "primary"
   ],
-  "nonTranslatableFacts": [
-    "system"
-  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "AI localization tool",
       "title": "Product Translator",
-      "summary": "A command-line tool that translates selected fields in product JSON while preserving document structure and supporting exact key and path selection.",
+      "summary": "Helps prepare product catalogues for different language markets while keeping product information consistent.",
       "imageAlt": "Placeholder image for Product Translator",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Python + OpenAI Agents SDK"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Structure-safe AI localization"
         }
       }
     },
     "uk": {
       "tag": "AI-локалізація",
       "title": "Product Translator",
-      "summary": "CLI-інструмент, що перекладає вибрані поля у продуктовому JSON, зберігаючи структуру документа та підтримуючи точний вибір ключів і шляхів.",
+      "summary": "Допомагає готувати каталоги товарів для різних мовних ринків, зберігаючи узгодженість інформації.",
       "imageAlt": "Зображення-заповнювач для Product Translator",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Python + OpenAI Agents SDK"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Структурно безпечна ШІ-локалізація"
         }
       }
     },
     "tr": {
       "tag": "AI yerelleştirme",
       "title": "Product Translator",
-      "summary": "Belge yapısını koruyarak ürün JSON dosyalarındaki seçili alanları çeviren ve tam anahtar ile yol seçimini destekleyen komut satırı aracı.",
+      "summary": "Ürün bilgilerini tutarlı tutarak katalogları farklı dil pazarlarına hazırlamaya yardımcı olur.",
       "imageAlt": "Yer tutucu görsel: Product Translator",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Python + OpenAI Agents SDK"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Yapıyı koruyan yapay zekâ yerelleştirmesi"
         }
       }
     },
     "uk-ru": {
       "tag": "AI-локализация",
       "title": "Product Translator",
-      "summary": "CLI-инструмент, переводящий выбранные поля в продуктовом JSON с сохранением структуры документа и поддержкой точного выбора ключей и путей.",
+      "summary": "Помогает готовить каталоги товаров для разных языковых рынков, сохраняя согласованность информации.",
       "imageAlt": "Изображение-заполнитель для Product Translator",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Python + OpenAI Agents SDK"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "ИИ-локализация с сохранением структуры"
         }
       }
     }

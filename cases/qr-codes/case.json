@@ -14,91 +14,55 @@
     "height": 900
   },
   "factOrder": [
-    "primary",
-    "system",
-    "proof"
+    "primary"
   ],
-  "nonTranslatableFacts": [
-    "system"
-  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Management application",
       "title": "QR Codes",
-      "summary": "A Laravel-based QR management application with bulk operations and a Vue/Webpack frontend pipeline.",
+      "summary": "A tool for creating and managing QR codes, including bulk operations.",
       "imageAlt": "Placeholder image for QR Codes",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Laravel + Vue tooling + Webpack"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Bulk QR operations"
         }
       }
     },
     "uk": {
       "tag": "Застосунок керування",
       "title": "QR Codes",
-      "summary": "Laravel-застосунок для керування QR-кодами з масовими операціями та Vue/Webpack frontend pipeline.",
+      "summary": "Інструмент для створення й керування QR-кодами, зокрема масових операцій.",
       "imageAlt": "Зображення-заповнювач для QR Codes",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Laravel + Vue tooling + Webpack"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Масові операції з QR-кодами"
         }
       }
     },
     "tr": {
       "tag": "Yönetim uygulaması",
       "title": "QR Codes",
-      "summary": "Toplu işlemler ve Vue/Webpack frontend pipeline sunan Laravel tabanlı QR yönetim uygulaması.",
+      "summary": "Toplu işlemler dahil QR kodları oluşturmak ve yönetmek için bir araç.",
       "imageAlt": "Yer tutucu görsel: QR Codes",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Laravel + Vue tooling + Webpack"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Toplu QR kod işlemleri"
         }
       }
     },
     "uk-ru": {
       "tag": "Приложение управления",
       "title": "QR Codes",
-      "summary": "Laravel-приложение для управления QR-кодами с массовыми операциями и Vue/Webpack frontend pipeline.",
+      "summary": "Инструмент для создания и управления QR-кодами, включая массовые операции.",
       "imageAlt": "Изображение-заполнитель для QR Codes",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Laravel + Vue tooling + Webpack"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Массовые операции с QR-кодами"
         }
       }
     }

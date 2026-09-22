@@ -14,91 +14,55 @@
     "height": 900
   },
   "factOrder": [
-    "primary",
-    "system",
-    "proof"
+    "primary"
   ],
-  "nonTranslatableFacts": [
-    "system"
-  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Finance platform",
       "title": "Tuncas Finances",
-      "summary": "A private family-finance platform for accounts, income, expenses, transfers, recurring schedules, budgets, savings goals, and calendar planning.",
+      "summary": "A household-finance planner for tracking income, expenses, budgets, and savings goals.",
       "imageAlt": "Placeholder image for Tuncas Finances",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Next.js + PostgreSQL + PWA"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Private household finance planning"
         }
       }
     },
     "uk": {
       "tag": "Фінансова платформа",
       "title": "Tuncas Finances",
-      "summary": "Приватна платформа сімейних фінансів для рахунків, доходів, витрат, переказів, регулярних операцій, бюджетів, цілей заощадження та календарного планування.",
+      "summary": "Планувальник сімейних фінансів для обліку доходів, витрат, бюджетів і цілей заощадження.",
       "imageAlt": "Зображення-заповнювач для Tuncas Finances",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + PostgreSQL + PWA"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Приватне планування сімейних фінансів"
         }
       }
     },
     "tr": {
       "tag": "Finans platformu",
       "title": "Tuncas Finances",
-      "summary": "Hesaplar, gelirler, giderler, transferler, tekrar eden planlar, bütçeler, tasarruf hedefleri ve takvim planlaması için özel aile finans platformu.",
+      "summary": "Gelir, gider, bütçe ve birikim hedeflerini takip etmek için bir aile finans planlayıcısı.",
       "imageAlt": "Yer tutucu görsel: Tuncas Finances",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Next.js + PostgreSQL + PWA"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Özel aile finansmanı planlaması"
         }
       }
     },
     "uk-ru": {
       "tag": "Финансовая платформа",
       "title": "Tuncas Finances",
-      "summary": "Частная платформа семейных финансов для счетов, доходов, расходов, переводов, регулярных операций, бюджетов, целей накопления и календарного планирования.",
+      "summary": "Планировщик семейных финансов для учёта доходов, расходов, бюджетов и целей накопления.",
       "imageAlt": "Изображение-заполнитель для Tuncas Finances",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + PostgreSQL + PWA"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Планирование личных семейных финансов"
         }
       }
     }

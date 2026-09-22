@@ -5,92 +5,65 @@
   "slug": "baby-kangaroo",
   "order": 70,
   "published": true,
-  "categoryIds": ["web", "commerce"],
+  "categoryIds": [
+    "web",
+    "commerce"
+  ],
   "image": {
     "file": "baby-kangaroo.webp",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
-      "tag": "Headless ecommerce",
+      "tag": "Online shopping",
       "title": "Baby Kangaroo Ecommerce",
-      "summary": "A working headless ecommerce site connecting a Next.js storefront to WooCommerce product data, with search, customer accounts, carts, favorites, and product variations.",
+      "summary": "An online shopping project with product discovery, customer accounts, and saved favorites.",
       "imageAlt": "Placeholder image for Baby Kangaroo Ecommerce",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Next.js + WooCommerce + PostgreSQL"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Headless commerce architecture"
         }
       }
     },
     "uk": {
-      "tag": "Headless ecommerce",
+      "tag": "Онлайн-магазин",
       "title": "Baby Kangaroo Ecommerce",
-      "summary": "Робочий headless ecommerce сайт, що поєднує вітрину Next.js із товарними даними WooCommerce та підтримує пошук, кабінети покупців, кошики, обране й варіації товарів.",
+      "summary": "Проєкт онлайн-магазину з пошуком товарів, кабінетами покупців і списками обраного.",
       "imageAlt": "Зображення-заповнювач для Baby Kangaroo Ecommerce",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + WooCommerce + PostgreSQL"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Архітектура headless-комерції"
         }
       }
     },
     "tr": {
-      "tag": "Headless e-ticaret",
+      "tag": "Çevrimiçi alışveriş",
       "title": "Baby Kangaroo Ecommerce",
-      "summary": "Next.js mağazasını WooCommerce ürün verilerine bağlayan; arama, müşteri hesapları, sepetler, favoriler ve ürün varyasyonları sunan çalışan bir headless e-ticaret sitesi.",
+      "summary": "Ürün keşfi, müşteri hesapları ve favoriler sunan bir çevrimiçi alışveriş projesi.",
       "imageAlt": "Baby Kangaroo Ecommerce için yer tutucu görsel",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Next.js + WooCommerce + PostgreSQL"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Headless ticaret mimarisi"
         }
       }
     },
     "uk-ru": {
-      "tag": "Headless ecommerce",
+      "tag": "Онлайн-магазин",
       "title": "Baby Kangaroo Ecommerce",
-      "summary": "Рабочий headless ecommerce сайт, объединяющий витрину Next.js с товарными данными WooCommerce и поддерживающий поиск, кабинеты покупателей, корзины, избранное и вариации товаров.",
+      "summary": "Проект интернет-магазина с поиском товаров, кабинетами покупателей и списками избранного.",
       "imageAlt": "Изображение-заполнитель для Baby Kangaroo Ecommerce",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + WooCommerce + PostgreSQL"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Архитектура headless-коммерции"
         }
       }
     }

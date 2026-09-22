@@ -5,92 +5,64 @@
   "slug": "maruderm",
   "order": 50,
   "published": true,
-  "categoryIds": ["commerce"],
+  "categoryIds": [
+    "commerce"
+  ],
   "image": {
     "file": "maruderm.webp",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Ecommerce platform",
       "title": "Maruderm",
-      "summary": "A multilingual skincare storefront connecting WooCommerce operations to a modern frontend with product discovery, checkout, local delivery branches, and multiple payment methods.",
+      "summary": "A skincare brand offering products for daily care and a range of skin concerns.",
       "imageAlt": "Placeholder image for Maruderm",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Next.js + WooCommerce + WPGraphQL"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Multilingual headless commerce"
         }
       }
     },
     "uk": {
       "tag": "Ecommerce-платформа",
       "title": "Maruderm",
-      "summary": "Багатомовний магазин доглядової косметики, що поєднує WooCommerce-операції із сучасним фронтендом, пошуком товарів, оформленням замовлення, локальними відділеннями доставки та кількома способами оплати.",
+      "summary": "Бренд косметики з продуктами для щоденного догляду та різних потреб шкіри.",
       "imageAlt": "Зображення-заповнювач для Maruderm",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + WooCommerce + WPGraphQL"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Багатомовна headless-комерція"
         }
       }
     },
     "tr": {
       "tag": "E-ticaret platformu",
       "title": "Maruderm",
-      "summary": "WooCommerce operasyonlarını ürün keşfi, ödeme akışı, yerel teslimat şubeleri ve birden fazla ödeme yöntemi sunan modern bir arayüzle birleştiren çok dilli cilt bakımı mağazası.",
+      "summary": "Günlük bakım ve farklı cilt ihtiyaçları için ürünler sunan bir cilt bakım markası.",
       "imageAlt": "Yer tutucu görsel: Maruderm",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Next.js + WooCommerce + WPGraphQL"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Çok dilli headless ticaret"
         }
       }
     },
     "uk-ru": {
       "tag": "Ecommerce-платформа",
       "title": "Maruderm",
-      "summary": "Многоязычный магазин уходовой косметики, объединяющий WooCommerce-операции с современным фронтендом, поиском товаров, оформлением заказа, локальными отделениями доставки и несколькими способами оплаты.",
+      "summary": "Бренд косметики с продуктами для ежедневного ухода и различных потребностей кожи.",
       "imageAlt": "Изображение-заполнитель для Maruderm",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + WooCommerce + WPGraphQL"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Многоязычная headless-коммерция"
         }
       }
     }

@@ -5,92 +5,64 @@
   "slug": "cinetech",
   "order": 60,
   "published": true,
-  "categoryIds": ["web"],
+  "categoryIds": [
+    "web"
+  ],
   "image": {
     "file": "cinetech.webp",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Media discovery",
       "title": "Cinetech",
-      "summary": "A movie and television discovery application with category and genre browsing, detail pages, ratings, external media data, and locally managed favorites.",
+      "summary": "A movie and television discovery app for browsing titles, exploring genres, and saving favorites.",
       "imageAlt": "Placeholder image for Cinetech",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "React + Vite + Movie API"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Media discovery experience"
         }
       }
     },
     "uk": {
       "tag": "Пошук медіа",
       "title": "Cinetech",
-      "summary": "Застосунок для пошуку фільмів і серіалів із переглядом категорій та жанрів, детальними сторінками, рейтингами, зовнішніми медіаданими й локальним списком обраного.",
+      "summary": "Застосунок для пошуку фільмів і серіалів, перегляду жанрів та збереження обраного.",
       "imageAlt": "Зображення-заповнювач для Cinetech",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "React + Vite + Movie API"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Досвід пошуку медіаконтенту"
         }
       }
     },
     "tr": {
       "tag": "Medya keşfi",
       "title": "Cinetech",
-      "summary": "Kategori ve tür gezintisi, detay sayfaları, puanlar, harici medya verileri ve yerel favori yönetimi sunan film ve televizyon keşif uygulaması.",
+      "summary": "Film ve dizi keşfetmek, türleri incelemek ve favorileri kaydetmek için bir uygulama.",
       "imageAlt": "Yer tutucu görsel: Cinetech",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "React + Vite + Movie API"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Medya keşif deneyimi"
         }
       }
     },
     "uk-ru": {
       "tag": "Поиск медиа",
       "title": "Cinetech",
-      "summary": "Приложение для поиска фильмов и сериалов с просмотром категорий и жанров, подробными страницами, рейтингами, внешними медиаданными и локальным списком избранного.",
+      "summary": "Приложение для поиска фильмов и сериалов, просмотра жанров и сохранения избранного.",
       "imageAlt": "Изображение-заполнитель для Cinetech",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "React + Vite + Movie API"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Опыт поиска медиаконтента"
         }
       }
     }

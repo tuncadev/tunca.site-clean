@@ -5,92 +5,65 @@
   "slug": "catalina-learning-platform",
   "order": 150,
   "published": true,
-  "categoryIds": ["web", "ai"],
+  "categoryIds": [
+    "web",
+    "ai"
+  ],
   "image": {
     "file": "placeholder.png",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "AI education platform",
       "title": "Catalina Learning Platform",
-      "summary": "An evolving language-school platform covering marketing, enrollment, scheduling, student, tutor and admin experiences, plus AI-assisted learning and content workflows.",
+      "summary": "A language-learning platform supporting students, tutors, courses, and lesson scheduling.",
       "imageAlt": "Placeholder image for Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "React + Fastify + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "End-to-end learning operations"
         }
       }
     },
     "uk": {
       "tag": "AI-освітня платформа",
       "title": "Catalina Learning Platform",
-      "summary": "Платформа мовної школи, що розвивається та охоплює маркетинг, вступ, розклад, сценарії студентів, викладачів і адміністраторів, а також AI-процеси навчання й контенту.",
+      "summary": "Платформа вивчення мов для студентів і викладачів із курсами та розкладом занять.",
       "imageAlt": "Зображення-заповнювач для Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "React + Fastify + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Наскрізне керування навчанням"
         }
       }
     },
     "tr": {
       "tag": "AI eğitim platformu",
       "title": "Catalina Learning Platform",
-      "summary": "Pazarlama, kayıt, planlama, öğrenci, eğitmen ve yönetici deneyimlerinin yanı sıra AI destekli öğrenme ve içerik akışlarını kapsayan gelişen dil okulu platformu.",
+      "summary": "Öğrencileri, eğitmenleri, kursları ve ders planlamasını bir araya getiren bir dil öğrenme platformu.",
       "imageAlt": "Yer tutucu görsel: Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "React + Fastify + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Uçtan uca öğrenim operasyonları"
         }
       }
     },
     "uk-ru": {
       "tag": "AI-образовательная платформа",
       "title": "Catalina Learning Platform",
-      "summary": "Развивающаяся платформа языковой школы, охватывающая маркетинг, поступление, расписание, сценарии студентов, преподавателей и администраторов, а также AI-процессы обучения и контента.",
+      "summary": "Платформа изучения языков для студентов и преподавателей с курсами и расписанием занятий.",
       "imageAlt": "Изображение-заполнитель для Catalina Learning Platform",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "React + Fastify + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Сквозное управление обучением"
         }
       }
     }

@@ -9,7 +9,7 @@ export const depthSelections = [
   { slug: "pdf-reader", label: "Document processing", problem: "Extract usable text from PDFs that resist parsing.", responsibility: "Layered native parsing with OCR fallback for malformed or image-based documents.", consideration: "Falling back to OCR only when native extraction cannot recover the text.", markers: ["Native parsing", "OCR fallback", "Batch extraction"] },
 ];
 export const workingApproach = [
-  { title: "Maintainable by the next person.", text: "Reusable components and usable editing tools make a platform easier to own over time.", slug: "checkmarx", evidence: "Reusable Gutenberg & ACF blocks" },
-  { title: "Clear boundaries. Connected systems.", text: "Keep responsibilities clear where interfaces meet business operations and integrations.", slug: "maruderm", evidence: "Headless commerce implementation" },
-  { title: "A precise tool for the job.", text: "Choose technology around the task, with explicit controls over what changes and what stays intact.", slug: "product-translator", evidence: "Selected-field JSON translation" },
+  { title: "Maintainable by the next person.", text: "Reusable components and usable editing tools make a platform easier to own over time.", slug: "checkmarx", evidence: "Checkmarx website" },
+  { title: "Clear boundaries. Connected systems.", text: "Keep responsibilities clear where interfaces meet business operations and integrations.", slug: "maruderm", evidence: "Maruderm storefront" },
+  { title: "A precise tool for the job.", text: "Choose technology around the task, with explicit controls over what changes and what stays intact.", slug: "product-translator", evidence: "Product catalogue translation" },
 ];

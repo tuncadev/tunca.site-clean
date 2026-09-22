@@ -5,92 +5,64 @@
   "slug": "pdf-reader",
   "order": 340,
   "published": true,
-  "categoryIds": ["ai"],
+  "categoryIds": [
+    "ai"
+  ],
   "image": {
     "file": "placeholder.png",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Document processing",
       "title": "PDF Reader",
-      "summary": "A batch document utility that extracts research text from PDFs through layered native parsing and OCR fallbacks for malformed or image-based files.",
+      "summary": "A document-research utility that turns PDF content into text for review and analysis.",
       "imageAlt": "Placeholder image for PDF Reader",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Python + PDF parsing + OCR"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Resilient text extraction with OCR"
         }
       }
     },
     "uk": {
       "tag": "Обробка документів",
       "title": "PDF Reader",
-      "summary": "Пакетна утиліта, що витягує дослідницький текст із PDF через послідовний native parsing та OCR fallback для пошкоджених або сканованих файлів.",
+      "summary": "Інструмент дослідження документів, що перетворює вміст PDF на текст для перегляду й аналізу.",
       "imageAlt": "Зображення-заповнювач для PDF Reader",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Python + PDF parsing + OCR"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Надійне вилучення тексту з OCR"
         }
       }
     },
     "tr": {
       "tag": "Belge işleme",
       "title": "PDF Reader",
-      "summary": "Bozuk veya görüntü tabanlı PDF dosyaları için katmanlı yerel ayrıştırma ve OCR yedekleriyle araştırma metni çıkaran toplu belge aracı.",
+      "summary": "PDF içeriğini inceleme ve analiz için metne dönüştüren bir belge araştırma aracı.",
       "imageAlt": "Yer tutucu görsel: PDF Reader",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Python + PDF parsing + OCR"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "OCR destekli güvenilir metin çıkarma"
         }
       }
     },
     "uk-ru": {
       "tag": "Обработка документов",
       "title": "PDF Reader",
-      "summary": "Пакетная утилита, извлекающая исследовательский текст из PDF через последовательный native parsing и OCR fallback для поврежденных или сканированных файлов.",
+      "summary": "Инструмент исследования документов, преобразующий содержимое PDF в текст для просмотра и анализа.",
       "imageAlt": "Изображение-заполнитель для PDF Reader",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Python + PDF parsing + OCR"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Надежное извлечение текста с OCR"
         }
       }
     }

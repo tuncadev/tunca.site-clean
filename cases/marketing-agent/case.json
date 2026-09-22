@@ -5,92 +5,64 @@
   "slug": "marketing-agent",
   "order": 140,
   "published": true,
-  "categoryIds": ["ai"],
+  "categoryIds": [
+    "ai"
+  ],
   "image": {
     "file": "placeholder.png",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "AI marketing workspace",
       "title": "Marketing Agent",
-      "summary": "An AI-assisted content and sales-analysis workspace that prepares knowledge for retrieval and returns persona- and funnel-aware recommendations through an operator dashboard.",
+      "summary": "A planning assistant that helps teams develop content and sales recommendations for different audiences.",
       "imageAlt": "Placeholder image for Marketing Agent",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "FastAPI + React + Gemini"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Persona-aware sales intelligence"
         }
       }
     },
     "uk": {
       "tag": "AI-маркетинг",
       "title": "Marketing Agent",
-      "summary": "Робочий простір для AI-аналізу контенту та продажів, який готує знання для пошуку й надає рекомендації з урахуванням персони та етапу воронки через операторську панель.",
+      "summary": "Асистент планування, що допомагає командам готувати контент і рекомендації з продажів для різних аудиторій.",
       "imageAlt": "Зображення-заповнювач для Marketing Agent",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "FastAPI + React + Gemini"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Аналітика продажів з урахуванням персон"
         }
       }
     },
     "tr": {
       "tag": "AI pazarlama",
       "title": "Marketing Agent",
-      "summary": "Bilgiyi erişim için hazırlayan ve operatör paneli üzerinden persona ile satış hunisi aşamasına duyarlı öneriler sunan AI destekli içerik ve satış analiz çalışma alanı.",
+      "summary": "Ekiplerin farklı kitleler için içerik ve satış önerileri geliştirmesine yardımcı olan bir planlama asistanı.",
       "imageAlt": "Yer tutucu görsel: Marketing Agent",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "FastAPI + React + Gemini"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Persona odaklı satış zekâsı"
         }
       }
     },
     "uk-ru": {
       "tag": "AI-маркетинг",
       "title": "Marketing Agent",
-      "summary": "Рабочее пространство для AI-анализа контента и продаж, которое готовит знания для поиска и выдает рекомендации с учетом персоны и этапа воронки через операторскую панель.",
+      "summary": "Ассистент планирования, помогающий командам готовить контент и рекомендации по продажам для разных аудиторий.",
       "imageAlt": "Изображение-заполнитель для Marketing Agent",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "FastAPI + React + Gemini"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Аналитика продаж с учетом персон"
         }
       }
     }

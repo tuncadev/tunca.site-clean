@@ -5,92 +5,64 @@
   "slug": "wiki-epicflow",
   "order": 20,
   "published": true,
-  "categoryIds": ["web"],
+  "categoryIds": [
+    "web"
+  ],
   "image": {
     "file": "wiki-epicflow.webp",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Knowledge platform",
       "title": "Wiki Epicflow",
-      "summary": "A searchable product knowledge base for documentation, FAQs, glossary content, controlled access, analytics, and independent content discovery.",
+      "summary": "A product knowledge base helping Epicflow users find guidance, answers, and reference material.",
       "imageAlt": "Placeholder image for Wiki Epicflow",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "WordPress + Knowledge Base"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Searchable self-service knowledge base"
         }
       }
     },
     "uk": {
       "tag": "База знань",
       "title": "Wiki Epicflow",
-      "summary": "Пошукова база знань продукту для документації, FAQ, глосарію, керованого доступу, аналітики та незалежного пошуку контенту.",
+      "summary": "База знань продукту, що допомагає користувачам Epicflow знаходити інструкції, відповіді та довідкові матеріали.",
       "imageAlt": "Зображення-заповнювач для Wiki Epicflow",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "WordPress + Knowledge Base"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Пошукова база знань самообслуговування"
         }
       }
     },
     "tr": {
       "tag": "Bilgi platformu",
       "title": "Wiki Epicflow",
-      "summary": "Dokümantasyon, SSS, sözlük içeriği, kontrollü erişim, analiz ve bağımsız içerik keşfi için aranabilir ürün bilgi tabanı.",
+      "summary": "Epicflow kullanıcılarının rehberlere, yanıtlara ve başvuru kaynaklarına ulaşmasına yardımcı olan bir ürün bilgi tabanı.",
       "imageAlt": "Yer tutucu görsel: Wiki Epicflow",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "WordPress + Knowledge Base"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Aranabilir self servis bilgi tabanı"
         }
       }
     },
     "uk-ru": {
       "tag": "База знаний",
       "title": "Wiki Epicflow",
-      "summary": "Поисковая база знаний продукта для документации, FAQ, глоссария, управляемого доступа, аналитики и независимого поиска контента.",
+      "summary": "База знаний продукта, помогающая пользователям Epicflow находить инструкции, ответы и справочные материалы.",
       "imageAlt": "Изображение-заполнитель для Wiki Epicflow",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "WordPress + Knowledge Base"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Поисковая база знаний самообслуживания"
         }
       }
     }

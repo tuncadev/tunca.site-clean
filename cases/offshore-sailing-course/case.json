@@ -14,91 +14,55 @@
     "height": 900
   },
   "factOrder": [
-    "primary",
-    "system",
-    "proof"
+    "primary"
   ],
-  "nonTranslatableFacts": [
-    "system"
-  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Learning experience",
       "title": "Offshore Sailing Course",
-      "summary": "A curriculum-first sailing course that starts with physical intuition and progresses toward practical offshore passage planning, with structured lessons and a searchable glossary.",
+      "summary": "An educational course helping sailors develop practical knowledge for offshore passage planning.",
       "imageAlt": "Placeholder image for Offshore Sailing Course",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Next.js + React + MDX"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Structured offshore sailing curriculum"
         }
       }
     },
     "uk": {
       "tag": "Навчальний досвід",
       "title": "Offshore Sailing Course",
-      "summary": "Структурований курс вітрильного спорту, що починається з фізичної інтуїції та переходить до практичного планування офшорних маршрутів, із послідовними уроками й пошуковим глосарієм.",
+      "summary": "Навчальний курс, що допомагає яхтсменам розвивати практичні знання для планування морських переходів.",
       "imageAlt": "Зображення-заповнювач для Offshore Sailing Course",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + React + MDX"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Структурована програма з офшорного плавання"
         }
       }
     },
     "tr": {
       "tag": "Öğrenme deneyimi",
       "title": "Offshore Sailing Course",
-      "summary": "Fiziksel sezgiden başlayıp pratik açık deniz seyir planlamasına ilerleyen, yapılandırılmış dersler ve aranabilir sözlük sunan müfredat odaklı yelken kursu.",
+      "summary": "Yelkencilerin açık deniz seyir planlaması için pratik bilgilerini geliştirmelerine yardımcı olan bir eğitim kursu.",
       "imageAlt": "Yer tutucu görsel: Offshore Sailing Course",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Next.js + React + MDX"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Yapılandırılmış açık deniz yelken müfredatı"
         }
       }
     },
     "uk-ru": {
       "tag": "Учебный опыт",
       "title": "Offshore Sailing Course",
-      "summary": "Структурированный курс парусного спорта, начинающийся с физической интуиции и переходящий к практическому планированию офшорных маршрутов, с последовательными уроками и поисковым глоссарием.",
+      "summary": "Учебный курс, помогающий яхтсменам развивать практические знания для планирования морских переходов.",
       "imageAlt": "Изображение-заполнитель для Offshore Sailing Course",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + React + MDX"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Структурированная программа офшорного плавания"
         }
       }
     }

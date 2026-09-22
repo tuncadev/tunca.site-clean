@@ -14,7 +14,7 @@ const slideVariants = {
 
 export function HomeDepth({ projects }: { projects: ProjectPreview[] }) {
   const slides = depthSelections.flatMap((selection) => {
-    const project = projects.find((item) => item.slug === selection.slug && item.technologyIds.includes("python"));
+    const project = projects.find((item) => item.slug === selection.slug);
     return project ? [{ selection, project }] : [];
   });
   const [index, setIndex] = useState(0);
@@ -28,7 +28,7 @@ export function HomeDepth({ projects }: { projects: ProjectPreview[] }) {
     setIndex((value) => (value + step + slides.length) % slides.length);
   }
 
-  return <section className="home-depth"><div className="container"><div className="home-section-heading"><p className="technical-label">02 / Engineering depth</p><h2>From interface<br />to implementation.</h2><p>Python applications and tools that make the engineering responsibilities visible.</p></div>
+  return <section className="home-depth"><div className="container"><div className="home-section-heading"><p className="technical-label">02 / Engineering depth</p><h2>From interface<br />to implementation.</h2><p>Independent applications and tools for everyday tasks.</p></div>
     <div className="depth-slider">
       <LazyMotion features={domAnimation}>
         <div className="depth-projects">
@@ -37,15 +37,15 @@ export function HomeDepth({ projects }: { projects: ProjectPreview[] }) {
               initial="enter" animate="center" exit="exit" transition={{ duration: reduced ? 0 : .32, ease: [.2, .7, .3, 1] }}>
               <div className="depth-visual">{current.project.cover ? <Image src={current.project.cover.src} alt={current.project.cover.alt} width={current.project.cover.width} height={current.project.cover.height} sizes="(max-width: 700px) 90vw, 40vw" />
                 : <div className="depth-composition"><span className="technical-label">{current.selection.label} / Documented scope</span><ul>{current.selection.markers.map((marker) => <li key={marker}>{marker}</li>)}</ul></div>}</div>
-              <div className="depth-story"><p className="technical-label">{String(index + 1).padStart(2, "0")} / {current.selection.label} / {current.project.role}</p><h3><Link data-track="simple.home-depth.link-1" href={`/work/${current.project.slug}`}>{current.project.title} ↗</Link></h3><p className="depth-problem">{current.selection.problem}</p><p>{current.selection.responsibility}</p><div className="depth-consideration"><span className="technical-label">Engineering concern</span><p>{current.selection.consideration}</p></div><p className="depth-stack">{current.project.stack}</p></div>
+              <div className="depth-story"><p className="technical-label">{String(index + 1).padStart(2, "0")} / {current.selection.label} / {current.project.role}</p><h3><Link data-track="simple.home-depth.link-1" href={`/work/${current.project.slug}`}>{current.project.title} ↗</Link></h3><p className="depth-problem">{current.project.summary}</p></div>
             </m.article>
           </AnimatePresence>
         </div>
       </LazyMotion>
       <div className="depth-slider-bar">
-        <button data-track="simple.home-depth.button-1" type="button" onClick={() => go(-1)} aria-label="Previous Python project">←</button>
+        <button data-track="simple.home-depth.button-1" type="button" onClick={() => go(-1)} aria-label="Previous project">←</button>
         <span className="technical-label">{String(index + 1).padStart(2, "0")} / {String(slides.length).padStart(2, "0")}</span>
-        <button data-track="simple.home-depth.button-2" type="button" onClick={() => go(1)} aria-label="Next Python project">→</button>
+        <button data-track="simple.home-depth.button-2" type="button" onClick={() => go(1)} aria-label="Next project">→</button>
       </div>
     </div>
   </div></section>;

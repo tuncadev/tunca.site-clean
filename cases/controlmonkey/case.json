@@ -5,92 +5,64 @@
   "slug": "controlmonkey",
   "order": 230,
   "published": true,
-  "categoryIds": ["web"],
+  "categoryIds": [
+    "web"
+  ],
   "image": {
     "file": "controlmonkey.png",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Cloud automation",
       "title": "ControlMonkey",
-      "summary": "A product-marketing website for cloud infrastructure and infrastructure-as-code automation, translating an interactive reference design into reusable WordPress content blocks.",
+      "summary": "Helps organizations manage, automate, and recover their cloud infrastructure.",
       "imageAlt": "ControlMonkey cloud resilience platform homepage",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "WordPress + Gutenberg + Tailwind"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Reusable product-marketing blocks"
         }
       }
     },
     "uk": {
       "tag": "Хмарна автоматизація",
       "title": "ControlMonkey",
-      "summary": "Продуктовий сайт для хмарної інфраструктури та автоматизації infrastructure-as-code, що переносить інтерактивний референсний дизайн у повторно використовувані WordPress-блоки.",
+      "summary": "Допомагає організаціям керувати хмарною інфраструктурою, автоматизувати її та відновлювати після збоїв.",
       "imageAlt": "Головна сторінка платформи хмарної стійкості ControlMonkey",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "WordPress + Gutenberg + Tailwind"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Повторно використовувані блоки продуктового маркетингу"
         }
       }
     },
     "tr": {
       "tag": "Bulut otomasyonu",
       "title": "ControlMonkey",
-      "summary": "Etkileşimli referans tasarımı yeniden kullanılabilir WordPress içerik bloklarına dönüştüren bulut altyapısı ve infrastructure-as-code otomasyonu ürün sitesi.",
+      "summary": "Kuruluşların bulut altyapılarını yönetmesine, otomatikleştirmesine ve kurtarmasına yardımcı olur.",
       "imageAlt": "ControlMonkey bulut dayanıklılığı platformunun ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "WordPress + Gutenberg + Tailwind"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Yeniden kullanılabilir ürün pazarlama blokları"
         }
       }
     },
     "uk-ru": {
       "tag": "Облачная автоматизация",
       "title": "ControlMonkey",
-      "summary": "Продуктовый сайт для облачной инфраструктуры и автоматизации infrastructure-as-code, переносящий интерактивный референсный дизайн в переиспользуемые WordPress-блоки.",
+      "summary": "Помогает организациям управлять облачной инфраструктурой, автоматизировать её и восстанавливать после сбоев.",
       "imageAlt": "Главная страница платформы облачной устойчивости ControlMonkey",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "WordPress + Gutenberg + Tailwind"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Переиспользуемые блоки продуктового маркетинга"
         }
       }
     }

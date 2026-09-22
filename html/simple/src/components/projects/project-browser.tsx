@@ -26,7 +26,7 @@ export function ProjectBrowser({ projects, total, query }: { projects: ProjectPr
             <div className="row-top"><span className="technical-label">{String(index + 1).padStart(2, "0")} / {project.flagshipOrder ? "Selected client" : project.context ?? "Project"}</span>
               <button data-track="simple.project-browser.button-1" data-track-item={project.id} type="button" className="pin-control" aria-label={`${pinned === project.id ? "Unpin" : "Pin"} ${project.title} preview`} aria-pressed={pinned === project.id} aria-expanded={selected.id === project.id} onClick={() => select(project.id)}>{pinned === project.id ? "Pinned −" : "Inspect +"}</button></div>
             <h3><Link data-track="simple.project-browser.link-1" href={href(project)}>{project.title}<span aria-hidden="true">↗</span></Link></h3>
-            <p className="row-focus">{project.focus}</p><p className="row-role">{project.role}<span>{project.stack}</span></p>
+            <p className="row-focus">{project.focus}</p><p className="row-role">{project.role}</p>
             {selected.id === project.id && <div className="mobile-evidence"><ProjectEvidence project={project} href={href(project)} /></div>}
           </li>)}
         </m.ol>

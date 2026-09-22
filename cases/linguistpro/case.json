@@ -15,91 +15,55 @@
     "height": 900
   },
   "factOrder": [
-    "primary",
-    "system",
-    "proof"
+    "primary"
   ],
-  "nonTranslatableFacts": [
-    "system"
-  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "AI learning platform",
       "title": "LinguistPro",
-      "summary": "A role-based language-learning platform for students, tutors, and administrators with course delivery, access entitlements, dashboards, and AI-assisted course drafting.",
+      "summary": "A language-learning platform bringing together students, tutors, and course administration.",
       "imageAlt": "Placeholder image for LinguistPro",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Next.js + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Role-based learning operations"
         }
       }
     },
     "uk": {
       "tag": "AI-платформа навчання",
       "title": "LinguistPro",
-      "summary": "Рольова платформа вивчення мов для студентів, викладачів і адміністраторів із курсами, правами доступу, кабінетами та AI-підготовкою чернеток курсів.",
+      "summary": "Платформа вивчення мов, що об’єднує студентів, викладачів та адміністрування курсів.",
       "imageAlt": "Зображення-заповнювач для LinguistPro",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Рольове керування навчанням"
         }
       }
     },
     "tr": {
       "tag": "AI öğrenme platformu",
       "title": "LinguistPro",
-      "summary": "Öğrenci, eğitmen ve yöneticiler için kurs sunumu, erişim hakları, panolar ve AI destekli kurs taslağı oluşturma özelliklerine sahip rol tabanlı dil öğrenme platformu.",
+      "summary": "Öğrencileri, eğitmenleri ve kurs yönetimini bir araya getiren bir dil öğrenme platformu.",
       "imageAlt": "Yer tutucu görsel: LinguistPro",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Next.js + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Rol tabanlı öğrenim operasyonları"
         }
       }
     },
     "uk-ru": {
       "tag": "AI-платформа обучения",
       "title": "LinguistPro",
-      "summary": "Ролевая платформа изучения языков для студентов, преподавателей и администраторов с курсами, правами доступа, кабинетами и AI-подготовкой черновиков курсов.",
+      "summary": "Платформа изучения языков, объединяющая студентов, преподавателей и администрирование курсов.",
       "imageAlt": "Изображение-заполнитель для LinguistPro",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Dev Lead"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + Prisma + Gemini"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Ролевое управление обучением"
         }
       }
     }

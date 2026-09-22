@@ -5,92 +5,64 @@
   "slug": "hzl-global",
   "order": 280,
   "published": true,
-  "categoryIds": ["web"],
+  "categoryIds": [
+    "web"
+  ],
   "image": {
     "file": "hzl-global.png",
     "width": 1440,
     "height": 900
   },
-  "factOrder": ["primary", "system", "proof"],
-  "nonTranslatableFacts": ["system"],
+  "factOrder": [
+    "primary"
+  ],
+  "nonTranslatableFacts": [],
   "locales": {
     "en": {
       "tag": "Corporate landing",
       "title": "HZL Global",
-      "summary": "A focused corporate landing page delivered as a lightweight modern web application.",
+      "summary": "A cosmetics distribution business connecting beauty brands with their markets.",
       "imageAlt": "HZL Global cosmetics distribution homepage",
       "facts": {
         "primary": {
           "label": "Role",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Stack",
-          "value": "Next.js + React"
-        },
-        "proof": {
-          "label": "Focus",
-          "value": "Lightweight corporate web experience"
         }
       }
     },
     "uk": {
       "tag": "Корпоративний лендінг",
       "title": "HZL Global",
-      "summary": "Сфокусований корпоративний лендінг, реалізований як легкий сучасний вебзастосунок.",
+      "summary": "Компанія з дистрибуції косметики, що поєднує бренди краси з їхніми ринками.",
       "imageAlt": "Головна сторінка дистриб’ютора косметики HZL Global",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + React"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Легкий корпоративний вебдосвід"
         }
       }
     },
     "tr": {
       "tag": "Kurumsal landing",
       "title": "HZL Global",
-      "summary": "Hafif ve modern bir web uygulaması olarak geliştirilen odaklı kurumsal landing sayfası.",
+      "summary": "Güzellik markalarını pazarlarıyla buluşturan bir kozmetik dağıtım şirketi.",
       "imageAlt": "HZL Global kozmetik distribütörü ana sayfası",
       "facts": {
         "primary": {
           "label": "Rol",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Teknoloji",
-          "value": "Next.js + React"
-        },
-        "proof": {
-          "label": "Odak",
-          "value": "Hafif kurumsal web deneyimi"
         }
       }
     },
     "uk-ru": {
       "tag": "Корпоративный лендинг",
       "title": "HZL Global",
-      "summary": "Сфокусированный корпоративный лендинг, реализованный как легкое современное веб-приложение.",
+      "summary": "Компания по дистрибуции косметики, связывающая бьюти-бренды с их рынками.",
       "imageAlt": "Главная страница дистрибьютора косметики HZL Global",
       "facts": {
         "primary": {
           "label": "Роль",
           "value": "Full-stack Developer"
-        },
-        "system": {
-          "label": "Стек",
-          "value": "Next.js + React"
-        },
-        "proof": {
-          "label": "Фокус",
-          "value": "Легкий корпоративный веб-опыт"
         }
       }
     }
