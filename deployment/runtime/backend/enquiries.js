@@ -51,7 +51,7 @@ class Enquiries {
     try {
       this.store.db.prepare('INSERT INTO enquiries (id,created_at,form,kind,payload,fingerprint) VALUES (?,?,?,?,?,?)')
         .run(data.requestId, Date.now(), payload.form, payload.kind || 'contact', this.store.seal(payload), fingerprint);
-      this.store.notify('New website enquiry', 'A new message is available in Submissions.');
+      this.store.notify('New website enquiry', 'A new message is available in Submissions.', '', true, data.requestId);
       this.store.db.exec('COMMIT');
     } catch (error) { this.store.db.exec('ROLLBACK'); throw error; }
     json(res, 201, { ok: true });
@@ -64,7 +64,11 @@ class Enquiries {
     const args = status === 'all' ? [] : [status];
     const total = this.store.db.prepare('SELECT COUNT(*) AS count FROM enquiries' + where).get(...args).count;
     const rows = this.store.db.prepare('SELECT id,created_at,status,payload FROM enquiries' + where + ' ORDER BY created_at DESC LIMIT 25 OFFSET ?').all(...args, (page - 1) * 25);
-    return { total, page, pages: Math.max(1, Math.ceil(total / 25)), items: rows.map(({ payload, ...row }) => ({ ...row, content: this.store.unseal(payload) })) };
+    const counts = { all: 0, new: 0, read: 0, archived: 0 };
+    for (const row of this.store.db.prepare('SELECT status, COUNT(*) AS count FROM enquiries GROUP BY status').all()) {
+      counts[row.status] = row.count; counts.all += row.count;
+    }
+    return { counts, total, page, pages: Math.max(1, Math.ceil(total / 25)), items: rows.map(({ payload, ...row }) => ({ ...row, content: this.store.unseal(payload) })) };
   }
   update(data) {
     if (typeof data.id !== 'string' || !['new', 'read', 'archived'].includes(data.status)) throw new Error('Choose a valid enquiry and status.');

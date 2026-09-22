@@ -1,4 +1,5 @@
 const nodemailer = require('nodemailer');
+const { enquiryEmail } = require('./enquiry-email');
 
 class Monitor {
   constructor(store, upwork, env) {
@@ -34,13 +35,15 @@ class Monitor {
   }
 
   async email() {
-    if (!this.mailer || !this.env.ALERT_EMAIL) return;
+    if (!this.mailer) return;
     const rows = this.store.db.prepare("SELECT * FROM notifications WHERE email_status='pending' AND retry_at<=? ORDER BY created_at LIMIT 10").all(Date.now());
     for (const row of rows) {
+      if (!row.enquiry_id && !this.env.ALERT_EMAIL) continue;
       try {
+        const details = row.enquiry_id ? enquiryEmail(this.store, row.enquiry_id, this.env) : {};
         const result = await this.mailer.sendMail({ from: this.env.SMTP_FROM, to: this.env.ALERT_EMAIL,
           subject: row.title.replace(/[\r\n]/g, ' '), text: row.message + '\n\n' + row.url + '\n\nDashboard: ' + this.env.SITE_ORIGIN + this.env.DASHBOARD_PATH,
-          messageId: '<' + row.id + '@tunca.site>' });
+          messageId: '<' + row.id + '@tunca.site>', ...details });
         if (!result.accepted?.length) throw new Error('Recipient not accepted');
         this.store.db.prepare("UPDATE notifications SET email_status='sent' WHERE id=?").run(row.id);
       } catch {

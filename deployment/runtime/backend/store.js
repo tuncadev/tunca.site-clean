@@ -20,6 +20,9 @@ class Store {
       CREATE TABLE IF NOT EXISTS notifications (id TEXT PRIMARY KEY, title TEXT NOT NULL, message TEXT NOT NULL,
         url TEXT NOT NULL DEFAULT '', created_at INTEGER NOT NULL, read_at INTEGER,
         email_status TEXT NOT NULL DEFAULT 'none', attempts INTEGER NOT NULL DEFAULT 0, retry_at INTEGER NOT NULL DEFAULT 0);`);
+    if (!this.db.prepare('PRAGMA table_info(notifications)').all().some(column => column.name === 'enquiry_id')) {
+      this.db.exec('ALTER TABLE notifications ADD COLUMN enquiry_id TEXT');
+    }
   }
 
   get(key) {
@@ -47,9 +50,9 @@ class Store {
     return JSON.parse(Buffer.concat([cipher.update(encrypted), cipher.final()]).toString());
   }
 
-  notify(title, message, url = '', email = false) {
-    this.db.prepare('INSERT INTO notifications (id,title,message,url,created_at,email_status) VALUES (?,?,?,?,?,?)')
-      .run(crypto.randomUUID(), title, message, url, Date.now(), email ? 'pending' : 'none');
+  notify(title, message, url = '', email = false, enquiryId = null) {
+    this.db.prepare('INSERT INTO notifications (id,title,message,url,created_at,email_status,enquiry_id) VALUES (?,?,?,?,?,?,?)')
+      .run(crypto.randomUUID(), title, message, url, Date.now(), email ? 'pending' : 'none', enquiryId);
   }
 }
 

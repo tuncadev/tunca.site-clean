@@ -37,6 +37,7 @@ function createBackend(env) {
     [dashboardPath + '/analytics-explorer.js']: ['analytics-explorer.js', 'text/javascript'],
     [dashboardPath + '/analytics.js']: ['analytics.js', 'text/javascript'],
     [dashboardPath + '/workspace.js']: ['workspace.js', 'text/javascript'],
+    [dashboardPath + '/enquiry-fields.js']: ['enquiry-fields.js', 'text/javascript'],
     [dashboardPath + '/enquiries.js']: ['enquiries.js', 'text/javascript'],
     [dashboardPath + '/dashboard.css']: ['dashboard.css', 'text/css'] };
 

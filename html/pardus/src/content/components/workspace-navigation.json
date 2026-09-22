@@ -51,7 +51,7 @@
         "insights": "Insights",
         "about": "About",
         "contact": "Contact",
-        "discuss-project": "Discuss a project or role"
+        "discuss-project": "Discuss a project"
       }
     },
     "uk": {
@@ -64,7 +64,7 @@
         "insights": "Матеріали",
         "about": "Докладніше",
         "contact": "Контакти",
-        "discuss-project": "Обговорімо проєкт або вакансію"
+        "discuss-project": "Обговорімо проєкт"
       }
     },
     "tr": {
@@ -77,7 +77,7 @@
         "insights": "İçgörüler",
         "about": "Hakkımda",
         "contact": "İletişim",
-        "discuss-project": "Bir projeyi veya pozisyonu konuşalım"
+        "discuss-project": "Bir projeyi konuşalım"
       }
     },
     "uk-ru": {
@@ -90,7 +90,7 @@
         "insights": "Материалы",
         "about": "Подробнее",
         "contact": "Контакты",
-        "discuss-project": "Обсудим проект или вакансию"
+        "discuss-project": "Обсудим проект"
       }
     }
   }

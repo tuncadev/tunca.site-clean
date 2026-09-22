@@ -10,6 +10,7 @@
     <script src="__DASHBOARD_PATH__/analytics-explorer.js" defer></script>
     <script src="__DASHBOARD_PATH__/analytics.js" defer></script>
     <script src="__DASHBOARD_PATH__/dashboard.js" defer></script>
+    <script src="__DASHBOARD_PATH__/enquiry-fields.js" defer></script>
     <script src="__DASHBOARD_PATH__/enquiries.js" defer></script>
   </head>
   <body>
@@ -389,7 +390,7 @@
             </div>
           </div>
           <div data-page="forms" hidden>
-            <section class="panel"><div class="panel-heading"><div><h2>Public enquiry forms</h2><p>Messages are saved to your private Submissions inbox. No email notifications are sent.</p></div></div>
+            <section class="panel"><div class="panel-heading"><div><h2>Public enquiry forms</h2><p>Messages are saved to your private Submissions inbox. Details are also queued for email delivery to dev@tunca.site.</p><p id="enquiry-email-note" role="status">Email delivery depends on the configured SMTP connection.</p></div></div>
               <div class="columns">
                 <article><h3>Quick contact</h3><p>Name, email, and a message.</p><div class="actions"><a href="/simple/contact/">Simple ↗</a><a href="/pardus/en/contact/">Pardus ↗</a></div></article>
                 <article><h3>Project &amp; employment enquiry</h3><p>Four steps covering the work, technical needs, budget and timing, then contact details and review.</p><div class="actions"><a href="/simple/discuss-project/">Simple ↗</a><a href="/pardus/en/discuss-project/">Pardus ↗</a></div></article>
@@ -397,10 +398,26 @@
             </section>
           </div>
           <div data-page="submissions" hidden>
-            <section class="panel"><div class="panel-heading"><div><h2>Enquiry inbox</h2><p>Read messages, reply by email, and keep track of follow-ups.</p></div>
-              <div class="actions"><label>Status<select id="enquiry-status"><option value="all">All</option><option value="new">New</option><option value="read">Read</option><option value="archived">Archived</option></select></label><button id="enquiry-refresh" type="button" class="secondary">Refresh enquiries</button></div>
-            </div><p id="enquiry-feedback" role="status" aria-live="polite"></p><div id="enquiry-list" class="list"></div>
-              <div class="actions"><button id="enquiry-prev" type="button" class="secondary" disabled>Previous page</button><button id="enquiry-next" type="button" class="secondary" disabled>Next page</button></div>
+            <section class="panel enquiry-panel" aria-labelledby="enquiry-title">
+              <header class="enquiry-header">
+                <div><span class="enquiry-eyebrow">Your conversations</span><h2 id="enquiry-title">Enquiry inbox</h2><p>New ideas, opportunities, and people to connect with.</p></div>
+                <button id="enquiry-refresh" type="button" class="secondary">Refresh inbox</button>
+              </header>
+              <div class="enquiry-toolbar">
+                <div id="enquiry-filters" class="enquiry-filters" role="group" aria-label="Filter enquiries">
+                  <button type="button" data-status="all" aria-pressed="true">All <span data-count="all">0</span></button>
+                  <button type="button" data-status="new" aria-pressed="false">New <span data-count="new">0</span></button>
+                  <button type="button" data-status="read" aria-pressed="false">Read <span data-count="read">0</span></button>
+                  <button type="button" data-status="archived" aria-pressed="false">Archived <span data-count="archived">0</span></button>
+                </div>
+                <p id="enquiry-feedback" role="status" aria-live="polite"></p>
+              </div>
+              <div class="enquiry-workspace" id="enquiry-workspace">
+                <div class="enquiry-sidebar"><div id="enquiry-list" aria-label="Enquiries"></div>
+                  <nav class="enquiry-pagination" aria-label="Enquiry pages"><button id="enquiry-prev" type="button" class="secondary" disabled>Previous</button><span id="enquiry-page">1 / 1</span><button id="enquiry-next" type="button" class="secondary" disabled>Next</button></nav>
+                </div>
+                <article id="enquiry-detail" class="enquiry-detail" aria-label="Selected enquiry"></article>
+              </div>
             </section>
           </div>
           <div data-page="analytics" hidden>

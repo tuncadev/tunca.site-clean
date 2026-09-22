@@ -1,27 +1,12 @@
 (() => {
   const byId = id => document.getElementById(id);
-  const labels = { name: 'Name', email: 'Email', company: 'Company', website: 'Website', title: 'Project / role',
-    message: 'Message / brief', projectType: 'Project type', employmentType: 'Employment type', stack: 'Preferred technologies',
-    otherStack: 'Other technologies', currentState: 'Existing work', scope: 'Features and integrations', materials: 'Available resources',
-    workMode: 'Working arrangement', location: 'Location / time zone', hiringProcess: 'Hiring process', currency: 'Currency',
-    budget: 'Project budget', compensation: 'Compensation and period', timing: 'Timing', deadline: 'Target date', deadlineNote: 'Timing context',
-    theme: 'Portfolio theme', locale: 'Language' };
-  const values = { wordpress: 'WordPress', woocommerce: 'WooCommerce', shopify: 'Shopify', 'react-next': 'React / Next.js',
-    node: 'Node.js', 'php-laravel': 'PHP / Laravel', python: 'Python', other: 'Other', unsure: 'Not sure / would like advice',
-    unknown: 'Does not know about technologies', 'under-1000': 'Under 1,000', '1000-3000': '1,000–3,000', '3000-10000': '3,000–10,000',
-    '10000-25000': '10,000–25,000', '25000-plus': '25,000+', flexible: 'Flexible', asap: 'As soon as possible',
-    '1-3-months': 'Within 1–3 months', '3-6-months': 'Within 3–6 months', specific: 'Specific date',
-    'full-time': 'Full-time', 'part-time': 'Part-time', contract: 'Contract', remote: 'Remote', hybrid: 'Hybrid', onsite: 'On site',
-    website: 'Website', ecommerce: 'Online store', application: 'Web / business application', automation: 'AI or automation',
-    maintenance: 'Maintenance / improvements', consultation: 'Consultation' };
-  let page = 1, pages = 1, sequence = 0;
+  const { labels, display, type, groups, present } = window.EnquiryFields;
+  let page = 1, pages = 1, sequence = 0, status = 'all', selected = null, items = [], busy = false;
   const node = (tag, text, className) => { const item = document.createElement(tag); if (text !== undefined) item.textContent = text; if (className) item.className = className; return item; };
-  const type = item => item.content.form === 'contact' ? 'Contact' : item.content.kind === 'employment' ? 'Employment offer' : 'Project brief';
-  const choices = new Set(['projectType', 'employmentType', 'workMode', 'budget', 'timing']);
-  const display = (key, value) => key === 'stack' ? value.map(entry => Object.hasOwn(values, entry) ? values[entry] : entry).join(', ')
-    : choices.has(key) && Object.hasOwn(values, value) ? values[value] : value;
+  const date = timestamp => new Date(timestamp).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+  const badge = value => node('span', value[0].toUpperCase() + value.slice(1), 'enquiry-badge enquiry-badge--' + value);
   async function api(method = 'GET', data) {
-    const params = new URLSearchParams({ status: byId('enquiry-status').value, page: String(page) });
+    const params = new URLSearchParams({ status, page: String(page) });
     const response = await fetch('/api/dashboard/enquiries' + (method === 'GET' ? '?' + params : ''), {
       method, credentials: 'same-origin', cache: 'no-store', headers: data ? { 'Content-Type': 'application/json' } : {},
       body: data ? JSON.stringify(data) : undefined });
@@ -29,51 +14,107 @@
     if (!response.ok) throw new Error(response.status === 401 ? 'Sign in again to view enquiries.' : result.error || 'Could not load enquiries.');
     return result;
   }
-  function render(item) {
-    const row = node('details', undefined, 'enquiry-item');
-    const summary = node('summary');
-    summary.append(node('strong', item.content.title || item.content.name), node('span', type(item) + ' · ' + item.status),
-      node('small', item.content.name + ' · ' + new Date(item.created_at).toLocaleString()));
-    row.append(summary);
-    const content = node('dl', undefined, 'enquiry-details');
-    for (const [key, label] of Object.entries(labels)) {
-      const value = item.content[key];
-      if (!value || (Array.isArray(value) && !value.length)) continue;
-      const pair = node('div'); pair.append(node('dt', label), node('dd', display(key, value))); content.append(pair);
+  function empty(title, description) {
+    const block = node('div', undefined, 'enquiry-empty');
+    const symbol = node('span', '✉', 'enquiry-empty-symbol'); symbol.setAttribute('aria-hidden', 'true');
+    block.append(symbol, node('h3', title), node('p', description)); return block;
+  }
+  function renderList() {
+    const list = byId('enquiry-list'); list.replaceChildren();
+    for (const item of items) {
+      const row = node('button', undefined, 'enquiry-row'); row.type = 'button';
+      row.setAttribute('aria-pressed', String(item.id === selected)); row.setAttribute('aria-controls', 'enquiry-detail');
+      const top = node('span', undefined, 'enquiry-row-top');
+      top.append(node('span', item.content.name, 'enquiry-sender'), node('time', date(item.created_at)));
+      top.lastChild.dateTime = new Date(item.created_at).toISOString();
+      const bottom = node('span', undefined, 'enquiry-row-bottom'); bottom.append(node('span', type(item.content)), badge(item.status));
+      row.append(top, node('strong', item.content.title || 'A new conversation'), node('span', item.content.message, 'enquiry-preview'), bottom);
+      row.addEventListener('click', () => {
+        if (busy) return;
+        selected = item.id;
+        for (const button of list.children) button.setAttribute('aria-pressed', String(button === row));
+        renderDetail();
+        byId('enquiry-detail-title')?.focus({ preventScroll: true });
+      });
+      list.append(row);
     }
-    row.append(content);
-    const actions = node('div', undefined, 'actions');
-    const reply = node('a', 'Reply by email');
+    if (!items.length) list.append(empty('All clear', status === 'all' ? 'New messages will appear here.' : 'No ' + status + ' enquiries right now.'));
+  }
+  async function update(item, nextStatus) {
+    if (busy) return;
+    busy = true; sequence++; byId('enquiry-feedback').textContent = 'Saving status…';
+    byId('enquiry-detail').querySelectorAll('button').forEach(button => button.disabled = true);
+    try { await api('PUT', { id: item.id, status: nextStatus }); }
+    catch (error) { byId('enquiry-feedback').textContent = error.message; busy = false; renderDetail(); return; }
+    busy = false; await load();
+  }
+  function renderDetail() {
+    const panel = byId('enquiry-detail'); panel.replaceChildren();
+    const item = items.find(entry => entry.id === selected);
+    if (!item) { panel.append(empty('Room for the next opportunity', 'Choose an enquiry to read its details and continue the conversation.')); return; }
+    const header = node('header', undefined, 'enquiry-detail-header');
+    const kicker = node('div', undefined, 'enquiry-detail-kicker'); kicker.append(node('span', type(item.content), 'enquiry-eyebrow'), badge(item.status));
+    const heading = node('h3', item.content.title || 'Message from ' + item.content.name); heading.id = 'enquiry-detail-title'; heading.tabIndex = -1;
+    header.append(kicker, heading, node('p', 'Received ' + new Date(item.created_at).toLocaleString()));
+    panel.append(header);
+    const sender = node('div', undefined, 'enquiry-contact');
+    const avatar = node('span', item.content.name.split(/\s+/).slice(0, 2).map(word => Array.from(word)[0]).join('').toUpperCase(), 'enquiry-avatar'); avatar.setAttribute('aria-hidden', 'true');
+    const identity = node('div'); identity.append(node('strong', item.content.name), node('span', item.content.email));
+    const reply = node('a', 'Reply by email ↗', 'enquiry-reply');
     reply.href = 'mailto:' + encodeURIComponent(item.content.email) + '?subject=' + encodeURIComponent('Re: ' + (item.content.title || 'Your enquiry'));
-    const label = node('label', 'Status'); const select = node('select');
-    for (const status of ['new', 'read', 'archived']) { const option = node('option', status[0].toUpperCase() + status.slice(1)); option.value = status; select.append(option); }
-    select.value = item.status; label.append(select);
-    select.addEventListener('change', async () => {
-      select.disabled = true;
-      try { await api('PUT', { id: item.id, status: select.value }); await load(); }
-      catch (error) { byId('enquiry-feedback').textContent = error.message; select.value = item.status; }
-      finally { select.disabled = false; }
-    });
-    actions.append(reply, label); row.append(actions); return row;
+    sender.append(avatar, identity, reply); panel.append(sender);
+    for (const [title, keys] of groups) {
+      const fields = keys.filter(key => present(item.content[key]) && !['name', 'email', 'title'].includes(key));
+      if (!fields.length) continue;
+      const section = node('section', undefined, 'enquiry-section'); section.append(node('h4', title));
+      const content = node('dl', undefined, 'enquiry-details');
+      for (const key of fields) {
+        const pair = node('div', undefined, ['message', 'scope', 'currentState', 'materials', 'hiringProcess', 'deadlineNote'].includes(key) ? 'enquiry-field-wide' : '');
+        pair.append(node('dt', labels[key]), node('dd', display(key, item.content[key]))); content.append(pair);
+      }
+      section.append(content); panel.append(section);
+    }
+    const actions = node('div', undefined, 'enquiry-detail-actions');
+    for (const [nextStatus, label] of [['read', 'Mark as read'], ['new', 'Mark as new'], ['archived', 'Archive enquiry']]) {
+      if (item.status === nextStatus) continue;
+      const button = node('button', label, 'secondary'); button.type = 'button';
+      button.addEventListener('click', () => update(item, nextStatus)); actions.append(button);
+    }
+    panel.append(actions);
   }
   async function load() {
+    if (busy) return;
     const current = ++sequence;
     byId('enquiry-feedback').textContent = 'Loading enquiries…';
+    byId('enquiry-workspace').setAttribute('aria-busy', 'true');
     try {
       const result = await api(); if (current !== sequence) return;
       pages = result.pages;
       if (page > pages) { page = pages; return load(); }
-      const list = byId('enquiry-list'); list.replaceChildren();
-      result.items.forEach(item => list.append(render(item)));
-      if (!result.items.length) list.append(node('p', 'No enquiries in this view yet.'));
-      byId('enquiry-feedback').textContent = result.total + ' enquiries · Page ' + page + ' of ' + pages;
+      items = result.items;
+      if (!items.some(item => item.id === selected)) selected = items[0]?.id || null;
+      document.querySelectorAll('[data-count]').forEach(element => element.textContent = result.counts[element.dataset.count] || 0);
+      renderList(); renderDetail();
+      byId('enquiry-feedback').textContent = result.total + (result.total === 1 ? ' enquiry' : ' enquiries');
+      byId('enquiry-page').textContent = page + ' / ' + pages;
       byId('enquiry-prev').disabled = page <= 1; byId('enquiry-next').disabled = page >= pages;
     } catch (error) { if (current === sequence) byId('enquiry-feedback').textContent = error.message; }
+    finally { if (current === sequence) byId('enquiry-workspace').setAttribute('aria-busy', 'false'); }
   }
-  byId('enquiry-status').addEventListener('change', () => { page = 1; load(); });
-  byId('enquiry-prev').addEventListener('click', () => { if (page > 1) { page--; load(); } });
-  byId('enquiry-next').addEventListener('click', () => { if (page < pages) { page++; load(); } });
+  byId('enquiry-filters').addEventListener('click', event => {
+    const button = event.target.closest('button[data-status]'); if (!button || busy) return;
+    status = button.dataset.status; page = 1;
+    byId('enquiry-filters').querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    load();
+  });
+  byId('enquiry-prev').addEventListener('click', () => { if (page > 1 && !busy) { page--; load(); } });
+  byId('enquiry-next').addEventListener('click', () => { if (page < pages && !busy) { page++; load(); } });
   byId('enquiry-refresh').addEventListener('click', load);
-  window.addEventListener('dashboard:state', load);
-  load();
+  // Do not erase the reading position on the dashboard's regular state refresh.
+  window.addEventListener('dashboard:state', event => {
+    const configured = event.detail?.email?.configured;
+    const note = byId('enquiry-email-note');
+    if (note) note.textContent = configured ? 'New enquiry details are queued for dev@tunca.site.' : 'Email is waiting for SMTP configuration. Enquiries remain saved here.';
+  });
+  renderDetail(); load();
 })();
