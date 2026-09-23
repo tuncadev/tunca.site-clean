@@ -36,7 +36,7 @@ fs.mkdirSync(output, { recursive: true, mode: 0o700 });
 const write = (name, value) => fs.writeFileSync(path.join(output, name), value, { mode: 0o600 });
 const php = value => `'${String(value).replaceAll('\\', '\\\\').replaceAll("'", "\\'")}'`;
 const host = `${frontend}.tunca.site`;
-const privateRoot = '/home/citymody/tunca.site/shared/blueprint';
+const authFile = '/home/citymody/tunca.site/.blueprint.htpasswd';
 const constants = {
   DB_HOST: database.HOST, DB_NAME: database.NAME, DB_USER: database.USER, DB_PASSWORD: database.PASSWORD,
   DB_CHARSET: 'utf8mb4', DB_COLLATE: '', WP_HOME: `https://${host}`, WP_SITEURL: `https://${host}`,
@@ -60,7 +60,7 @@ write('htpasswd', `${env.BLUEPRINT_HTTP_USER}:${hash.stdout.trim()}\n`);
 write('.htaccess', `# Private blueprint: all extensions must reach Apache (hosting static_files must be empty).
 AuthType Basic
 AuthName "Private WordPress blueprint"
-AuthUserFile "${privateRoot}/htpasswd"
+AuthUserFile "${authFile}"
 Require valid-user
 Options -Indexes -MultiViews
 DirectoryIndex index.php

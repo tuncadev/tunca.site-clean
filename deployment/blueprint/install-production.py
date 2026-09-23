@@ -7,6 +7,7 @@ import subprocess
 
 ROOT = Path('/home/citymody/tunca.site/blueprint')
 PRIVATE = Path('/home/citymody/tunca.site/shared/blueprint')
+AUTH_FILE = Path('/home/citymody/tunca.site/.blueprint.htpasswd')
 PAYLOAD = Path(__file__).resolve().parent
 
 
@@ -31,8 +32,12 @@ if settings['url'] != 'https://blueprint.tunca.site':
     raise SystemExit('Unexpected production URL.')
 
 # Put access protection in place before publishing WordPress files.
-shutil.copyfile(str(PAYLOAD / 'htpasswd'), str(PRIVATE / 'htpasswd'))
-os.chmod(str(PRIVATE / 'htpasswd'), 0o600)
+# Apache is not the PHP account user and cannot traverse the private shared directory.
+# Only the password hash is readable; this file is outside all document roots.
+if AUTH_FILE.exists():
+    raise SystemExit('Blueprint authentication file already exists; refusing overwrite.')
+shutil.copyfile(str(PAYLOAD / 'htpasswd'), str(AUTH_FILE))
+os.chmod(str(AUTH_FILE), 0o644)
 shutil.copyfile(str(PAYLOAD / '.htaccess'), str(ROOT / '.htaccess'))
 os.chmod(str(ROOT / '.htaccess'), 0o644)
 print(run(['core', 'download', '--version=7.1.2', '--skip-content']))
