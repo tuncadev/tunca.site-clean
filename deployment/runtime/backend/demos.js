@@ -40,6 +40,11 @@ class Demos {
       deployedAt: row.deployed_at, expiresAt: row.expires_at, frontendUrl: ready ? `${this.config.origin}/${row.id}/` : '',
       dashboardUrl: ready ? `${this.config.origin}/${row.id}/${this.config.dashboardSlug}/` : '',
       error: row.error, username: '', password: '', publishedUrl: '' };
+    if (owner) result.cleanupStatus = row.status === 'cleanup_failed' ? 'failed'
+      : row.status === 'cleaning' ? 'running'
+      : row.status === 'provisioning' && row.final_status ? 'queued'
+      : ['expired', 'revoked', 'failed'].includes(row.status) ? 'removed'
+      : row.status === 'pending' ? 'not_created' : 'available';
     if (ready && row.credentials) Object.assign(result, this.store.unseal(row.credentials));
     if (owner && row.token_secret && ['pending', 'provisioning', 'ready'].includes(status)) result.publishedUrl = `${this.siteOrigin}/demo/${this.store.unseal(row.token_secret)}`;
     return result;

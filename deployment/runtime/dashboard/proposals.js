@@ -122,6 +122,12 @@
       if (demo.status === 'pending') card.append(node('p', 'Not deployed yet. Opening the share link requests deployment; the 24-hour clock starts only after deployment succeeds.', 'proposal-demo-note'));
       if (demo.status === 'provisioning') card.append(node('p', 'Preparing the WordPress files and database. The 24-hour clock starts after deployment succeeds. This status updates automatically.', 'proposal-demo-note'));
       if (demo.status === 'cleanup_failed') card.append(node('p', 'The demo is unavailable, but its files or database still need cleanup.', 'proposal-demo-note'));
+      const cleanupMessages = {
+        queued: 'Deletion queued. Access is blocked; files and database will be removed when setup stops.',
+        running: 'Deleting demo files, database and database user…',
+        removed: 'Demo data removed. No instance files, database or database user remain.',
+      };
+      if (cleanupMessages[demo.cleanupStatus]) card.append(node('p', cleanupMessages[demo.cleanupStatus], 'proposal-demo-note'));
       if (demo.error) card.append(node('p', String(demo.error), 'proposal-demo-error'));
       const shareUrl = demoUrl(demo.publishedUrl);
       if (shareUrl && !demoTerminal.has(demo.status)) {
@@ -173,22 +179,27 @@
           credentials.append(fields); card.append(credentials);
         }
       }
-      if (['pending', 'provisioning', 'ready'].includes(demo.status) && /^[a-f0-9]{32}$/i.test(demo.id)) {
-        const revoke = demoAction('Revoke demo link', async () => {
-          if (demoMutating || !window.confirm('Revoke this demo link? Visitors will lose access and this link cannot be started again.')) return;
+      const cleanupBusy = ['queued', 'running'].includes(demo.cleanupStatus);
+      const actions = [];
+      if (!cleanupBusy && ['pending', 'provisioning', 'ready'].includes(demo.status)) actions.push(false);
+      if (['available', 'failed'].includes(demo.cleanupStatus)) actions.push(true);
+      if (/^[a-f0-9]{32}$/i.test(demo.id)) for (const deleting of actions) {
+        const action = demoAction(deleting ? 'Delete demo data' : 'Revoke demo link', async () => {
+          const confirmation = deleting
+            ? 'Permanently delete this demo’s files, uploads, database and database user? Visitors will lose access and the link cannot be reused. The blueprint and proposal will be kept.'
+            : 'Revoke this demo link? Visitors will lose access, its files and database will be removed, and this link cannot be started again.';
+          if (demoMutating || !window.confirm(confirmation)) return;
           demoMutationVersion++;
-          demoMutating = true; revoke.disabled = true; $('#proposal-demo-create').disabled = true;
-          clearTimeout(demoTimer); demoFeedback('Revoking demo link…');
+          demoMutating = true; action.disabled = true; $('#proposal-demo-create').disabled = true;
+          clearTimeout(demoTimer); demoFeedback(deleting ? 'Requesting demo data deletion…' : 'Revoking demo link…');
           try {
             await request('/api/dashboard/demos/' + encodeURIComponent(demo.id) + '/revoke', 'POST', {});
-            demos = demos.map(item => item.id === demo.id ? { ...item, status: 'revoked', publishedUrl: '', username: '', password: '' } : item);
-            renderDemos();
-            demoFeedback('Demo link revoked.');
+            demoFeedback(deleting ? 'Deletion requested. Cleanup status is shown below.' : 'Demo link revoked. Cleanup status is shown below.');
             await refreshDemos(true);
-          } catch (error) { demoFeedback(error.message || 'Could not revoke the demo link.', true); }
-          finally { demoMutating = false; revoke.disabled = false; $('#proposal-demo-create').disabled = !demoEnabled; scheduleDemos(); }
+          } catch (error) { demoFeedback(error.message || 'Could not remove the demo.', true); }
+          finally { demoMutating = false; action.disabled = false; $('#proposal-demo-create').disabled = !demoEnabled; scheduleDemos(); }
         });
-        revoke.classList.add('proposal-demo-revoke'); card.append(revoke);
+        action.classList.add('proposal-demo-revoke'); card.append(action);
       }
       list.append(card);
     });
@@ -197,7 +208,7 @@
   function scheduleDemos() {
     clearTimeout(demoTimer);
     if (!demoProposalId || document.hidden || demoMutating) return;
-    const interval = demos.some(demo => demo.status === 'provisioning') ? 5000 : 15000;
+    const interval = demos.some(demo => demo.status === 'provisioning' || ['queued', 'running'].includes(demo.cleanupStatus)) ? 5000 : 15000;
     demoTimer = setTimeout(() => refreshDemos(), interval);
   }
 
