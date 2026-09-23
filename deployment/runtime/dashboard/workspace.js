@@ -61,6 +61,7 @@
       "Upwork",
       "Find opportunities, follow your searches, and prepare your next pitch.",
     ],
+    proposals: ["Proposals", "Track your Upwork proposals, budgets, and design pages."],
     settings: ["Settings", "Make this workspace your own."],
   };
   document.addEventListener("DOMContentLoaded", () => {
@@ -71,7 +72,8 @@
       menu.setAttribute("aria-expanded", "false");
     };
     function showPage() {
-      const requested = location.hash.slice(1) || (location.pathname.endsWith("/analytics") ? "analytics" : "overview");
+      const requested = location.pathname.startsWith('/admin/upwork/proposals') ? 'proposals' :
+        location.hash.slice(1) || (location.pathname.endsWith("/analytics") ? "analytics" : "overview");
       const page = Object.hasOwn(pages, requested) ? requested : "overview";
       document.querySelectorAll("[data-page]").forEach((panel) => {
         panel.hidden = panel.dataset.page !== page;
@@ -86,6 +88,7 @@
         pages[page][0];
       document.getElementById("page-description").textContent = pages[page][1];
       document.title = pages[page][0] + " · Tunca workspace";
+      document.getElementById('refresh').hidden = page === 'proposals';
       closeMenu();
     }
     window.addEventListener("hashchange", () => {

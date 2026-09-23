@@ -45,3 +45,11 @@ The dashboard now uses a sidebar workspace with Overview, Email, Forms, Submissi
 Existing Upwork searches, notifications, job matches and portfolio drafts remain in the Upwork panel. The overview uses these existing records. Incoming IMAP/POP3, editable SMTP settings, forms, submissions and analytics are planned interfaces with disabled configuration fields or explicit empty states. They do not collect visitor data, connect mailboxes or send messages. Existing configured SMTP notification delivery is unchanged.
 
 Design and browser review take place at https://tunca.local/<DASHBOARD_SLUG>. Do not use external design/preview services or publish local dashboard development without an explicit request.
+
+## Proposal management
+
+`/admin/upwork/proposals` lists proposals; `/admin/upwork/proposals/new` creates one and `/admin/upwork/proposals/<id>` edits it. The fixed admin paths use the existing dashboard credentials and theme. The dashboard sidebar links to the list regardless of `DASHBOARD_SLUG`. The authenticated `/api/dashboard/proposals` API supports list/create and `/<id>` supports read/update, with the same same-origin JSON mutation checks as the dashboard.
+
+Each proposal stores a title, optional Upwork URL or ID, optional offered and approved USD budgets, an accepted checkbox, and an ordered list of full HTTP(S) page URLs. Budgets persist as integer cents; blank amounts remain distinct from zero. Internal UUIDs are separate from Upwork IDs. A new `proposals` table is created in the existing local SQLite database without replacing other data. No Upwork API connection is needed and nothing is submitted to Upwork.
+
+Page URLs have no prescribed page names or fixed row-count limit (requests are bounded to 1 MiB). The intended design address is `/upwork/proposal/<id>/<page>`, with normal URL encoding for special characters. Saving links only records them: design creation is a separate task. Future static pages can use the existing public-file routing and `html/static/upwork/proposal/<id>/` source directory; absent pages continue to return 404. Proposal budgets, references, and acceptance status remain private. These dashboard changes are local until explicitly authorized for publication.

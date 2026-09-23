@@ -1,0 +1,27 @@
+.proposal-toolbar, .proposal-pages-heading, .proposal-card-heading {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.proposal-toolbar { margin-bottom: 20px; flex-wrap: wrap; color: var(--muted); }
+.proposal-primary { background: var(--primary); color: #fff; border-radius: 8px; padding: 10px 16px; font-weight: 600; }
+.proposal-list { display: grid; gap: 14px; }
+.proposal-card { padding: 22px; }
+.proposal-card h2 { font-size: 17px; overflow-wrap: anywhere; }
+.proposal-card p { color: var(--muted); margin-bottom: 0; }
+.proposal-fields { border: 0; margin: 0; padding: 0 22px 24px; display: grid; gap: 20px; min-width: 0; }
+.proposal-budgets { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.proposal-accepted { flex-direction: row; align-items: center; }
+.proposal-accepted input { width: 18px; height: 18px; accent-color: var(--primary); }
+.proposal-pages-heading h3 { margin: 0; }
+.proposal-hint { margin: -10px 0 0; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+#proposal-pages { display: grid; gap: 14px; }
+.proposal-page-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: end; gap: 10px; }
+.proposal-page-row a { padding: 10px 0; }
+#proposal-id, #proposal-saved-at { font-size: 12px; overflow-wrap: anywhere; }
+#proposal-feedback { color: var(--mint-ink); }
+#proposal-feedback.error { color: var(--pink-ink); }
+@media (max-width: 600px) {
+  .proposal-budgets { grid-template-columns: 1fr; }
+  .proposal-page-row { grid-template-columns: 1fr auto; }
+  .proposal-page-row label { grid-column: 1 / -1; }
+  .proposal-card-heading { align-items: flex-start; }
+}

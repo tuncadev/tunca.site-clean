@@ -6,6 +6,7 @@ const { Upwork } = require('./upwork');
 const { Monitor } = require('./monitor');
 const { Analytics } = require('./analytics');
 const { Enquiries } = require('./enquiries');
+const { Proposals, isProposalPage } = require('./proposals');
 const { json, headers, authorized, body, callbackPage } = require('./http');
 
 function createBackend(env) {
@@ -20,9 +21,10 @@ function createBackend(env) {
   const origin = env.SITE_ORIGIN || 'https://www.tunca.site';
   env.SITE_ORIGIN = origin;
   env.UPWORK_REDIRECT_URI ||= origin + '/api/upwork/callback';
-  let store, upwork, monitor, analytics, enquiries;
+  let store, upwork, monitor, analytics, enquiries, proposals;
   if (env.DASHBOARD_ADMIN_USER && !/[:\r\n]/.test(env.DASHBOARD_ADMIN_USER) && env.DASHBOARD_ADMIN_PASS && /^[a-f0-9]{64}$/i.test(env.BACKEND_ENCRYPTION_KEY || '')) {
     store = new Store(env.BACKEND_DATA_DIR || '/home/citymody/tunca.site/shared/backend', env.BACKEND_ENCRYPTION_KEY);
+    proposals = new Proposals(store);
     analytics = new Analytics(store, env);
     enquiries = new Enquiries(store, env, req => analytics.clientIP(req));
     upwork = new Upwork(store, env);
@@ -33,6 +35,8 @@ function createBackend(env) {
   const cases = fs.existsSync(draftsPath) ? JSON.parse(fs.readFileSync(draftsPath, 'utf8')) : [];
   const assets = { [dashboardPath]: ['index.html', 'text/html'], [dashboardPath + '/']: ['index.html', 'text/html'],
     [dashboardPath + '/dashboard.js']: ['dashboard.js', 'text/javascript'],
+    [dashboardPath + '/proposals.js']: ['proposals.js', 'text/javascript'],
+    [dashboardPath + '/proposals.css']: ['proposals.css', 'text/css'],
     [dashboardPath + '/analytics']: ['index.html', 'text/html'],
     [dashboardPath + '/analytics-explorer.js']: ['analytics-explorer.js', 'text/javascript'],
     [dashboardPath + '/analytics.js']: ['analytics.js', 'text/javascript'],
@@ -44,7 +48,7 @@ function createBackend(env) {
   return async function handle(req, res) {
     const url = new URL(req.url, origin);
     const pathname = url.pathname;
-    if (!(pathname === dashboardPath || pathname.startsWith(dashboardPath + '/') ||
+    if (!(isProposalPage(pathname) || pathname === dashboardPath || pathname.startsWith(dashboardPath + '/') ||
       pathname === '/api/enquiries' || pathname.startsWith('/api/analytics/') || pathname.startsWith('/api/dashboard/') || pathname.startsWith('/api/upwork/'))) return false;
     headers(res);
     try {
@@ -87,12 +91,13 @@ function createBackend(env) {
         res.setHeader('WWW-Authenticate', 'Basic realm="Tunca owner dashboard", charset="UTF-8"');
         json(res, 401, { error: 'Owner sign-in required.' }); return true;
       }
-      if (req.method === 'GET' && assets[pathname]) {
-        const [filename, type] = assets[pathname];
+      if (req.method === 'GET' && (assets[pathname] || isProposalPage(pathname))) {
+        const [filename, type] = isProposalPage(pathname) ? ['index.html', 'text/html'] : assets[pathname];
         res.writeHead(200, { 'Content-Type': type + '; charset=utf-8' });
         const content = fs.readFileSync(path.join(__dirname, '../dashboard', filename), 'utf8');
         res.end(filename === 'index.html' ? content.replaceAll('__DASHBOARD_PATH__', dashboardPath) : content); return true;
       }
+      if (await proposals.handle(req, res, pathname, origin)) return true;
       if (pathname === '/api/dashboard/enquiries' && req.method === 'GET') {
         json(res, 200, enquiries.list(url.searchParams)); return true;
       }

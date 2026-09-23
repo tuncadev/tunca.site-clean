@@ -6,12 +6,14 @@
     <meta name="robots" content="noindex,nofollow" />
     <title>Overview · Tunca workspace</title>
     <link rel="stylesheet" href="__DASHBOARD_PATH__/dashboard.css" />
+    <link rel="stylesheet" href="__DASHBOARD_PATH__/proposals.css" />
     <script src="__DASHBOARD_PATH__/workspace.js"></script>
     <script src="__DASHBOARD_PATH__/analytics-explorer.js" defer></script>
     <script src="__DASHBOARD_PATH__/analytics.js" defer></script>
     <script src="__DASHBOARD_PATH__/dashboard.js" defer></script>
     <script src="__DASHBOARD_PATH__/enquiry-fields.js" defer></script>
     <script src="__DASHBOARD_PATH__/enquiries.js" defer></script>
+    <script src="__DASHBOARD_PATH__/proposals.js" defer></script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -63,6 +65,7 @@
               <path d="M3 7h18v13H3z M8 7V3h8v4 M3 12h18 M10 11v3h4v-3" /></svg
             ><span>Upwork</span></a
           >
+          <a href="/admin/upwork/proposals" data-nav="proposals"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6z M9 7h6 M9 11h6 M9 15h3" /></svg><span>Proposals</span></a>
         </nav>
         <nav class="bottom-nav" aria-label="Preferences">
           <a href="__DASHBOARD_PATH__/#settings" data-nav="settings"
@@ -646,6 +649,32 @@
           <footer class="workspace-footer">
             <span>Tunca workspace</span><span>Made for a clearer day.</span>
           </footer>
+          <section data-page="proposals" hidden>
+            <p id="proposal-feedback" role="status" aria-live="polite"></p>
+            <div id="proposal-list-view">
+              <div class="proposal-toolbar"><span id="proposal-count">Loading proposals…</span><a class="proposal-primary" href="/admin/upwork/proposals/new">+ New proposal</a></div>
+              <div id="proposal-list" class="proposal-list"></div>
+            </div>
+            <div id="proposal-detail-view" hidden>
+              <div class="proposal-toolbar"><a href="/admin/upwork/proposals">← All proposals</a><span id="proposal-id"></span></div>
+              <form id="proposal-form" class="panel">
+                <div class="panel-heading"><div><h2 id="proposal-form-title">New proposal</h2><p>Budgets are in USD. Page links can use any page name.</p></div></div>
+                <fieldset id="proposal-fields" class="proposal-fields" disabled>
+                  <label>Title<input name="title" required maxlength="300" autocomplete="off" /></label>
+                  <label>Upwork proposal URL or ID<input name="upworkReference" maxlength="4096" autocomplete="off" placeholder="https://www.upwork.com/… or proposal ID" /></label>
+                  <div class="proposal-budgets">
+                    <label>Offered budget (USD)<input name="offeredBudget" type="number" min="0" step="0.01" placeholder="0.00" /></label>
+                    <label>Approved budget (USD)<input name="approvedBudget" type="number" min="0" step="0.01" placeholder="0.00" /></label>
+                  </div>
+                  <label class="proposal-accepted"><input name="accepted" type="checkbox" /> Accepted</label>
+                  <div class="proposal-pages-heading"><h3>Pages</h3><button id="proposal-add-page" type="button" class="secondary">+ Add page</button></div>
+                  <p class="proposal-hint" id="proposal-page-hint">Add full URLs to your design pages. Saving a link does not create or publish a page.</p>
+                  <div id="proposal-pages"></div>
+                  <div class="actions"><button type="submit" id="proposal-save">Create proposal</button><span id="proposal-saved-at"></span></div>
+                </fieldset>
+              </form>
+            </div>
+          </section>
         </main>
       </div>
     </div>
