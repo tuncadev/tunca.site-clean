@@ -647,13 +647,7 @@ input[type="checkbox"] {
   padding-top: 5px;
 }
 /* 03 — skincare: an asymmetric typographic frame and oversized label-like details. */
-.skin {
-  --paper: #fbf7f2;
-  --surface: #fffaf5;
-  --ink: #30272c;
-  --muted: #746570;
-  --line: #ded2d9;
-}
+
 .skin .wordmark {
   font:
     700 25px/0.95 Arial,
@@ -724,13 +718,7 @@ input[type="checkbox"] {
   padding-top: 0;
 }
 /* 04 — coffee: a shop-window composition, paper rules and a warm counter card. */
-.sunday {
-  --paper: #f3ebdc;
-  --surface: #fbf6ec;
-  --ink: #392d24;
-  --muted: #786a5a;
-  --line: #d8c9b2;
-}
+
 .sunday .shop-header {
   height: 112px;
   margin: 0 5%;
@@ -839,11 +827,6 @@ input[type="checkbox"] {
 }
 /* 05 — audio: technical product plates and crisp, compact controls. */
 .mono {
-  --paper: #efefec;
-  --surface: #f9f9f6;
-  --ink: #252b2f;
-  --muted: #686e71;
-  --line: #d2d6d7;
   font-family: Grotesk, Arial, sans-serif;
 }
 .mono .shop-header {
@@ -937,30 +920,6 @@ input[type="checkbox"] {
 }
 .mono .shop-footer {
   padding-top: 0;
-}
-/* Theme surfaces override brand defaults without altering the illustrations. */
-:root[data-mode="dark"] .skin,
-:root[data-mode="dark"] .sunday,
-:root[data-mode="dark"] .mono {
-  --paper: #191b1b;
-  --surface: #212424;
-  --ink: #efede6;
-  --muted: #b4b5ad;
-  --line: #414644;
-}
-:root[data-mode="dark"] .sunday {
-  --paper: #211f1b;
-  --surface: #292620;
-  --line: #4c4538;
-  --ink: #f1e9d8;
-  --muted: #bfb29d;
-}
-:root[data-mode="dark"] .skin {
-  --paper: #211d20;
-  --surface: #292428;
-  --line: #4c4148;
-  --ink: #f6edf3;
-  --muted: #c2b1bd;
 }
 /* A restrained index keeps the work, rather than the presentation, in focus. */
 .gallery {

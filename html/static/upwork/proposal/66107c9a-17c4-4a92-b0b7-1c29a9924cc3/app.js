@@ -1,10 +1,11 @@
-import { templates, palettes } from "./templates.js";
+import { templates, paletteCollections } from "./templates.js";
 import { artwork } from "./artwork.js";
 import { setupImagePreview } from "./image-preview.js";
 
 const root = new URL("./", import.meta.url);
 const key = document.body.dataset.template;
 const template = templates[key];
+const palettes = template ? paletteCollections[template.theme] : [];
 const app = document.getElementById("app");
 const icon = {
   sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>',
@@ -28,7 +29,7 @@ if (!template) {
         ([
           id,
           item,
-        ]) => `<a class="design-card ${item.theme}" href="${templateUrl(id)}" style="--accent:${palettes[item.color].light};--tint:${palettes[item.color].tint}">
+        ]) => `<a class="design-card ${item.theme}" href="${templateUrl(id)}" style="--accent:${paletteCollections[item.theme][item.color].light};--tint:${paletteCollections[item.theme][item.color].tint}">
       <div class="design-thumbnail"><span class="card-number">${item.number}</span><span class="card-brand">${item.brand.replace("\n", "<br>")}</span>${artwork[item.theme]}<span class="card-open">Explore ${svg("arrow")}</span></div>
       <div class="design-caption"><div><h2>${item.name}</h2><p>${item.category}</p></div><span>${item.number}</span></div><p class="design-description">${item.style}</p></a>`,
       )
@@ -70,6 +71,10 @@ if (!template) {
   function applyAppearance() {
     const palette = palettes[preferences.color];
     document.documentElement.dataset.mode = preferences.dark ? "dark" : "light";
+    const surfaces = palette.surfaces[preferences.dark ? "dark" : "light"];
+    Object.entries(surfaces).forEach(([token, color]) => {
+      document.documentElement.style.setProperty(`--${token}`, color);
+    });
     document.documentElement.style.setProperty(
       "--accent",
       preferences.dark ? palette.dark : palette.light,
