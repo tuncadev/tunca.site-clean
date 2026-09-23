@@ -1,6 +1,6 @@
 # Private WordPress blueprint
 
-This is the owner-maintained master for future disposable proposal demos. Instance cloning, demo links and 24-hour expiry are separate work. There is no Baseline Core, Composer dependency, theme, or ordinary plugin in the initial installation. The one mu-plugin controls dashboard URLs independently of the theme.
+This is the owner-maintained master for future disposable proposal demos. Instance cloning, demo links and 24-hour expiry are separate work. The initial installation contains WordPress without a bundled theme, ordinary plugins or an external theme-framework dependency. The one mu-plugin controls dashboard URLs independently of the theme.
 
 The root ignored `.env` supplies `BLUEPRINT_FONTEND_SLUG` (spelling retained intentionally) and `BLUEPRINT_DASHBOARD_URL`. With `blueprint` and `mangojuice`, the local frontend is `https://blueprint.tunca.local/` and dashboard is `https://blueprint.tunca.local/mangojuice/`. Login lives at `/mangojuice/login`. Production uses the same structure on `tunca.site`.
 
