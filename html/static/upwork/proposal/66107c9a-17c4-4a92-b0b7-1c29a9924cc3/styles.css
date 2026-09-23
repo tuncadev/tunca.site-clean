@@ -1677,3 +1677,29 @@ input[type="checkbox"] {
   color: var(--accent-ink);
   border-color: var(--accent);
 }
+
+.image-background-choice {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 4px;
+  font-size: 11px;
+  cursor: pointer;
+}
+.auth-layout > .custom-image-background {
+  position: relative;
+  isolation: isolate;
+  background-image: var(--preview-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.custom-image-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: var(--surface);
+  opacity: 0.76;
+}
