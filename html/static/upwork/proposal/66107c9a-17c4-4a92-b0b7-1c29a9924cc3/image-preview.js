@@ -1,9 +1,6 @@
 export function setupImagePreview(container) {
   const original = [...container.childNodes];
-  // Keep the desktop right-hand section as the target when layouts stack on mobile.
-  const backgroundPanel = document.body.matches(".skin, .mono")
-    ? container.closest(".editorial")
-    : document.querySelector(".account-panel");
+  const backgroundPanel = container.closest(".editorial");
   const controls = document.createElement("div");
   controls.className = "image-preview-controls";
   controls.innerHTML = `<div class="image-preview-actions">
