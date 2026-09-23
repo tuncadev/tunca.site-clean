@@ -3,7 +3,7 @@
 Proposal ID: `66107c9a-17c4-4a92-b0b7-1c29a9924cc3`.
 
 Source: `html/static/upwork/proposal/66107c9a-17c4-4a92-b0b7-1c29a9924cc3/`.
-The standard `pnpm build` in `html` copies this directory into the site's static output. No production publication is authorized for this task.
+The standard `pnpm build` in `html` copies this directory into the site's static output. The owner authorized publication on 2026-09-23 through the existing master-branch artifact deployment. The public gallery and template pages do not require a proposal database record; private proposal records remain specific to each environment and are not transferred by deployment.
 
 The proposal root is a gallery. Five separate entrypoints use a shared form renderer and original vector artwork, with different layouts and brand styles:
 
