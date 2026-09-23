@@ -12,6 +12,7 @@ deployment/release/
 deployment/*.tar.gz
 deployment/*.sha256
 tmp/
+var/blueprint/
 
 # Local agent instructions and design-session state
 .agents/
