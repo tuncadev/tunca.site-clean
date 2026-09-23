@@ -42,3 +42,6 @@ __pycache__/
 *.sqlite
 *.sqlite3
 *.sqbpro
+
+# Private temporary demo instances and gateway secrets
+var/demos/

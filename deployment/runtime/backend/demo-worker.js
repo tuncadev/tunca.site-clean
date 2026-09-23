@@ -1,0 +1,27 @@
+const { spawn } = require('node:child_process');
+
+function runWorker(config, action, row, credentials) {
+  return new Promise((resolve, reject) => {
+    const child = spawn('python3', [config.worker, action], {
+      stdio: ['pipe', 'pipe', 'pipe'], detached: true,
+      env: { PATH: process.env.PATH, HOME: process.env.HOME, LANG: 'C.UTF-8' },
+    });
+    let output = '', done = false;
+    const stop = () => { try { process.kill(-child.pid, 'SIGKILL'); } catch {} };
+    const timer = setTimeout(stop, 15 * 60 * 1000);
+    const finish = error => { if (done) return; done = true; clearTimeout(timer); error ? reject(error) : resolve(JSON.parse(output.trim())); };
+    child.stdout.on('data', chunk => { output += chunk; if (output.length > 65536) stop(); });
+    // Worker diagnostics can contain database/tool output: never expose or persist them.
+    child.stderr.resume();
+    child.on('error', () => finish(new Error('Demo worker unavailable.')));
+    child.stdin.on('error', () => {});
+    child.on('close', code => {
+      let result; try { result = JSON.parse(output.trim()); } catch {}
+      finish(code === 0 && result?.ok === true ? null : new Error('Demo operation failed.'));
+    });
+    child.stdin.end(JSON.stringify({ id: row.id, root: config.root, source: config.source,
+      origin: config.origin, dashboardSlug: config.dashboardSlug, expiresAt: row.expires_at,
+      username: credentials.username, password: credentials.password, db: config.db, sourceDb: config.sourceDb }));
+  });
+}
+module.exports = { runWorker };

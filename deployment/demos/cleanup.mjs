@@ -1,0 +1,18 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+const { Store } = require('../runtime/backend/store');
+const { Proposals } = require('../runtime/backend/proposals');
+const { Demos } = require('../runtime/backend/demos');
+const [envFile, dataDirectory] = process.argv.slice(2);
+if (!envFile || !dataDirectory || !path.isAbsolute(envFile) || !path.isAbsolute(dataDirectory)) throw Error('Pass absolute environment and backend-data paths.');
+process.loadEnvFile(envFile);
+if (!fs.existsSync(path.join(dataDirectory, 'dashboard.sqlite'))) throw Error('Existing backend database required.');
+const store = new Store(dataDirectory, process.env.BACKEND_ENCRYPTION_KEY);
+new Proposals(store);
+const demos = new Demos(store, process.env, { start: false });
+if (!demos.config.enabled) throw Error('Demo provisioning must be configured.');
+await demos.sweep();
+demos.close(); store.db.close();
+console.log('Demo cleanup completed.');

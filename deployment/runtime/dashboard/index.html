@@ -679,6 +679,18 @@
                   <div class="actions"><button type="submit" id="proposal-save">Create proposal</button><span id="proposal-saved-at"></span></div>
                 </fieldset>
               </form>
+              <section id="proposal-demo-section" class="panel proposal-demo-section" aria-labelledby="proposal-demo-heading">
+                <div class="panel-heading proposal-demo-heading">
+                  <div><h2 id="proposal-demo-heading">WordPress demo</h2><p>Give this proposal its own temporary copy of the TuncaTech demo.</p></div>
+                  <button id="proposal-demo-create" type="button" disabled>Create demo link</button>
+                </div>
+                <div class="proposal-demo-body">
+                  <p class="proposal-demo-explanation">The first visit requests a one-time demo deployment. Its 24-hour lifetime starts only after deployment succeeds, then the demo expires and the link cannot deploy again. Visitors can edit demo content and media with restricted access.</p>
+                  <p id="proposal-demo-availability">Save this proposal to create a demo link.</p>
+                  <p id="proposal-demo-feedback" role="status" aria-live="polite"></p>
+                  <div id="proposal-demo-list" class="proposal-demo-list"></div>
+                </div>
+              </section>
             </div>
           </section>
         </main>

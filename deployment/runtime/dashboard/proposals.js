@@ -31,6 +31,222 @@
     return result;
   }
 
+  let demoProposalId = '';
+  let demos = [];
+  let demoEnabled = false;
+  let demoLoading = false;
+  let demoMutating = false;
+  let demoTimer;
+  let demoSignature = '';
+  let demoMutationVersion = 0;
+  let demoRefreshError = false;
+  const demoStatuses = {
+    pending: 'Not deployed', provisioning: 'Preparing demo', ready: 'Ready',
+    failed: 'Setup failed', expired: 'Expired', revoked: 'Revoked', cleanup_failed: 'Cleanup needs attention'
+  };
+  const demoTerminal = new Set(['failed', 'expired', 'revoked', 'cleanup_failed']);
+
+  function demoFeedback(message, error = false) {
+    const output = $('#proposal-demo-feedback');
+    output.textContent = message;
+    output.classList.toggle('error', error);
+  }
+
+  function demoDate(value) {
+    if (!value) return '';
+    const date = new Date(value);
+    return Number.isNaN(date.getTime()) ? '' : date.toLocaleString();
+  }
+
+  function demoUrl(value) {
+    if (typeof value !== 'string' || !value) return '';
+    try {
+      const url = new URL(value);
+      return ['https:', 'http:'].includes(url.protocol) && !url.username && !url.password ? url.href : '';
+    } catch { return ''; }
+  }
+
+  function demoAction(label, handler) {
+    const button = node('button', label, 'secondary');
+    button.type = 'button';
+    button.addEventListener('click', handler);
+    return button;
+  }
+
+  function demoLink(label, value) {
+    const url = demoUrl(value);
+    if (!url) return null;
+    const link = node('a', label);
+    link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    return link;
+  }
+
+  async function copyDemoText(value, success, fallbackInput) {
+    try {
+      await navigator.clipboard.writeText(value);
+      demoFeedback(success);
+    } catch {
+      if (fallbackInput) { fallbackInput.focus(); fallbackInput.select(); }
+      demoFeedback('Could not access the clipboard. Select and copy the text manually.', true);
+    }
+  }
+
+  function renderDemos() {
+    const signature = JSON.stringify(demos);
+    if (signature === demoSignature) return;
+    // Keep focus, credential disclosure and selected link text during unchanged polling.
+    demoSignature = signature;
+    const list = $('#proposal-demo-list');
+    list.replaceChildren();
+    if (!demos.length) {
+      list.append(node('p', 'No demo links yet.', 'proposal-demo-empty'));
+      return;
+    }
+    demos.forEach(demo => {
+      const card = node('article', undefined, 'proposal-demo-card');
+      const heading = node('div', undefined, 'proposal-demo-card-heading');
+      const title = node('h3', 'Demo ' + String(demo.id).slice(0, 8));
+      const badge = node('span', demoStatuses[demo.status] || 'Unknown status', 'badge');
+      if (demo.status === 'ready') badge.classList.add('is-connected');
+      heading.append(title, badge); card.append(heading);
+      const dates = node('dl', undefined, 'proposal-demo-dates');
+      const addDate = (label, value) => {
+        const text = demoDate(value);
+        if (text) dates.append(node('dt', label), node('dd', text));
+      };
+      addDate('Link created', demo.createdAt);
+      addDate('First visit / activation requested', demo.activatedAt);
+      addDate('Deployed', demo.deployedAt);
+      addDate('Expires', demo.expiresAt);
+      card.append(dates);
+      if (demo.status === 'pending') card.append(node('p', 'Not deployed yet. Opening the share link requests deployment; the 24-hour clock starts only after deployment succeeds.', 'proposal-demo-note'));
+      if (demo.status === 'provisioning') card.append(node('p', 'Preparing the WordPress files and database. The 24-hour clock starts after deployment succeeds. This status updates automatically.', 'proposal-demo-note'));
+      if (demo.status === 'cleanup_failed') card.append(node('p', 'The demo is unavailable, but its files or database still need cleanup.', 'proposal-demo-note'));
+      if (demo.error) card.append(node('p', String(demo.error), 'proposal-demo-error'));
+      const shareUrl = demoUrl(demo.publishedUrl);
+      if (shareUrl && !demoTerminal.has(demo.status)) {
+        const label = node('label', 'Proposal share link', 'proposal-demo-share');
+        const input = document.createElement('input');
+        input.type = 'url'; input.readOnly = true; input.value = shareUrl;
+        input.setAttribute('aria-label', 'Demo proposal share link');
+        label.append(input); card.append(label);
+        const actions = node('div', undefined, 'proposal-demo-actions');
+        actions.append(demoAction('Copy link', () => copyDemoText(shareUrl, 'Demo link copied.', input)));
+        const open = demoLink(demo.status === 'pending' ? 'Open and deploy demo ↗' : 'Open share link ↗', shareUrl);
+        if (open) actions.append(open);
+        card.append(actions);
+      }
+      if (demo.status === 'ready') {
+        const destinations = node('div', undefined, 'proposal-demo-actions');
+        for (const [label, url] of [['View frontend ↗', demo.frontendUrl], ['Open WP dashboard ↗', demo.dashboardUrl]]) {
+          const link = demoLink(label, url);
+          if (link) destinations.append(link);
+        }
+        card.append(destinations);
+        if (demo.username || demo.password) {
+          const credentials = node('details', undefined, 'proposal-demo-credentials');
+          credentials.append(node('summary', 'Temporary WordPress credentials'));
+          credentials.append(node('p', 'Owner view only. These credentials belong to this demo and expire with it.', 'proposal-demo-note'));
+          const fields = node('div', undefined, 'proposal-demo-credential-fields');
+          for (const [labelText, value, secret] of [['Username', demo.username, false], ['Password', demo.password, true]]) {
+            if (!value) continue;
+            const label = node('label', labelText);
+            const input = document.createElement('input');
+            input.type = secret ? 'password' : 'text'; input.value = value; input.readOnly = true;
+            input.autocomplete = 'off'; input.spellcheck = false;
+            label.append(input); fields.append(label);
+            if (secret) {
+              const reveal = demoAction('Show password', () => {
+                const show = input.type === 'password';
+                input.type = show ? 'text' : 'password';
+                reveal.textContent = show ? 'Hide password' : 'Show password';
+                reveal.setAttribute('aria-pressed', String(show));
+              });
+              reveal.setAttribute('aria-pressed', 'false');
+              fields.append(reveal);
+              credentials.addEventListener('toggle', () => {
+                if (!credentials.open) { input.type = 'password'; reveal.textContent = 'Show password'; reveal.setAttribute('aria-pressed', 'false'); }
+              });
+            }
+            fields.append(demoAction('Copy ' + labelText.toLowerCase(), () => copyDemoText(String(value), labelText + ' copied.', input)));
+          }
+          credentials.append(fields); card.append(credentials);
+        }
+      }
+      if (['pending', 'provisioning', 'ready'].includes(demo.status) && /^[a-f0-9]{32}$/i.test(demo.id)) {
+        const revoke = demoAction('Revoke demo link', async () => {
+          if (demoMutating || !window.confirm('Revoke this demo link? Visitors will lose access and this link cannot be started again.')) return;
+          demoMutationVersion++;
+          demoMutating = true; revoke.disabled = true; $('#proposal-demo-create').disabled = true;
+          clearTimeout(demoTimer); demoFeedback('Revoking demo link…');
+          try {
+            await request('/api/dashboard/demos/' + encodeURIComponent(demo.id) + '/revoke', 'POST', {});
+            demos = demos.map(item => item.id === demo.id ? { ...item, status: 'revoked', publishedUrl: '', username: '', password: '' } : item);
+            renderDemos();
+            demoFeedback('Demo link revoked.');
+            await refreshDemos(true);
+          } catch (error) { demoFeedback(error.message || 'Could not revoke the demo link.', true); }
+          finally { demoMutating = false; revoke.disabled = false; $('#proposal-demo-create').disabled = !demoEnabled; scheduleDemos(); }
+        });
+        revoke.classList.add('proposal-demo-revoke'); card.append(revoke);
+      }
+      list.append(card);
+    });
+  }
+
+  function scheduleDemos() {
+    clearTimeout(demoTimer);
+    if (!demoProposalId || document.hidden || demoMutating) return;
+    const interval = demos.some(demo => demo.status === 'provisioning') ? 5000 : 15000;
+    demoTimer = setTimeout(() => refreshDemos(), interval);
+  }
+
+  async function refreshDemos(afterMutation = false) {
+    if (!demoProposalId || demoLoading || (demoMutating && !afterMutation)) return;
+    demoLoading = true;
+    const version = demoMutationVersion;
+    try {
+      const result = await request(api + '/' + encodeURIComponent(demoProposalId) + '/demos');
+      if (version !== demoMutationVersion) return;
+      if (demoRefreshError) { demoFeedback(''); demoRefreshError = false; }
+      demoEnabled = result.enabled === true;
+      demos = Array.isArray(result.demos) ? result.demos : [];
+      $('#proposal-demo-availability').textContent = demoEnabled ? '' : (result.reason || 'Demo creation is not configured for this environment yet.');
+      $('#proposal-demo-create').disabled = !demoEnabled || demoMutating;
+      renderDemos();
+    } catch (error) {
+      if (version !== demoMutationVersion) return;
+      demoRefreshError = true;
+      demoFeedback(error.message || 'Could not refresh demo links. Retrying shortly.', true);
+    } finally { demoLoading = false; scheduleDemos(); }
+  }
+
+  function enableProposalDemos(proposalId) {
+    if (demoProposalId === proposalId) return;
+    demoProposalId = proposalId;
+    $('#proposal-demo-availability').textContent = 'Loading demo links…';
+    refreshDemos();
+  }
+
+  $('#proposal-demo-create').addEventListener('click', async () => {
+    if (!demoProposalId || !demoEnabled || demoMutating) return;
+    demoMutationVersion++;
+    demoRefreshError = false;
+    demoMutating = true; $('#proposal-demo-create').disabled = true;
+    clearTimeout(demoTimer); demoFeedback('Creating demo link…');
+    try {
+      const demo = await request(api + '/' + encodeURIComponent(demoProposalId) + '/demos', 'POST', {});
+      demos = [demo, ...demos.filter(item => item.id !== demo.id)]; renderDemos();
+      demoFeedback('Demo link created. Copy it into your proposal; the first visit requests deployment and the 24-hour clock starts once deployment succeeds.');
+    } catch (error) { demoFeedback(error.message || 'Could not create the demo link.', true); }
+    finally { demoMutating = false; $('#proposal-demo-create').disabled = !demoEnabled; scheduleDemos(); }
+  });
+  document.addEventListener('visibilitychange', () => {
+    clearTimeout(demoTimer);
+    if (!document.hidden && demoProposalId) refreshDemos();
+  });
+  window.addEventListener('pagehide', () => clearTimeout(demoTimer));
+
   function addPage(value = '', focus = false) {
     const row = node('div', undefined, 'proposal-page-row');
     const label = node('label', 'Page URL');
@@ -59,6 +275,7 @@
   }
 
   function showSaved(proposal) {
+    enableProposalDemos(proposal.id);
     $('#proposal-form-title').textContent = proposal.title;
     $('#proposal-id').textContent = 'ID: ' + proposal.id;
     $('#proposal-save').textContent = 'Save changes';

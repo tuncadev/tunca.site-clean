@@ -7,6 +7,8 @@ const { Monitor } = require('./monitor');
 const { Analytics } = require('./analytics');
 const { Enquiries } = require('./enquiries');
 const { Proposals, isProposalPage } = require('./proposals');
+const { Demos } = require('./demos');
+const { publicDemoPath, publicDemo, ownerDemo } = require('./demo-http');
 const { json, headers, authorized, body, callbackPage } = require('./http');
 
 function createBackend(env) {
@@ -21,10 +23,11 @@ function createBackend(env) {
   const origin = env.SITE_ORIGIN || 'https://www.tunca.site';
   env.SITE_ORIGIN = origin;
   env.UPWORK_REDIRECT_URI ||= origin + '/api/upwork/callback';
-  let store, upwork, monitor, analytics, enquiries, proposals;
+  let store, upwork, monitor, analytics, enquiries, proposals, demos;
   if (env.DASHBOARD_ADMIN_USER && !/[:\r\n]/.test(env.DASHBOARD_ADMIN_USER) && env.DASHBOARD_ADMIN_PASS && /^[a-f0-9]{64}$/i.test(env.BACKEND_ENCRYPTION_KEY || '')) {
     store = new Store(env.BACKEND_DATA_DIR || '/home/citymody/tunca.site/shared/backend', env.BACKEND_ENCRYPTION_KEY);
     proposals = new Proposals(store);
+    demos = new Demos(store, env);
     analytics = new Analytics(store, env);
     enquiries = new Enquiries(store, env, req => analytics.clientIP(req));
     upwork = new Upwork(store, env);
@@ -48,10 +51,11 @@ function createBackend(env) {
   return async function handle(req, res) {
     const url = new URL(req.url, origin);
     const pathname = url.pathname;
-    if (!(isProposalPage(pathname) || pathname === dashboardPath || pathname.startsWith(dashboardPath + '/') ||
+    if (!(publicDemoPath(pathname) || isProposalPage(pathname) || pathname === dashboardPath || pathname.startsWith(dashboardPath + '/') ||
       pathname === '/api/enquiries' || pathname.startsWith('/api/analytics/') || pathname.startsWith('/api/dashboard/') || pathname.startsWith('/api/upwork/'))) return false;
     headers(res);
     try {
+      if (await publicDemo(demos, req, res, pathname, origin)) return true;
       if (pathname === '/api/enquiries') {
         if (!enquiries) json(res, 503, { code: 'unavailable' });
         else await enquiries.receive(req, res);
@@ -97,6 +101,7 @@ function createBackend(env) {
         const content = fs.readFileSync(path.join(__dirname, '../dashboard', filename), 'utf8');
         res.end(filename === 'index.html' ? content.replaceAll('__DASHBOARD_PATH__', dashboardPath) : content); return true;
       }
+      if (await ownerDemo(demos, req, res, pathname, origin)) return true;
       if (await proposals.handle(req, res, pathname, origin)) return true;
       if (pathname === '/api/dashboard/enquiries' && req.method === 'GET') {
         json(res, 200, enquiries.list(url.searchParams)); return true;
