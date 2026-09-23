@@ -71,6 +71,22 @@ def copy_source(source, target):
             os.chmod(dest / name, 0o644)
 
 
+def rebase_theme_assets(public, instance_id):
+    """Scope compiled theme URLs, including Webpack lazy chunks, to the clone."""
+    if not ID.fullmatch(instance_id):
+        raise ValueError('Invalid asset instance')
+    # Only root-relative URL literals: preserve external URLs and existing prefixes.
+    pattern = re.compile(r"([\"'`(]\s*)(/wp-(?:content|includes)/)")
+    for dist in (public / 'wp-content/themes').glob('*/dist'):
+        for asset in dist.rglob('*'):
+            if asset.is_symlink() or not asset.is_file() or asset.suffix not in {'.js', '.css'}:
+                continue
+            original = asset.read_text(encoding='utf-8')
+            updated = pattern.sub(lambda match: match[1] + '/' + instance_id + match[2], original)
+            if updated != original:
+                asset.write_text(updated, encoding='utf-8')
+
+
 def validate(data):
     if not ID.fullmatch(data['id']):
         raise ValueError('Invalid ID')
@@ -124,6 +140,7 @@ def create(data, source, instance, name, admin, temp):
     try:
         sql(admin, 'CREATE DATABASE `' + name + '` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER ' + account + ' IDENTIFIED BY ' + literal(password) + '; GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER,INDEX ON `' + name.replace('_', '\\_') + '`.* TO ' + account + ';')
         copy_source(source, public)
+        rebase_theme_assets(public, data['id'])
         sourceconf = temp / 'source.cnf'
         defaults(sourceconf, data['sourceDb'])
         source_name = data['sourceDb']['name']
