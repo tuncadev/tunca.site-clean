@@ -1,6 +1,6 @@
 (() => {
   const $ = id => document.getElementById(id);
-  const titles = { pages: 'Pages', clicks: 'Clicks', navigation: 'Navigation', forms: 'Forms & controls' };
+  const titles = { all: 'All activity', pages: 'Pages', clicks: 'Clicks', navigation: 'Navigation', forms: 'Forms & controls' };
   const eventNames = { page_view: 'Page view', click: 'Click', navigation: 'Route change', anchor_navigation: 'Section navigation',
     form_start: 'Form start', form_submit: 'Submit attempt', form_success: 'Confirmed delivery', filter_start: 'Filter start',
     filter_apply: 'Filter applied', change: 'Selection changed', control_change: 'Tab changed' };
@@ -36,9 +36,10 @@
     $('analytics-detail-page').disabled = !!selected;
     $('analytics-detail-title').textContent = selected
       ? (selected.action ? report.actionLabels[selected.action] || selected.action : pageName(selected.page)) + ' · daily counts'
-      : titles[kind];
+      : titles[kind] + ($('analytics-detail-date').value ? ' · ' + $('analytics-detail-date').value + ' (UTC)' : '');
     $('analytics-detail-description').textContent = selected
       ? `On ${pageName(selected.page)} (${selected.page}). All dates use UTC.`
+      : kind === 'all' ? 'All recorded event types for the selected date or period, grouped by page and control.'
       : kind === 'navigation' ? 'Link clicks show intended destinations. Route changes show in-page navigation; section navigation has no stored fragment.'
       : kind === 'clicks' ? 'Which control was clicked, on which page, where it led, and on which days. Select “Daily counts” to explore.'
       : kind === 'pages' ? 'Views per page, with the first and latest active day in your selected period. Select “Daily counts” to explore.'
@@ -48,7 +49,7 @@
     const container = $('analytics-detail-table'); container.replaceChildren();
     if (!result.rows.length) { container.append(node('p', 'No matching activity. Try a different period or clear the filters.')); return; }
     const table = document.createElement('table');
-    const headings = [...(result.daily ? ['Day (UTC)'] : []), 'Page', ...(kind === 'pages' ? [] : ['Button / link / control', 'Event', 'Destination']), ...(kind === 'navigation' ? ['Previous page'] : []), 'Count', ...(!result.daily ? ['First day', 'Latest day', 'Details'] : [])];
+    const headings = [...(result.daily ? ['Day (UTC)'] : []), 'Page', ...(kind === 'pages' ? [] : ['Button / link / control', 'Event', 'Destination']), ...(['all', 'navigation'].includes(kind) ? ['Previous page'] : []), 'Count', ...(!result.daily ? ['First day', 'Latest day', 'Details'] : [])];
     const head = document.createElement('thead'), header = document.createElement('tr');
     headings.forEach(label => { const cell = node('th', label); cell.scope = 'col'; header.append(cell); }); head.append(header);
     const body = document.createElement('tbody');
@@ -56,7 +57,7 @@
       const tr = document.createElement('tr');
       const values = [...(result.daily ? [row.day] : []), pageCell(row.page),
         ...(kind === 'pages' ? [] : [actionCell(row), eventNames[row.type] || row.type, destinationCell(row)]),
-        ...(kind === 'navigation' ? [pageCell(row.source)] : []), row.count.toLocaleString(),
+        ...(['all', 'navigation'].includes(kind) ? [pageCell(row.source)] : []), row.count.toLocaleString(),
         ...(!result.daily ? [row.firstDay, row.lastDay] : [])];
       values.forEach(value => { const cell = document.createElement('td'); cell.append(value instanceof Node ? value : document.createTextNode(String(value))); tr.append(cell); });
       if (!result.daily) {
@@ -74,6 +75,7 @@
   async function load() {
     controller?.abort(); controller = new AbortController(); const request = controller;
     syncSelection();
+    window.dispatchEvent(new Event('analytics:date'));
     const params = new URLSearchParams({ days: $('analytics-period').value, kind, offset,
       daily: String(!!selected || $('analytics-detail-daily').checked) });
     if (type) params.set('type', type);
@@ -89,7 +91,7 @@
       const result = await response.json();
       if (request !== controller) return;
       showRows(result); offset = result.offset; nextOffset = offset + result.limit;
-      $('analytics-detail-status').textContent = `${result.total.toLocaleString()} ${kind === 'pages' ? 'views' : 'events'} · ${result.totalRows.toLocaleString()} ${result.daily ? 'daily rows' : 'groups'} in the selected period`;
+      $('analytics-detail-status').textContent = `${result.total.toLocaleString()} ${kind === 'pages' ? 'views' : 'events'} · ${result.totalRows.toLocaleString()} ${result.daily ? 'daily rows' : 'groups'} ${$('analytics-detail-date').value ? 'on ' + $('analytics-detail-date').value + ' (UTC)' : 'in the selected period'}`;
       $('analytics-detail-range').textContent = result.totalRows ? `${offset + 1}–${Math.min(nextOffset, result.totalRows)} of ${result.totalRows}` : '0 results';
       $('analytics-detail-previous').disabled = offset === 0; $('analytics-detail-next').disabled = nextOffset >= result.totalRows;
     } catch (error) {
@@ -104,7 +106,12 @@
     $('analytics-detail-daily').checked = false;
     load(); $('analytics-explorer').scrollIntoView({ block: 'start' }); $('analytics-detail-title').focus({ preventScroll: true });
   }
-  window.TuncaAnalyticsExplorer = Object.freeze({ open });
+  function openDay(day) {
+    $('analytics-detail-page').value = '';
+    $('analytics-detail-date').value = day;
+    open('all');
+  }
+  window.TuncaAnalyticsExplorer = Object.freeze({ open, openDay });
   document.querySelectorAll('[data-analytics-kind]').forEach(button => button.addEventListener('click', () => open(button.dataset.analyticsKind)));
   for (const id of ['analytics-detail-page', 'analytics-detail-date', 'analytics-detail-daily']) $(id).addEventListener('change', () => { offset = 0; load(); });
   $('analytics-detail-clear').addEventListener('click', () => {
@@ -119,7 +126,7 @@
     select.replaceChildren(new Option('All pages', ''));
     for (const path of report.publicPages) select.append(new Option(pageName(path) + ' · ' + path, path));
     select.value = chosen;
-    $('analytics-detail-date').min = new Date(Date.now() - (report.days - 1) * 86400000).toISOString().slice(0, 10);
+    $('analytics-detail-date').min = new Date(Date.now() - (report.retentionDays - 1) * 86400000).toISOString().slice(0, 10);
     $('analytics-detail-date').max = new Date().toISOString().slice(0, 10);
     offset = 0; load();
   });

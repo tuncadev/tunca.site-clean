@@ -429,9 +429,18 @@
               <p id="analytics-status" role="status">Loading analytics…</p>
               <div id="analytics-totals" class="analytics-totals"></div>
             </section>
-            <section class="panel analytics-panel"><h2>Daily activity</h2><div id="analytics-daily" class="analytics-table"></div></section>
+            <section class="panel analytics-panel" aria-labelledby="analytics-calendar-title">
+              <div class="section-heading"><h2 id="analytics-calendar-title">Daily activity</h2>
+                <div class="actions"><button id="analytics-month-previous" type="button" class="secondary" aria-label="Previous month" disabled>←</button><button id="analytics-month-current" type="button" class="secondary" disabled>This month</button><button id="analytics-month-next" type="button" class="secondary" aria-label="Next month" disabled>→</button></div>
+              </div>
+              <h3 id="analytics-month" aria-live="polite"></h3>
+              <p id="analytics-month-total" role="status">Loading daily activity…</p>
+              <div id="analytics-daily" class="analytics-calendar" aria-labelledby="analytics-month"></div>
+              <p class="analytics-detail-note">Select a day to see all its activity below. Dates use UTC. The calendar covers the last 90 days, independently of the summary period. Unavailable dates show a dash.</p>
+            </section>
             <section class="panel analytics-panel" id="analytics-explorer" aria-labelledby="analytics-detail-title">
               <div class="analytics-tabs" aria-label="Analytics breakdowns">
+                <button type="button" data-analytics-kind="all" aria-pressed="false">All activity</button>
                 <button type="button" data-analytics-kind="pages" aria-pressed="true">Pages</button>
                 <button type="button" data-analytics-kind="clicks" aria-pressed="false">Clicks</button>
                 <button type="button" data-analytics-kind="navigation" aria-pressed="false">Navigation</button>

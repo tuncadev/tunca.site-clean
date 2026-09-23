@@ -135,6 +135,7 @@ class Analytics {
       publicPages: [...this.pages].sort(),
       exclusions: this.rules().map(({ id, label }) => ({ id, label })),
       totals: query('SELECT type, SUM(count) AS count FROM analytics_daily WHERE day>=? GROUP BY type'),
+      calendar: this.store.db.prepare("SELECT day, SUM(CASE WHEN type='page_view' THEN count ELSE 0 END) AS views FROM analytics_daily GROUP BY day ORDER BY day").all(),
       daily: query("SELECT day, SUM(CASE WHEN type='page_view' THEN count ELSE 0 END) AS views, SUM(CASE WHEN type='click' THEN count ELSE 0 END) AS clicks FROM analytics_daily WHERE day>=? GROUP BY day ORDER BY day"),
       pages: query("SELECT page, SUM(count) AS views FROM analytics_daily WHERE day>=? AND type='page_view' GROUP BY page ORDER BY views DESC LIMIT 100"),
       actions: query("SELECT page,action,type,destination,SUM(count) AS count FROM analytics_daily WHERE day>=? AND action!='' GROUP BY page,action,type,destination ORDER BY count DESC LIMIT 100"),
@@ -143,12 +144,12 @@ class Analytics {
   details(params) {
     this.prune();
     const days = [7, 30, 90].includes(Number(params.get('days'))) ? Number(params.get('days')) : 30;
-    const groups = { pages: ['page_view'], clicks: ['click'], navigation: ['navigation', 'click', 'anchor_navigation'],
+    const groups = { all: [...types], pages: ['page_view'], clicks: ['click'], navigation: ['navigation', 'click', 'anchor_navigation'],
       forms: ['form_start', 'form_submit', 'form_success', 'filter_start', 'filter_apply', 'change', 'control_change'] };
     const kind = Object.hasOwn(groups, params.get('kind')) ? params.get('kind') : 'pages';
     const daily = params.get('daily') === 'true';
     const conditions = ['day>=?', `type IN (${groups[kind].map(() => '?').join(',')})`];
-    const values = [new Date(Date.now() - (days - 1) * 86400000).toISOString().slice(0, 10), ...groups[kind]];
+    const values = [new Date(Date.now() - ((params.get('date') ? 90 : days) - 1) * 86400000).toISOString().slice(0, 10), ...groups[kind]];
     if (kind === 'navigation') conditions.push("(type!='click' OR target!='' OR destination IN ('external','email','telephone','anchor','internal-resource','other'))");
     for (const field of ['page', 'action', 'type', 'target', 'source', 'destination']) {
       if (!params.has(field)) continue;

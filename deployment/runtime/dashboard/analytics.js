@@ -12,16 +12,56 @@
     if (!response.ok) throw new Error(result.error || 'Unable to load analytics.');
     return result;
   }
-  function table(id, headings, rows) {
-    const container = $(id); container.replaceChildren();
-    if (!rows.length) { container.append(node('p', 'No activity recorded in this period.')); return; }
-    const table = document.createElement('table');
-    const head = document.createElement('thead'); const tr = document.createElement('tr');
-    headings.forEach(text => { const th = node('th', text); th.scope = 'col'; tr.append(th); }); head.append(tr);
-    const body = document.createElement('tbody');
-    rows.forEach(values => { const row = document.createElement('tr'); values.forEach(value => row.append(node('td', value))); body.append(row); });
-    table.append(head, body); container.append(table);
+  const todayUTC = () => new Date().toISOString().slice(0, 10);
+  let month = todayUTC().slice(0, 7), calendarReport;
+  function renderCalendar() {
+    if (!calendarReport) return;
+    const today = todayUTC();
+    const firstDay = new Date(Date.now() - (calendarReport.retentionDays - 1) * 86400000).toISOString().slice(0, 10);
+    const [year, monthNumber] = month.split('-').map(Number);
+    const start = new Date(Date.UTC(year, monthNumber - 1, 1));
+    const count = new Date(Date.UTC(year, monthNumber, 0)).getUTCDate();
+    const rows = new Map(calendarReport.calendar.map(row => [row.day, row.views]));
+    const container = $('analytics-daily'); container.replaceChildren();
+    $('analytics-month').textContent = start.toLocaleDateString('en', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+    $('analytics-month-previous').disabled = month <= firstDay.slice(0, 7);
+    $('analytics-month-next').disabled = month >= today.slice(0, 7);
+    $('analytics-month-current').disabled = month === today.slice(0, 7);
+    for (const label of ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']) {
+      const heading = node('span', label); heading.className = 'analytics-weekday'; container.append(heading);
+    }
+    for (let blank = 0; blank < (start.getUTCDay() + 6) % 7; blank++) {
+      const spacer = node('span', ''); spacer.setAttribute('aria-hidden', 'true'); container.append(spacer);
+    }
+    let total = 0;
+    for (let number = 1; number <= count; number++) {
+      const day = `${month}-${String(number).padStart(2, '0')}`;
+      const available = day >= firstDay && day <= today;
+      const views = rows.get(day) || 0;
+      if (available) total += views;
+      const button = node('button', ''); button.type = 'button'; button.className = 'analytics-calendar-day';
+      button.disabled = !available; button.dataset.analyticsDay = day;
+      button.setAttribute('aria-controls', 'analytics-explorer');
+      button.setAttribute('aria-pressed', String($('analytics-detail-date').value === day));
+      button.setAttribute('aria-label', `${day}: ${available ? views.toLocaleString() + ' page views. Show activity' : 'Unavailable'}`);
+      if (day === today) button.setAttribute('aria-current', 'date');
+      button.append(node('span', number), node('strong', available ? views.toLocaleString() : '—'), node('small', 'views'));
+      button.addEventListener('click', () => window.TuncaAnalyticsExplorer.openDay(day));
+      container.append(button);
+    }
+    $('analytics-month-total').textContent = `${total.toLocaleString()} page views${month === today.slice(0, 7) ? ' so far this month' : ' in this month'}${month === firstDay.slice(0, 7) ? ' · retained dates only' : ''}`;
   }
+  function moveMonth(offset) {
+    const [year, number] = month.split('-').map(Number);
+    month = new Date(Date.UTC(year, number - 1 + offset, 1)).toISOString().slice(0, 7);
+    renderCalendar();
+  }
+  $('analytics-month-previous').addEventListener('click', () => moveMonth(-1));
+  $('analytics-month-next').addEventListener('click', () => moveMonth(1));
+  $('analytics-month-current').addEventListener('click', () => { month = todayUTC().slice(0, 7); renderCalendar(); });
+  window.addEventListener('analytics:date', () => {
+    document.querySelectorAll('[data-analytics-day]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.analyticsDay === $('analytics-detail-date').value)));
+  });
   async function load() {
     if (loading) return;
     loading = true; $('analytics-refresh').disabled = true;
@@ -41,13 +81,7 @@
         card.addEventListener('click', () => window.TuncaAnalyticsExplorer.open(key === 'page_view' ? 'pages' : key === 'click' ? 'clicks' : key === 'navigation' ? 'navigation' : 'forms', key));
         $('analytics-totals').append(card);
       }
-      const days = [];
-      for (let offset = report.days - 1; offset >= 0; offset--) {
-        const day = new Date(Date.now() - offset * 86400000).toISOString().slice(0, 10);
-        const row = report.daily.find(row => row.day === day);
-        days.push([day, row?.views || 0, row?.clicks || 0]);
-      }
-      table('analytics-daily', ['Day (UTC)', 'Views', 'Clicks'], days);
+      calendarReport = report; renderCalendar();
       window.dispatchEvent(new CustomEvent('analytics:report', { detail: report }));
       $('analytics-exclusions').replaceChildren();
       report.exclusions.forEach(rule => {
