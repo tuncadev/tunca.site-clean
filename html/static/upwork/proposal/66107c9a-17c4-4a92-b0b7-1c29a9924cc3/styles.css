@@ -1577,3 +1577,100 @@ input[type="checkbox"] {
     height: 100%;
   }
 }
+
+/* Guided tour: four dimmed regions leave the real control usable. */
+.image-preview-actions .demo-tour-launch {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.demo-tour {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  pointer-events: none;
+}
+.tour-shade {
+  position: absolute;
+  background: rgb(0 0 0 / 74%);
+  pointer-events: auto;
+}
+.tour-ring {
+  position: absolute;
+  border: 2px solid #fff;
+  border-radius: 7px;
+  box-shadow: 0 0 0 1px #0003;
+}
+.tour-card {
+  position: absolute;
+  width: min(350px, calc(100vw - 24px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  pointer-events: auto;
+  padding: 20px;
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 15px 55px #0004;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.tour-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 13px;
+}
+.tour-topline span {
+  color: var(--muted);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+.tour-topline button {
+  border: 0;
+  background: transparent;
+  font-size: 23px;
+  line-height: 1;
+  padding: 5px 8px;
+}
+.demo-tour .tour-card h2 {
+  font:
+    600 22px/1.2 Arial,
+    Helvetica,
+    sans-serif;
+  letter-spacing: -0.6px;
+}
+.tour-card p {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.tour-actions,
+.tour-actions > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.tour-actions {
+  justify-content: space-between;
+  margin-top: 22px;
+}
+.tour-actions button {
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: transparent;
+  font-size: 11px;
+}
+.tour-actions [data-tour="skip"] {
+  border-color: transparent;
+  color: var(--muted);
+  padding-left: 0;
+}
+.tour-actions [data-tour="next"] {
+  background: var(--accent);
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
