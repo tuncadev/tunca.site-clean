@@ -1703,3 +1703,86 @@ input[type="checkbox"] {
   background: var(--surface);
   opacity: 0.76;
 }
+
+/* Equal outer tracks keep the project invitation truly centred. */
+.preview-bar,
+.gallery-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+.preview-direction,
+.gallery-header .author {
+  justify-self: start;
+}
+.appearance,
+.gallery-header > span {
+  justify-self: end;
+}
+.project-cta {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  padding: 9px 13px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  color: var(--muted);
+  font:
+    12px/1.5 Arial,
+    Helvetica,
+    sans-serif;
+  letter-spacing: 0;
+  text-align: center;
+}
+.project-cta strong {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.project-cta:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+@media (max-width: 1200px) {
+  .preview-bar,
+  .gallery-header {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 12px 20px;
+  }
+  .project-cta {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .preview-direction,
+  .gallery-header .author {
+    grid-column: 1;
+    grid-row: 2;
+  }
+  .appearance,
+  .gallery-header > span {
+    grid-column: 2;
+    grid-row: 2;
+  }
+}
+@media (max-width: 600px) {
+  .preview-bar,
+  .gallery-header {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .preview-direction {
+    grid-column: 1;
+    justify-self: stretch;
+    justify-content: space-between;
+  }
+  .appearance {
+    grid-column: 1;
+    grid-row: 3;
+    justify-self: center;
+  }
+  .gallery-header .author {
+    justify-self: center;
+  }
+  .project-cta {
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+}

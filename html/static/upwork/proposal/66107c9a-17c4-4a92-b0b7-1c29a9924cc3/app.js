@@ -19,10 +19,12 @@ const icon = {
 const svg = (name) =>
   `<svg viewBox="0 0 24 24" aria-hidden="true">${icon[name]}</svg>`;
 const templateUrl = (name, hash = "") => new URL(name + "/" + hash, root).href;
+const projectCta =
+  '<a class="project-cta" href="https://tunca.site" target="_blank" rel="noopener noreferrer">Have a project in mind? <strong>Let’s talk ↗</strong><span class="sr-only"> (opens in a new tab)</span></a>';
 
 if (!template) {
   document.body.className = "gallery";
-  app.innerHTML = `<header class="gallery-header"><a href="${root.href}" class="author">TUNCA<span> / DESIGN STUDIES</span></a><span>01—05 / ACCOUNT EXPERIENCES</span></header>
+  app.innerHTML = `<header class="gallery-header"><a href="${root.href}" class="author">TUNCA<span> / DESIGN STUDIES</span></a>${projectCta}<span>01—05 / ACCOUNT EXPERIENCES</span></header>
     <main class="gallery-main"><p class="eyebrow">FIVE INTERACTIVE TEMPLATES</p><h1>Custom WordPress / WooCommerce login &amp; registration templates</h1>
     <div class="gallery-intro"><p>Explore login, registration, password reset, and email verification screens. Open a template to try your own image, choose from eight colour palettes, and switch between light and dark mode.</p><p class="gallery-note">Use Demo tour for a quick walkthrough.<br>Image previews are temporary and never uploaded.</p></div>
     <div class="design-grid">${Object.entries(templates)
@@ -57,7 +59,7 @@ if (!template) {
         ([id, item]) =>
           `<option value="${id}" ${key === id ? "selected" : ""}>${item.number} / ${item.name}</option>`,
       )
-      .join("")}</select></div>
+      .join("")}</select></div>${projectCta}
       <div class="appearance"><div class="swatches" role="group" aria-label="Colour palette">${palettes.map((color, i) => `<button class="swatch" type="button" data-color="${i}" style="--swatch:${color.light}" title="${color.name}" aria-label="${color.name} colour palette" aria-pressed="false"><span></span></button>`).join("")}</div>
       <span class="toolbar-divider"></span><button id="mode" class="mode-button" type="button" role="switch" aria-checked="false" aria-label="Dark mode">${svg("sun")}<span>Light</span></button></div>
     </header>
