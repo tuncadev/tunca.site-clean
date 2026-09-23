@@ -1723,9 +1723,10 @@ input[type="checkbox"] {
   grid-row: 1;
   justify-self: center;
   padding: 9px 13px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--accent);
   border-radius: 5px;
-  color: var(--muted);
+  background: var(--accent);
+  color: var(--accent-ink);
   font:
     12px/1.5 Arial,
     Helvetica,
@@ -1734,12 +1735,13 @@ input[type="checkbox"] {
   text-align: center;
 }
 .project-cta strong {
-  color: var(--accent);
+  color: inherit;
   font-weight: 600;
   white-space: nowrap;
 }
 .project-cta:hover {
   border-color: var(--accent);
+  filter: brightness(1.1);
   text-decoration: none;
 }
 @media (max-width: 1200px) {
