@@ -23,8 +23,8 @@ const templateUrl = (name, hash = "") => new URL(name + "/" + hash, root).href;
 if (!template) {
   document.body.className = "gallery";
   app.innerHTML = `<header class="gallery-header"><a href="${root.href}" class="author">TUNCA<span> / DESIGN STUDIES</span></a><span>01—05 / ACCOUNT EXPERIENCES</span></header>
-    <main class="gallery-main"><p class="eyebrow">WORDPRESS / WOOCOMMERCE</p><h1>A better way<br>to <em>come back.</em></h1>
-    <div class="gallery-intro"><p>Five storefronts. Five different first impressions.<br>Login, registration, and password recovery—considered together.</p><p class="gallery-note">Choose a direction, then make it yours.<br>8 colour palettes · Light & dark</p></div>
+    <main class="gallery-main"><p class="eyebrow">FIVE INTERACTIVE TEMPLATES</p><h1>Custom WordPress / WooCommerce login &amp; registration templates</h1>
+    <div class="gallery-intro"><p>Explore login, registration, password reset, and email verification screens. Open a template to try your own image, choose from eight colour palettes, and switch between light and dark mode.</p><p class="gallery-note">Use Demo tour for a quick walkthrough.<br>Image previews are temporary and never uploaded.</p></div>
     <div class="design-grid">${Object.entries(templates)
       .map(
         ([

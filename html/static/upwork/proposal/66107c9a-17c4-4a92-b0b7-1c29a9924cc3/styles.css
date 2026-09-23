@@ -952,13 +952,16 @@ input[type="checkbox"] {
   padding: 64px 5% 0;
 }
 .gallery h1 {
-  font: normal clamp(50px, 6.2vw, 85px)/1.02 var(--serif);
-  letter-spacing: -4px;
+  font:
+    500 clamp(29px, 3.5vw, 46px)/1.15 Grotesk,
+    Arial,
+    sans-serif;
+  letter-spacing: -1.5px;
+  max-width: 940px;
   margin-top: 20px;
 }
-.gallery h1 em {
-  font-weight: normal;
-  color: #62694d;
+.gallery-intro > p:first-child {
+  max-width: 650px;
 }
 .gallery-intro {
   display: flex;
@@ -1374,7 +1377,7 @@ input[type="checkbox"] {
     padding-top: 40px;
   }
   .gallery h1 {
-    letter-spacing: -2px;
+    letter-spacing: -1px;
   }
   .gallery-intro {
     flex-direction: column;
@@ -1521,7 +1524,7 @@ input[type="checkbox"] {
     padding-top: 20px;
   }
   .gallery h1 {
-    font-size: 51px;
+    font-size: 29px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
