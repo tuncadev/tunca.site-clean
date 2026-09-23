@@ -92,6 +92,7 @@
     if (id !== 'new') {
       const proposal = await request(api + '/' + encodeURIComponent(id));
       for (const key of ['title', 'upworkReference', 'offeredBudget', 'approvedBudget']) form.elements[key].value = proposal[key];
+      form.elements.proposalLetter.value = proposal.proposalLetter ?? '';
       form.elements.accepted.checked = proposal.accepted;
       proposal.pages.forEach(value => addPage(value));
       showSaved(proposal);
@@ -108,6 +109,7 @@
     const data = { title: form.elements.title.value, upworkReference: form.elements.upworkReference.value,
       offeredBudget: form.elements.offeredBudget.value, approvedBudget: form.elements.approvedBudget.value,
       accepted: form.elements.accepted.checked,
+      proposalLetter: form.elements.proposalLetter.value,
       pages: [...$('#proposal-pages').querySelectorAll('input')].map(input => input.value) };
     saving = true; $('#proposal-fields').disabled = true; feedback('Saving…');
     try {

@@ -670,6 +670,12 @@
                   <div class="proposal-pages-heading"><h3>Pages</h3><button id="proposal-add-page" type="button" class="secondary">+ Add page</button></div>
                   <p class="proposal-hint" id="proposal-page-hint">Add full URLs to your design pages. Saving a link does not create or publish a page.</p>
                   <div id="proposal-pages"></div>
+                  <section class="proposal-letter-section" aria-labelledby="proposal-letter-heading">
+                    <h3 id="proposal-letter-heading">Proposal letter</h3>
+                    <p id="proposal-letter-hint">Draft your message here. Saved with this proposal; nothing is sent to Upwork.</p>
+                    <label class="sr-only" for="proposal-letter">Proposal letter</label>
+                    <textarea id="proposal-letter" name="proposalLetter" rows="12" maxlength="50000" aria-describedby="proposal-letter-hint" placeholder="Write your proposal letter…"></textarea>
+                  </section>
                   <div class="actions"><button type="submit" id="proposal-save">Create proposal</button><span id="proposal-saved-at"></span></div>
                 </fieldset>
               </form>

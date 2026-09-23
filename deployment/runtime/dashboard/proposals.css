@@ -19,6 +19,10 @@
 #proposal-id, #proposal-saved-at { font-size: 12px; overflow-wrap: anywhere; }
 #proposal-feedback { color: var(--mint-ink); }
 #proposal-feedback.error { color: var(--pink-ink); }
+.proposal-letter-section { border-top: 1px solid var(--line); padding-top: 20px; }
+.proposal-letter-section h3 { margin: 0 0 8px; font-size: 15px; }
+.proposal-letter-section p { margin: 0 0 14px; color: var(--muted); font-size: 12px; }
+.proposal-letter-section textarea { display: block; min-height: 240px; resize: vertical; }
 @media (max-width: 600px) {
   .proposal-budgets { grid-template-columns: 1fr; }
   .proposal-page-row { grid-template-columns: 1fr auto; }
