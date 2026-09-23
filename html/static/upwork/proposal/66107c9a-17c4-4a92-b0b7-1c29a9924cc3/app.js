@@ -1,5 +1,6 @@
 import { templates, palettes } from "./templates.js";
 import { artwork } from "./artwork.js";
+import { setupImagePreview } from "./image-preview.js";
 
 const root = new URL("./", import.meta.url);
 const key = document.body.dataset.template;
@@ -112,6 +113,7 @@ if (!template) {
     location.href = templateUrl(event.target.value, location.hash);
   });
   applyAppearance();
+  setupImagePreview(document.querySelector(".product-art"));
 
   const field = (name, label, type, autocomplete, extra = "") =>
     `<label class="form-field" for="${name}"><span>${label}</span><span class="input-wrap"><input id="${name}" name="${name}" type="${type}" autocomplete="${autocomplete}" required ${extra}>${type === "password" ? `<button class="password-toggle" type="button" aria-label="Show ${label.toLowerCase()}" aria-pressed="false" data-password="${name}">${svg("eye")}</button>` : ""}</span></label>`;
