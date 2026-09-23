@@ -1,0 +1,22 @@
+# Custom login / registration design studies
+
+Proposal ID: `66107c9a-17c4-4a92-b0b7-1c29a9924cc3`.
+
+Source: `html/static/upwork/proposal/66107c9a-17c4-4a92-b0b7-1c29a9924cc3/`.
+The standard `pnpm build` in `html` copies this directory into the site's static output. No production publication is authorized for this task.
+
+The proposal root is a gallery. Five separate entrypoints use a shared form renderer and original vector artwork, with different layouts and brand styles:
+
+| Page  | Direction     | Store type            |
+| ----- | ------------- | --------------------- |
+| `v1/` | Forme         | Furniture and objects |
+| `v2/` | Fieldwork     | Outdoor equipment     |
+| `v3/` | Other Skin    | Skincare              |
+| `v4/` | Sunday Supply | Coffee                |
+| `v5/` | Mono          | Audio equipment       |
+
+Each template supports `#login`, `#register`, `#lost-password`, `#reset-password`, and `#verify`. The top toolbar changes direction, light/dark appearance, and one of eight named palettes. Only appearance preferences are saved to localStorage, independently for each template. Account fields remain in the form only and are cleared on submission or screen changes. Submission shows explicitly labelled preview states; it does not authenticate, create accounts, submit data, reset real passwords, or send emails.
+
+All assets are local. Product illustrations are original SVG markup in `artwork.js`; Space Grotesk is reused from the existing project with its OFL license. Brands are fictional design concepts, not claims about the client's store. Screens use no external fonts, trackers, image services, or CDN dependencies and carry `noindex,nofollow` metadata.
+
+The owner performs browser and functional acceptance. Review desktop/mobile layouts, all five form states, keyboard navigation, password visibility and confirmation, and palette/light/dark combinations. A static build does not validate WooCommerce hooks, registration fields, email verification, reset delivery, or browser compatibility. Those require the later WordPress integration task and the client's actual store context.
