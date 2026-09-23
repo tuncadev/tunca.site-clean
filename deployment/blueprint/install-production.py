@@ -6,7 +6,6 @@ import shutil
 import subprocess
 
 ROOT = Path('/home/citymody/tunca.site/blueprint')
-PRIVATE = Path('/home/citymody/tunca.site/shared/blueprint')
 AUTH_FILE = Path('/home/citymody/tunca.site/.blueprint.htpasswd')
 PAYLOAD = Path(__file__).resolve().parent
 
@@ -30,6 +29,11 @@ if not ROOT.is_dir() or ROOT.is_symlink() or any(ROOT.iterdir()):
 settings = json.loads((PAYLOAD / 'install.json').read_text())
 if settings['url'] != 'https://blueprint.tunca.site':
     raise SystemExit('Unexpected production URL.')
+
+# The private artifact is extracted under umask 077. Public WordPress files must
+# instead be traversable/readable by Apache, which is separate from the PHP user.
+# Secret files below still receive explicit 0600 permissions.
+os.umask(0o022)
 
 # Put access protection in place before publishing WordPress files.
 # Apache is not the PHP account user and cannot traverse the private shared directory.

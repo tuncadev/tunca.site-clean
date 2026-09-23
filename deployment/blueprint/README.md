@@ -38,6 +38,8 @@ The hosting API target is blueprint host `3545430` on account `487653`, Apache/P
 
 Production was freshly installed on 2026-09-23 at `https://blueprint.tunca.site/`, with dashboard `/mangojuice/`. The installer confirmed the database was empty before creating WordPress tables. It installed no theme or ordinary plugin, disabled indexing and configured pretty permalinks. Production theme files belong in `/home/citymody/tunca.site/blueprint/wp-content/themes/`. Local and production databases remain independent; neither was copied into the other.
 
+The installer explicitly switches from the private artifact's umask 077 to umask 022 before downloading WordPress: public directories need mode 755 and public files mode 644 for Apache. `wp-config.php` remains mode 600 for the PHP account. The initial inherited umask caused Apache AH00529/403 after authentication; public-file permissions were corrected in place, with original modes recorded privately in `shared/blueprint/permissions-before-fix.json`.
+
 ## Acceptance
 
 nginx configuration validation is a system activation check. The portfolio's only application check is `pnpm build` in `html/`; it does not verify WordPress routing. Browser acceptance is owner-led: HTTP authentication, WordPress sign-in/out, dashboard links/assets, password reset, media uploads, editor REST requests and theme activation need review before using the master as a clone source.
