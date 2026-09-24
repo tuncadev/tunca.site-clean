@@ -35,3 +35,16 @@ For deployments created by the updated workflow, run `deployment/activate-releas
 Application validation is `pnpm build` in `html/`. CI confirms the release marker and hosting reload acknowledgement; it deliberately does not probe routes or perform browser acceptance. The owner verifies selector, localization, deep links, dashboard login, analytics exclusions and form behavior. Build success does not prove live rollback or browser correctness. The readiness change has not been pushed or exercised on production.
 
 The old `tuncadev/pardus-solutions` production workflow targets this same domain and was verified disabled. Keep it disabled while this repository owns deployments. The historical one-time bootstrap is not part of CI and must not be repeated: it archived the prior site outside the Tunca root. Do not touch sibling sites, reset the hosting account or synchronize databases during deployment.
+
+
+## Disposable WordPress demos
+
+The deployment repository currently configured and verified is
+`git@github-tuncadev:tuncadev/tunca.site-clean.git`. The public site remains tunca.site.
+The release also packages the demo worker, provider database adapter, PHP gateway
+and cleanup command under `demos/`. Production uses `https://demo.tunca.site` and
+an independently curated production blueprint. See `demos/README.md` for the
+separate host configuration and `blueprint/README.md` for scoped content publication.
+The normal release never packages the local WordPress tree, users, databases or
+local demo instances. Persistent demo directories and backend data remain outside
+releases. The production hosting token is private backend configuration only.

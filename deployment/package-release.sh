@@ -10,6 +10,8 @@ mkdir -p deployment/release/public
 cp -a html/dist/. deployment/release/public/
 cp deployment/runtime/server.js deployment/runtime/package.json deployment/release/
 cp -a deployment/runtime/backend deployment/runtime/dashboard deployment/release/
+mkdir -p deployment/release/demos
+cp deployment/demos/{worker.py,hosting_database.py,prepare-clone.php,demo-guard.php,cleanup.mjs,gateway.php} deployment/release/demos/
 node deployment/export-case-drafts.mjs
 cp -a deployment/runtime/node_modules deployment/release/
 # Case JSON is a build input, not a public download or production editor API.

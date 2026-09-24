@@ -11,6 +11,7 @@ import sys
 import tempfile
 import time
 import math
+from hosting_database import HostingDatabase
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -114,7 +115,10 @@ def destroy(data, instance, name, admin):
     marker = instance / '.demo-id'
     if marker.is_symlink() or not marker.is_file() or marker.read_text().strip() != data['id']:
         raise ValueError('Missing ownership marker')
-    sql(admin, 'DROP DATABASE IF EXISTS `' + name + '`; DROP USER IF EXISTS ' + literal(name) + '@' + literal(data['db'].get('userHost', 'localhost')) + ';')
+    if data['db'].get('provider') == 'hosting':
+        HostingDatabase(data['db']).destroy(instance, name)
+    else:
+        sql(admin, 'DROP DATABASE IF EXISTS `' + name + '`; DROP USER IF EXISTS ' + literal(name) + '@' + literal(data['db'].get('userHost', 'localhost')) + ';')
     shutil.rmtree(instance)
 
 
@@ -127,9 +131,12 @@ def create(data, source, instance, name, admin, temp):
     if instance.exists():
         raise ValueError('Instance already exists')
     # Do not overwrite an unrelated database/account, even if its derived name matches.
-    if sql(admin, 'SELECT SCHEMA_NAME FROM INFORMATION_SCHEMA.SCHEMATA WHERE SCHEMA_NAME=' + literal(name)):
+    provider = HostingDatabase(data['db']) if data['db'].get('provider') == 'hosting' else None
+    if provider:
+        provider.assert_available(name)
+    if not provider and sql(admin, 'SELECT SCHEMA_NAME FROM INFORMATION_SCHEMA.SCHEMATA WHERE SCHEMA_NAME=' + literal(name)):
         raise ValueError('Database already exists')
-    if sql(admin, 'SELECT User FROM mysql.user WHERE User=' + literal(name)):
+    if not provider and sql(admin, 'SELECT User FROM mysql.user WHERE User=' + literal(name)):
         raise ValueError('Account already exists')
     instance.mkdir(mode=0o755)
     private(instance / '.demo-id', data['id'])
@@ -138,7 +145,20 @@ def create(data, source, instance, name, admin, temp):
     password = secrets.token_urlsafe(32)
     account = literal(name) + '@' + literal(data['db'].get('userHost', 'localhost'))
     try:
-        sql(admin, 'CREATE DATABASE `' + name + '` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER ' + account + ' IDENTIFIED BY ' + literal(password) + '; GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER,INDEX ON `' + name.replace('_', '\\_') + '`.* TO ' + account + ';')
+        if provider:
+            provider.create(instance, name, password)
+            admin = temp / 'instance.cnf'
+            defaults(admin, dict(data['db'], user=name, password=password))
+            for attempt in range(30):
+                try:
+                    sql(admin, 'SELECT 1', name)
+                    break
+                except subprocess.CalledProcessError:
+                    if attempt == 29:
+                        raise
+                    time.sleep(5)
+        else:
+            sql(admin, 'CREATE DATABASE `' + name + '` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER ' + account + ' IDENTIFIED BY ' + literal(password) + '; GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER,INDEX ON `' + name.replace('_', '\\_') + '`.* TO ' + account + ';')
         copy_source(source, public)
         rebase_theme_assets(public, data['id'])
         sourceconf = temp / 'source.cnf'
@@ -160,7 +180,7 @@ def create(data, source, instance, name, admin, temp):
             run(['mysql', '--defaults-extra-file=' + str(admin), '--database=' + name], stdin=inp)
         url = data['origin'].rstrip('/') + '/' + data['id']
         config = '<?php\n'
-        values = {'DB_NAME': name, 'DB_USER': name, 'DB_PASSWORD': password, 'DB_HOST': str(data['db']['host']) + ':' + str(data['db']['port']), 'DB_CHARSET': 'utf8mb4', 'DB_COLLATE': '', 'WP_HOME': url, 'WP_SITEURL': url, 'DEMO_ID': data['id'], 'DEMO_DASHBOARD_SLUG': data['dashboardSlug'], 'COOKIEHASH': data['id'], 'COOKIEPATH': '/' + data['id'] + '/', 'SITECOOKIEPATH': '/' + data['id'] + '/', 'ADMIN_COOKIE_PATH': '/' + data['id'] + '/', 'UPLOADS': 'wp-content/uploads'}
+        values = {'DB_NAME': name, 'DB_USER': name, 'DB_PASSWORD': password, 'DB_HOST': str(data['db']['host']) + ':' + str(data['db']['port']), 'DB_CHARSET': 'utf8mb4', 'DB_COLLATE': '', 'WP_HOME': url, 'WP_SITEURL': url, 'DEMO_ID': data['id'], 'DEMO_DASHBOARD_SLUG': data['dashboardSlug'], 'COOKIEHASH': data['id'], 'COOKIEPATH': '/' + data['id'] + '/', 'SITECOOKIEPATH': '/' + data['id'] + '/', 'ADMIN_COOKIE_PATH': '/' + data['id'] + '/', 'UPLOADS': 'wp-content/uploads', 'WP_TEMP_DIR': str(instance / 'private-tmp')}
         for key in ['AUTH_KEY', 'SECURE_AUTH_KEY', 'LOGGED_IN_KEY', 'NONCE_KEY', 'AUTH_SALT', 'SECURE_AUTH_SALT', 'LOGGED_IN_SALT', 'NONCE_SALT']:
             values[key] = secrets.token_urlsafe(48)
         for key, value in values.items():
@@ -188,7 +208,7 @@ def create(data, source, instance, name, admin, temp):
         run(cli + ['option', 'update', 'home', url])
         run(cli + ['option', 'update', 'siteurl', url])
         run(cli + ['rewrite', 'flush'])
-        deployed_at = time.time_ns() // 1_000_000
+        deployed_at = int(time.time() * 1000)
         expires_at = deployed_at + 86400000
         final_config = re.sub(r"define\('DEMO_EXPIRES_AT', [0-9]+\);", "define('DEMO_EXPIRES_AT', " + str(math.ceil(deployed_at / 1000) + 86400) + ');', config)
         private(instance / 'config.next.php', final_config)
@@ -214,7 +234,8 @@ def main():
     with tempfile.TemporaryDirectory(prefix='tunca-demo-') as directory:
         temp = Path(directory)
         admin = temp / 'admin.cnf'
-        defaults(admin, data['db'], admin=True)
+        if data['db'].get('provider') != 'hosting':
+            defaults(admin, data['db'], admin=True)
         if sys.argv[1] == 'create':
             result = create(data, source, instance, name, admin, temp)
         elif sys.argv[1] == 'destroy':

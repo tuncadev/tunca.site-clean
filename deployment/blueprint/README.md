@@ -45,3 +45,21 @@ The installer explicitly switches from the private artifact's umask 077 to umask
 nginx configuration validation is a system activation check. The portfolio's only application check is `pnpm build` in `html/`; it does not verify WordPress routing. Browser acceptance is owner-led: HTTP authentication, WordPress sign-in/out, dashboard links/assets, password reset, media uploads, editor REST requests and theme activation need review before using the master as a clone source.
 
 On 2026-09-23 the first browser request revealed Apache error AH01620: it could not read the original password file inside `shared/blueprint`. The authentication hash was moved to the Apache-readable location above, and the generated/deployed AuthUserFile path was corrected. The original configuration backup remains private in `shared/blueprint/htaccess-before-auth-fix`.
+
+## Curated production content publication
+
+The owner authorized publishing the local TuncaTech theme, active required plugins,
+media, pages and reusable patterns on 2026-09-24, while preserving production users
+and credentials. `publish-content.php export <private-json>` exports only published
+pages/patterns, attachments, selected metadata and six presentation options. It
+never exports SQL tables, accounts, plugin credentials or OAuth state. Import refuses
+unrelated ID collisions and uses WordPress APIs against the production blueprint.
+
+This is a separate, reviewed content artifact workflow: package the curated JSON,
+publication script, theme (including compiled assets, excluding development
+packages/secrets), required plugins and media. Transfer a checksum-verified private
+archive into a new `shared/blueprint/publication-*` directory. Save a production-only
+DB backup there before applying content, refuse existing theme/plugin destinations,
+then publish through WP-CLI and activate the provided theme/plugins. Retain the
+production config, users, salts and HTTP authentication unchanged. This authorization
+does not permit general database synchronization or copying local demo instances.

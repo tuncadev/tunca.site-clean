@@ -35,11 +35,11 @@ node deployment/demos/cleanup.mjs /absolute/project/.env /absolute/backend-data
 
 `.env.example` documents safe placeholders. `DEMO_SOURCE_DB_*` describes the blueprint on that environment; `DEMO_DB_*` describes its independent disposable database service. `DEMO_DB_USER_HOST` is the MySQL account host allowed to connect from PHP, default `localhost`; it is distinct from the database server hostname. Manager permissions must support creating/dropping accounts, inspecting account collisions, and creating/granting only the configured database prefix. Never expose manager credentials to WordPress.
 
-Production provisioning is **not deployed or enabled by this change**. Before enabling it:
+The initial local implementation did not enable production. The Citymody adapter below addresses the production prerequisites:
 
 - Set up `demos.tunca.site` with TLS and equivalent all-request authorization, rewrites and isolated PHP handling. Do not serve assets through an ungated provider shortcut.
 - Confirm hosting permits database/user provisioning and per-instance PHP filesystem restrictions. Shared hosting may require a provider-specific provisioning adapter or a dedicated host.
-- Install the worker and companion PHP scripts from Git, with WP-CLI/mysql dependencies and a writable private instance root. `DEMO_WORKER` points to that installed worker, not an immutable frontend artifact.
+- Install the worker and companion PHP scripts from Git, with WP-CLI/mysql dependencies and a writable private instance root. `DEMO_WORKER` points to the worker packaged with the current application release.
 - Configure environment-specific source/database credentials and a fresh gate key. Review the production blueprint's content and installed plugins separately. Ordinary deployment must never import the local database into production.
 - Install an independent cleanup schedule using the existing persistent backend data directory and encryption key. Preserve that store across application releases.
 - Verify routing, editor restrictions, isolation and expiry on the target host before enabling public links.
@@ -47,3 +47,40 @@ Production provisioning is **not deployed or enabled by this change**. Before en
 ## Verification
 
 `node --test deployment/demos/tests/lifecycle.test.cjs` checks delayed activation, concurrent/repeated activation, readiness-based expiry, revocation, failure cleanup and retries. Local integration verification also covers a real clone, login/page save/media access, restricted dashboard/REST endpoints, filesystem/database isolation, executable-upload rejection and expiry cleanup. Run the portfolio build with `pnpm build` in `html/`; visual acceptance belongs to the owner.
+
+## Citymody production adapter
+
+The production origin is **https://demo.tunca.site** (singular), host 3546647,
+account 487653, document root `/home/citymody/tunca.site/demo`.
+The provider database adapter uses a private hosting token and creates only
+`citymody_td_<16 hex>` databases with independent accounts. The source remains
+`/home/citymody/tunca.site/blueprint` and its dedicated production database.
+The token never enters WordPress configuration. Private ownership records allow
+cleanup after interrupted provisioning; unknown accounts block deletion.
+
+Production instances live outside the document root in `shared/demos/instances`.
+An Apache rewrite sends every request through the versioned PHP gateway, which
+reads the backend's ready/expiry state before serving files or executing PHP.
+The provider static-file shortcut must be empty. Disable PHP process execution,
+mail and outbound network functions at the host level; the gateway narrows
+`open_basedir` to the instance and this request's verified uploaded temporary files.
+This remains a curated-code PHP sandbox, not an OS/VM isolation boundary.
+
+The normal release artifact includes `demos/` worker/gateway/cleanup code.
+The one-time `install-production.py` is an explicitly scoped configuration
+artifact: transfer it with a SHA-256 manifest into a new private staging directory,
+then execute only against the empty demo document root. It installs a minimal
+entrypoint referring to `www/current/demos/gateway.php`, private paths, and a cron
+entry while preserving the original crontab. Routine code updates use CI artifacts.
+Do not rerun this initializer on an existing setup. Release rollback restores the
+versioned gateway/worker and backend environment; initial host configuration and
+blueprint publication have separate private backups and need separate recovery.
+
+On 2026-09-24, the owner-created host reported TLS active. Its static bypass was
+cleared, and a custom PHP configuration saved and read back with 256 MB memory,
+8 MB uploads, 45-second execution, no displayed errors, and disabled outbound
+network/process/mail functions. Original provider settings are saved privately in
+`tmp/production-demos/hosting-before.json` and `php-before.ini`. The one-time
+installer preserved the previous crontab under `shared/demos/crontab.before`.
+Application build validation does not establish browser correctness or prove a
+successful production clone; owner functional acceptance remains required.
