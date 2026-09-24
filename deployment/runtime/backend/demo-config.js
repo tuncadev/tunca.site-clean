@@ -12,7 +12,7 @@ function configuration(env) {
   if (required.some(key => !env[key])) return { enabled: false, reason: 'Complete the demo environment configuration before creating links.' };
   try {
     if (!['mysql', 'hosting'].includes(provider)) throw Error();
-    if (provider === 'hosting' && (!/^[0-9]+$/.test(env.DEMO_HOSTING_ACCOUNT_ID) || env.DEMO_DB_PREFIX !== 'citymody_td_')) throw Error();
+    if (provider === 'hosting' && (!/^[0-9]+$/.test(env.DEMO_HOSTING_ACCOUNT_ID) || env.DEMO_DB_PREFIX !== 'citymody_td')) throw Error();
     const url = new URL(env.DEMO_ORIGIN);
     if (url.protocol !== 'https:' || url.pathname !== '/' || url.search || url.hash || url.username || url.password) throw Error();
     if (!/^[a-f0-9]{64}$/.test(env.DEMO_GATE_KEY)) throw Error();

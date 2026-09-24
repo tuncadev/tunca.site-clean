@@ -53,7 +53,7 @@ The initial local implementation did not enable production. The Citymody adapter
 The production origin is **https://demo.tunca.site** (singular), host 3546647,
 account 487653, document root `/home/citymody/tunca.site/demo`.
 The provider database adapter uses a private hosting token and creates only
-`citymody_td_<16 hex>` databases with independent accounts. The source remains
+`citymody_td<16 hex>` databases with independent accounts. The source remains
 `/home/citymody/tunca.site/blueprint` and its dedicated production database.
 The token never enters WordPress configuration. Private ownership records allow
 cleanup after interrupted provisioning; unknown accounts block deletion.
@@ -84,3 +84,9 @@ network/process/mail functions. Original provider settings are saved privately i
 installer preserved the previous crontab under `shared/demos/crontab.before`.
 Application build validation does not establish browser correctness or prove a
 successful production clone; owner functional acceptance remains required.
+
+The hosting API `create` request receives only `td<16 hex>`: it rejects
+underscores in the supplied suffix and adds `citymody_` itself. The full returned
+database/user identity is checked before any password or import operation.
+Provisioning failures retain only a fixed diagnostic code (stage/provider action),
+never raw database output, passwords or API response bodies.

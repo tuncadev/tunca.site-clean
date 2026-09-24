@@ -94,8 +94,9 @@ class Demos {
       const updated = this.db.prepare("UPDATE proposal_demos SET status='ready',lease_until=0,deployed_at=?,expires_at=? WHERE id=? AND status='provisioning' AND final_status=''")
         .run(result.deployedAt, result.expiresAt, row.id);
       if (!updated.changes) await this.cleanup(row.id, this.row(row.id).final_status || 'expired');
-    } catch {
-      this.db.prepare("UPDATE proposal_demos SET error='The demo could not be prepared. Ask the sender for a new link.' WHERE id=?").run(row.id);
+    } catch (error) {
+      const diagnostic = error.code ? ` (${error.code})` : '';
+      this.db.prepare('UPDATE proposal_demos SET error=? WHERE id=?').run(`The demo could not be prepared${diagnostic}. Ask the sender for a new link.`, row.id);
       await this.cleanup(row.id, this.row(row.id).final_status || 'failed');
     }
   }

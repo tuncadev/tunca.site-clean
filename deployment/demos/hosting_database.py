@@ -10,7 +10,7 @@ import urllib.request
 class HostingDatabase:
     def __init__(self, config):
         self.config = config
-        if str(config['accountId']) != '487653' or config['prefix'] != 'citymody_td_':
+        if str(config['accountId']) != '487653' or config['prefix'] != 'citymody_td':
             raise ValueError('Unexpected demo hosting account or namespace')
 
     def call(self, method, **params):
@@ -18,14 +18,21 @@ class HostingDatabase:
             'https://adm.tools/action/hosting/mysql/dbinterface/' + method + '/',
             data=urllib.parse.urlencode(params).encode(),
             headers={'Authorization': 'Bearer ' + self.config['hostingToken']})
-        with urllib.request.urlopen(request, timeout=45) as response:
-            result = json.load(response)
+        try:
+            with urllib.request.urlopen(request, timeout=45) as response:
+                result = json.load(response)
+        except Exception:
+            error = RuntimeError('Hosting database request unavailable')
+            error.demo_code = 'hosting-' + method.replace('_', '-') + '-unavailable'
+            raise error from None
         if result.get('result') is not True:
-            raise RuntimeError('Hosting database operation failed: ' + method)
+            error = RuntimeError('Hosting database operation rejected')
+            error.demo_code = 'hosting-' + method.replace('_', '-') + '-rejected'
+            raise error
         return result.get('response', {})
 
     def find(self, name):
-        if not re.fullmatch(r'citymody_td_[a-f0-9]{16}', name):
+        if not re.fullmatch(r'citymody_td[a-f0-9]{16}', name):
             raise ValueError('Invalid demo database name')
         rows = self.call('load', account_id=self.config['accountId'])['list']
         rows = rows.values() if isinstance(rows, dict) else rows
@@ -45,7 +52,8 @@ class HostingDatabase:
         with marker.open('x') as out:
             os.chmod(str(marker), 0o600)
             json.dump({'name': name, 'account': self.config['accountId']}, out)
-        self.call('create', account_id=self.config['accountId'], name=name,
+        # The API adds the account prefix and accepts only an alphanumeric suffix.
+        self.call('create', account_id=self.config['accountId'], name=name[len('citymody_'):],
                   collation_id='8', create_user='1')
         row = self.find(name)
         users = row.get('users', []) if row else []

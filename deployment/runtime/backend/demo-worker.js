@@ -17,7 +17,9 @@ function runWorker(config, action, row, credentials) {
     child.stdin.on('error', () => {});
     child.on('close', code => {
       let result; try { result = JSON.parse(output.trim()); } catch {}
-      finish(code === 0 && result?.ok === true ? null : new Error('Demo operation failed.'));
+      const error = new Error('Demo operation failed.');
+      if (/^(hosting-(load|create|user-password|user-delete|delete)-(rejected|unavailable)|(database-provisioning|source-copy|source-read|database-import|wordpress-config|wordpress-prepare|url-rewrite|wordpress-finalize|worker)-failed)$/.test(result?.error || '')) error.code = result.error;
+      finish(code === 0 && result?.ok === true ? null : error);
     });
     child.stdin.end(JSON.stringify({ id: row.id, root: config.root, source: config.source,
       origin: config.origin, dashboardSlug: config.dashboardSlug, expiresAt: row.expires_at,

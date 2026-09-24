@@ -144,6 +144,7 @@ def create(data, source, instance, name, admin, temp):
     (instance / 'private-tmp').mkdir(mode=0o700)
     password = secrets.token_urlsafe(32)
     account = literal(name) + '@' + literal(data['db'].get('userHost', 'localhost'))
+    stage = 'database-provisioning'
     try:
         if provider:
             provider.create(instance, name, password)
@@ -159,8 +160,10 @@ def create(data, source, instance, name, admin, temp):
                     time.sleep(5)
         else:
             sql(admin, 'CREATE DATABASE `' + name + '` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; CREATE USER ' + account + ' IDENTIFIED BY ' + literal(password) + '; GRANT SELECT,INSERT,UPDATE,DELETE,CREATE,DROP,ALTER,INDEX ON `' + name.replace('_', '\\_') + '`.* TO ' + account + ';')
+        stage = 'source-copy'
         copy_source(source, public)
         rebase_theme_assets(public, data['id'])
+        stage = 'source-read'
         sourceconf = temp / 'source.cnf'
         defaults(sourceconf, data['sourceDb'])
         source_name = data['sourceDb']['name']
@@ -176,9 +179,11 @@ def create(data, source, instance, name, admin, temp):
         with dump.open('wb') as out:
             os.chmod(dump, 0o600)
             subprocess.run(['mysqldump', '--defaults-extra-file=' + str(sourceconf), '--single-transaction', '--quick', '--skip-lock-tables', '--skip-add-locks', '--skip-triggers', '--no-tablespaces', source_name], stdout=out, stderr=subprocess.PIPE, check=True)
+        stage = 'database-import'
         with dump.open('rb') as inp:
             run(['mysql', '--defaults-extra-file=' + str(admin), '--database=' + name], stdin=inp)
         url = data['origin'].rstrip('/') + '/' + data['id']
+        stage = 'wordpress-config'
         config = '<?php\n'
         values = {'DB_NAME': name, 'DB_USER': name, 'DB_PASSWORD': password, 'DB_HOST': str(data['db']['host']) + ':' + str(data['db']['port']), 'DB_CHARSET': 'utf8mb4', 'DB_COLLATE': '', 'WP_HOME': url, 'WP_SITEURL': url, 'DEMO_ID': data['id'], 'DEMO_DASHBOARD_SLUG': data['dashboardSlug'], 'COOKIEHASH': data['id'], 'COOKIEPATH': '/' + data['id'] + '/', 'SITECOOKIEPATH': '/' + data['id'] + '/', 'ADMIN_COOKIE_PATH': '/' + data['id'] + '/', 'UPLOADS': 'wp-content/uploads', 'WP_TEMP_DIR': str(instance / 'private-tmp')}
         for key in ['AUTH_KEY', 'SECURE_AUTH_KEY', 'LOGGED_IN_KEY', 'NONCE_KEY', 'AUTH_SALT', 'SECURE_AUTH_SALT', 'LOGGED_IN_SALT', 'NONCE_SALT']:
@@ -201,10 +206,13 @@ def create(data, source, instance, name, admin, temp):
         private(prep, json.dumps({'username': data['username'], 'password': data['password']}))
         env = dict(os.environ, TUNCA_DEMO_PREPARE=str(prep))
         cli = ['wp', '--path=' + str(public), '--skip-plugins', '--skip-themes']
+        stage = 'wordpress-prepare'
         run(cli + ['eval-file', str(HERE / 'prepare-clone.php')], env=env)
+        stage = 'url-rewrite'
         for old in set(old_urls):
             if old.startswith(('https://', 'http://')):
                 run(cli + ['search-replace', old.rstrip('/'), url, '--all-tables-with-prefix', '--precise', '--skip-columns=guid', '--quiet'])
+        stage = 'wordpress-finalize'
         run(cli + ['option', 'update', 'home', url])
         run(cli + ['option', 'update', 'siteurl', url])
         run(cli + ['rewrite', 'flush'])
@@ -215,8 +223,13 @@ def create(data, source, instance, name, admin, temp):
         os.replace(instance / 'config.next.php', instance / 'config.php')
         private(instance / '.ready', 'ready\n')
         return {'ok': True, 'deployedAt': deployed_at, 'expiresAt': expires_at}
-    except Exception:
-        destroy(data, instance, name, admin)
+    except Exception as error:
+        if not hasattr(error, 'demo_code'):
+            error.demo_code = stage + '-failed'
+        try:
+            destroy(data, instance, name, admin)
+        except Exception:
+            pass  # Backend cleanup retries retain the ownership record.
         raise
 
 
@@ -250,7 +263,7 @@ def main():
 if __name__ == '__main__':
     try:
         main()
-    except Exception:
+    except Exception as error:
         print('Demo operation failed.', file=sys.stderr)
-        print(json.dumps({'ok': False}))
+        print(json.dumps({'ok': False, 'error': getattr(error, 'demo_code', 'worker-failed')}))
         sys.exit(1)
