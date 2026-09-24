@@ -1,7 +1,6 @@
-"""Install the empty production demo gateway and its independent cleanup schedule."""
+"""Install the empty production demo gateway; schedule cleanup via the hosting API."""
 import os
 from pathlib import Path
-import subprocess
 
 ROOT = Path('/home/citymody/tunca.site')
 PUBLIC = ROOT / 'demo'
@@ -23,17 +22,4 @@ PRIVATE.mkdir(mode=0o700)
 (PUBLIC / '.htaccess').write_text("Options -Indexes\nDirectoryIndex index.php\nRewriteEngine On\nRewriteRule ^ index.php [END]\n")
 for file in PUBLIC.iterdir():
     os.chmod(str(file), 0o644)
-result = subprocess.run(['crontab', '-l'], stdout=subprocess.PIPE, stderr=subprocess.PIPE, universal_newlines=True)
-if result.returncode and 'no crontab' not in result.stderr.lower():
-    raise SystemExit('Cannot read existing crontab; gateway installed, cleanup not scheduled.')
-previous = result.stdout
-(PRIVATE / 'crontab.before').write_text(previous)
-marker = '# tunca-disposable-demo-cleanup'
-if marker in previous:
-    raise SystemExit('Cleanup schedule already exists; refusing duplicate.')
-command = ('* * * * * PATH=/usr/local/node26/bin:/usr/local/bin:/usr/bin:/bin '
-    '/usr/local/node26/bin/node /home/citymody/tunca.site/www/current/demos/cleanup.mjs '
-    '/home/citymody/tunca.site/shared/backend.env /home/citymody/tunca.site/shared/backend '
-    '>> /home/citymody/tunca.site/shared/demos/cleanup.log 2>&1 ' + marker + '\n')
-subprocess.run(['crontab', '-'], input=previous.rstrip() + '\n' + command, universal_newlines=True, check=True)
-print('Installed demo gateway and independent cleanup schedule; application release still controls availability.')
+print('Installed demo gateway. Register independent cleanup through the hosting cron API, not crontab -e.')

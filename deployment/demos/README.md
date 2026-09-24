@@ -70,8 +70,9 @@ The normal release artifact includes `demos/` worker/gateway/cleanup code.
 The one-time `install-production.py` is an explicitly scoped configuration
 artifact: transfer it with a SHA-256 manifest into a new private staging directory,
 then execute only against the empty demo document root. It installs a minimal
-entrypoint referring to `www/current/demos/gateway.php`, private paths, and a cron
-entry while preserving the original crontab. Routine code updates use CI artifacts.
+entrypoint referring to `www/current/demos/gateway.php` and private paths. Register
+independent cleanup with the provider API as described below. Routine code updates
+use CI artifacts.
 Do not rerun this initializer on an existing setup. Release rollback restores the
 versioned gateway/worker and backend environment; initial host configuration and
 blueprint publication have separate private backups and need separate recovery.
@@ -80,8 +81,9 @@ On 2026-09-24, the owner-created host reported TLS active. Its static bypass was
 cleared, and a custom PHP configuration saved and read back with 256 MB memory,
 8 MB uploads, 45-second execution, no displayed errors, and disabled outbound
 network/process/mail functions. Original provider settings are saved privately in
-`tmp/production-demos/hosting-before.json` and `php-before.ini`. The one-time
-installer preserved the previous crontab under `shared/demos/crontab.before`.
+`tmp/production-demos/hosting-before.json` and `php-before.ini`. The original initializer preserved the previous crontab under
+`shared/demos/crontab.before`, but the provider subsequently replaced its direct
+crontab entry. Use the provider-managed schedule below.
 Application build validation does not establish browser correctness or prove a
 successful production clone; owner functional acceptance remains required.
 
@@ -90,3 +92,19 @@ underscores in the supplied suffix and adds `citymody_` itself. The full returne
 database/user identity is checked before any password or import operation.
 Provisioning failures retain only a fixed diagnostic code (stage/provider action),
 never raw database output, passwords or API response bodies.
+
+### Provider-managed cleanup
+
+Citymody regenerates the user crontab, so direct `crontab -` installation does not
+persist. Cleanup is registered as provider task **302251**, comment
+`Tunca disposable demo cleanup`, every minute, with automatic PHP handling and
+email reports disabled. Existing unrelated tasks are preserved. The command is:
+
+```sh
+/usr/local/node26/bin/node /home/citymody/tunca.site/www/current/demos/cleanup.mjs /home/citymody/tunca.site/shared/backend.env /home/citymody/tunca.site/shared/backend
+```
+
+Use `hosting/crontab/list` and `hosting/crontab/edit` for this owned task. Commands
+must be at most 240 characters. Use absolute paths: the provider wraps commands
+in another shell, so `$PWD` can expand before an embedded `cd`. Read back the task
+and its provider execution status rather than assuming an SSH crontab survives.
