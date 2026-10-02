@@ -205,7 +205,15 @@ def create(data, source, instance, name, admin, temp):
         prep = temp / 'prepare.json'
         private(prep, json.dumps({'username': data['username'], 'password': data['password']}))
         env = dict(os.environ, TUNCA_DEMO_PREPARE=str(prep))
-        cli = ['wp', '--path=' + str(public), '--skip-plugins', '--skip-themes']
+        stage = 'wordpress-runtime'
+        # The managed Node service can resolve `php` to the host's legacy PHP 5.6.
+        # Invoke the WP-CLI phar with the demo host's PHP explicitly, not its shebang.
+        php = shutil.which(data.get('phpBinary') or ('/usr/local/php84/bin/php' if provider else 'php'))
+        wp = shutil.which('wp')
+        if not php or not wp:
+            raise RuntimeError('WordPress command runtime unavailable')
+        run([php, '-r', 'exit(version_compare(PHP_VERSION, "8.0", ">=") && extension_loaded("mysqli") ? 0 : 1);'])
+        cli = [php, wp, '--path=' + str(public), '--skip-plugins', '--skip-themes']
         stage = 'wordpress-prepare'
         run(cli + ['eval-file', str(HERE / 'prepare-clone.php')], env=env)
         stage = 'url-rewrite'

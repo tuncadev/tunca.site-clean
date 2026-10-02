@@ -29,8 +29,10 @@ function configuration(env) {
     if (!/^[a-zA-Z0-9_.:%-]+$/.test(userHost)) throw Error();
     const port = Number(env.DEMO_DB_PORT || 3306), sourcePort = Number(env.DEMO_SOURCE_DB_PORT || 3306);
     if (![port, sourcePort].every(value => Number.isInteger(value) && value > 0 && value <= 65535)) throw Error();
+    const phpBinary = env.DEMO_PHP_BINARY || (provider === 'hosting' ? '/usr/local/php84/bin/php' : 'php');
+    if (phpBinary !== 'php' && !path.isAbsolute(phpBinary)) throw Error();
     return { enabled: true, origin: url.origin, root, source, worker: path.resolve(env.DEMO_WORKER),
-      gateKey: env.DEMO_GATE_KEY, dashboardSlug, maxLive,
+      gateKey: env.DEMO_GATE_KEY, dashboardSlug, maxLive, phpBinary,
       db: { provider, hostingToken: provider === 'hosting' ? env.DEMO_HOSTING_TOKEN : '',
         accountId: env.DEMO_HOSTING_ACCOUNT_ID || '', host: env.DEMO_DB_HOST, port, userHost, adminUser: env.DEMO_DB_ADMIN_USER,
         adminPassword: env.DEMO_DB_ADMIN_PASSWORD, prefix },

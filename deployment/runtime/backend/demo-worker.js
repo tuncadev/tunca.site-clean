@@ -18,11 +18,11 @@ function runWorker(config, action, row, credentials) {
     child.on('close', code => {
       let result; try { result = JSON.parse(output.trim()); } catch {}
       const error = new Error('Demo operation failed.');
-      if (/^(hosting-(load|create|user-password|user-delete|delete)-(rejected|unavailable)|(database-provisioning|source-copy|source-read|database-import|wordpress-config|wordpress-prepare|url-rewrite|wordpress-finalize|worker)-failed)$/.test(result?.error || '')) error.code = result.error;
+      if (/^(hosting-(load|create|user-password|user-delete|delete)-(rejected|unavailable)|(database-provisioning|source-copy|source-read|database-import|wordpress-config|wordpress-runtime|wordpress-prepare|url-rewrite|wordpress-finalize|worker)-failed)$/.test(result?.error || '')) error.code = result.error;
       finish(code === 0 && result?.ok === true ? null : error);
     });
     child.stdin.end(JSON.stringify({ id: row.id, root: config.root, source: config.source,
-      origin: config.origin, dashboardSlug: config.dashboardSlug, expiresAt: row.expires_at,
+      origin: config.origin, dashboardSlug: config.dashboardSlug, phpBinary: config.phpBinary, expiresAt: row.expires_at,
       username: credentials.username, password: credentials.password, db: config.db, sourceDb: config.sourceDb }));
   });
 }

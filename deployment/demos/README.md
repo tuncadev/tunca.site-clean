@@ -58,6 +58,13 @@ The provider database adapter uses a private hosting token and creates only
 The token never enters WordPress configuration. Private ownership records allow
 cleanup after interrupted provisioning; unknown accounts block deletion.
 
+The Citymody worker invokes WP-CLI explicitly with `/usr/local/php84/bin/php`,
+matching the demo host, rather than relying on the managed Node service's PATH.
+The account's default `/usr/local/bin/php` is PHP 5.6 and cannot load this WordPress
+blueprint. Other environments use `php`; an optional absolute `DEMO_PHP_BINARY`
+overrides either default. Missing WP-CLI/PHP, PHP below 8.0, or missing mysqli
+produces `wordpress-runtime-failed` without exposing command output or credentials.
+
 Production instances live outside the document root in `shared/demos/instances`.
 An Apache rewrite sends every request through the versioned PHP gateway, which
 reads the backend's ready/expiry state before serving files or executing PHP.
